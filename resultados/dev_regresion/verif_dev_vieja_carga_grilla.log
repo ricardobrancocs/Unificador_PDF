@@ -1,0 +1,5 @@
+cargar 5064 páginas + primer dibujo: 29 ms
+redibujo al desplazar: promedio 26.4 ms, máx 74.9 ms
+mover 2532 páginas: 34 ms
+deshacer: 0 ms
+miniaturas visibles listas: 28/28 en 0.05 s; caché 40

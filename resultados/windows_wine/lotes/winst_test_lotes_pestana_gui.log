@@ -1,0 +1,11 @@
+can't invoke "event" command: application has been destroyed
+    while executing
+"event generate $w <<ThemeChanged>>"
+    (procedure "ttk::ThemeChanged" line 6)
+    invoked from within
+"ttk::ThemeChanged"
+.....................................
+----------------------------------------------------------------------
+Ran 37 tests in 112.166s
+
+OK

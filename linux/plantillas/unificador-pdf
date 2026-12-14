@@ -1,0 +1,12 @@
+#!/bin/sh
+# Lanzador de Unificador PDF. El programa trae su propio Python (no usa el del sistema).
+# -I: ignora variables PYTHON* y la carpeta de usuario; -B: no intenta escribir .pyc en /usr (ya vienen compilados).
+RAIZ=/usr/lib/unificador-pdf
+if [ -z "${DISPLAY:-}" ]; then
+    echo "Unificador PDF necesita un entorno gráfico y la variable DISPLAY está vacía." >&2
+    if [ -n "${WAYLAND_DISPLAY:-}" ]; then
+        echo "Estás en Wayland sin XWayland: instala el paquete «xwayland» e inténtalo de nuevo." >&2
+    fi
+    exit 1
+fi
+exec "$RAIZ/python/bin/python3" -I -B -X utf8 "$RAIZ/app/unificador_pdf.py" "$@"

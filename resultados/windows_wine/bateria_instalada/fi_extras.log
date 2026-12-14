@@ -1,0 +1,60 @@
+1) Censurar
+  ✓ «Ricardo Castañeda» eliminado del texto
+  ✓ «45678912» eliminado del texto
+  ✓ «ricardo.castaneda@upn.pe» eliminado del texto
+  ✓ «987 654 321» eliminado del texto
+  ✓ «20123456789» eliminado del texto
+  ✓ «4111 1111 1111 1111» eliminado del texto
+  ✓ «soporte@empresa.com» eliminado del texto
+  ✓ «234 5678» eliminado del texto
+  ✓ «Sotelo» se conserva (no es dato sensible)
+  ✓ «2,901.56» se conserva (no es dato sensible)
+  ✓ «12345678.90» se conserva (no es dato sensible)
+  ✓ «1112» se conserva (no es dato sensible)
+  ✓ «Nombre» se conserva (no es dato sensible)
+  ✓ «Monto» se conserva (no es dato sensible)
+  ✓ 8 recuadros negros agregados y los 64 trazos de la tabla siguen
+  ✓ sin metadatos (autor, programa)
+2) Comparar
+    {'cambios': 4, 'eliminadas': 14, 'agregadas': 5, 'paginas_con_cambios': 1, 'visuales': 0}
+  ✓ detecta los 4 cambios (4): fecha, monto, agregado y cláusula quitada
+  ✓ la portada lista los cambios
+  ✓ una página de comparación por página (3)
+  ✓ escaneos: diferencias visuales detectadas ({'cambios': 0, 'eliminadas': 0, 'agregadas': 0, 'paginas_con_cambios': 1, 'visuales': 1})
+3) PDF a Markdown
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.
+  ✓ tablas y títulos en Markdown (2696 caracteres)
+    # Capítulo 1 ⏎  ⏎ Reporte de ventas mensual - documento de prueba con tildes: áéíóú ñ ⏎  ⏎ |Código|Producto|Cantidad|Total| ⏎ |---|---|---|---| ⏎ |0010|Item 1|68|2,901.56| ⏎ 
+4) Resumir
+    temas: ['energía solar', 'andina datos', 'datos presentó', 'presentó informe', 'informe anual', 'uso energía', 'centros datos', 'datos lima', 'empresa', 'arequipa']
+    - La empresa Andina Datos presentó su informe anual sobre el uso de energía en sus centros de datos de Lima y Ar
+    - El consumo eléctrico total aumentó un doce por ciento respecto al año anterior debido al crecimiento de los se
+    - Con la energía solar, el treinta por ciento del consumo eléctrico provendrá de fuentes renovables a partir del
+  ✓ resumen corto en español (3 ideas)
+  ✓ sin ideas repetidas
+  ✓ temas clave incluyen «energía»
+  ✓ resumen guardado en .pdf
+  ✓ resumen guardado en .docx
+  ✓ resumen guardado en .txt
+  ✓ el Word tiene título y secciones
+5) Traducir (modelos falsos: se prueba descarga, instalación, traducción y diseño)
+  ✓ al inicio no hay modelo instalado
+  ✓ sin conexión: mensaje claro
+  ✓ si el primer servidor falla usa el siguiente, e instala el modelo
+  ✓ no copia lo que no hace falta
+  ✓ instalar desde archivo funciona
+  ✓ traduce por oraciones y deja los números: ['ntontontoou aóEu aóEu aóEu aóEu aóEu conceptu aóEu aóEu aEu a ntontomoiportNiportNiportNiportNiportNiportNiportNiportNiiportyunóEuNiportNiport', '', '12.50']
+  ✓ 19 bloques traducidos y el texto original se quitó
+  ✓ los números de la tabla se mantienen
+  ✓ las líneas de la tabla siguen
+  ✓ página girada: la traducción se lee derecha
+RESULTADO: TODO OK
+
+[ORIGEN DEL CÓDIGO] programa instalado: C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273
+[ORIGEN] motor_pdf          C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\motor_pdf.py  (instalado)
+[ORIGEN] herramientas_pdf   C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\herramientas_pdf.py  (instalado)
+[ORIGEN] herramientas2_pdf  C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\herramientas2_pdf.py  (instalado)
+[ORIGEN] editor_pdf         C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\editor_pdf.py  (instalado)
+[ORIGEN] grilla_paginas     C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\grilla_paginas.py  (instalado)
+[ORIGEN] unificador_pdf     C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\unificador_pdf.py  (instalado)
+[GS] ruta_ghostscript() = C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\gs\bin\gswin64c.exe  (de la instalación)

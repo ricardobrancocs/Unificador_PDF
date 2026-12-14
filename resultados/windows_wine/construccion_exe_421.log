@@ -1,0 +1,17 @@
+== 1. fuentes -> paquete/app
+== 2. .pyc de app (unchecked-hash, Python 3.12)
+== 3. identificador de compilación y manifiesto
+Versión 4.2.1 · 5122 archivos · 414.5 MiB
+ID=e8cd5088c273
+== 4. comprobación del manifiesto
+Paquete y manifiesto coinciden (5122 archivos).
+ID=e8cd5088c273
+== 4b. fechas de los archivos normalizadas (NSIS guarda la fecha de cada archivo dentro del .exe: sin esto, dos construcciones del
+      mismo paquete no salen idénticas byte a byte; el contenido y el identificador no cambian)
+== 5. makensis (BUILD_ID=e8cd5088c273)
+warning 6010: install function "BorrarCarpetaFija" not referenced - zeroing code (258-327) out
+warning 6010: install function "QuitarSiVacia" not referenced - zeroing code (346-357) out
+== 6. resultado
+aef9955f8f0ce92464060e8ef2e7ae09efbdc099d3305d7dde2de5e233b63d21  salida/UnificadorPDF_4.2.1.exe
+-rw-r--r-- 1 root root 115464818 Dec 10 23:42 salida/UnificadorPDF_4.2.1.exe
+BUILD_ID=e8cd5088c273

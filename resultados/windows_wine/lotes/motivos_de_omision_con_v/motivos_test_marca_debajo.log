@@ -1,0 +1,29 @@
+test_debajo_con_celdas_blancas_que_tapan_la_mitad_se_ve_entera (__main__.MarcaDebajo.test_debajo_con_celdas_blancas_que_tapan_la_mitad_se_ve_entera) ... ok
+test_debajo_con_logo_sobre_fondo_blanco (__main__.MarcaDebajo.test_debajo_con_logo_sobre_fondo_blanco) ... ok
+test_debajo_con_recursos_graficos_previos_conserva_los_anteriores (__main__.MarcaDebajo.test_debajo_con_recursos_graficos_previos_conserva_los_anteriores) ... ok
+test_debajo_con_texto_vectorial_sobre_fondo_blanco_se_ve_y_sigue_siendo_texto (__main__.MarcaDebajo.test_debajo_con_texto_vectorial_sobre_fondo_blanco_se_ve_y_sigue_siendo_texto) ... ok
+test_debajo_en_hoja_transparente_sigue_yendo_realmente_debajo (__main__.MarcaDebajo.test_debajo_en_hoja_transparente_sigue_yendo_realmente_debajo)
+Hoja con mucho texto pero sin fondo: la marca va de verdad debajo (sin mezcla), como siempre. ... ok
+test_debajo_en_hojas_giradas_sobre_fondo_blanco (__main__.MarcaDebajo.test_debajo_en_hojas_giradas_sobre_fondo_blanco) ... ok
+test_debajo_en_mosaico_sobre_fondo_blanco (__main__.MarcaDebajo.test_debajo_en_mosaico_sobre_fondo_blanco) ... ok
+test_debajo_no_es_mucho_mas_lento_que_encima (__main__.MarcaDebajo.test_debajo_no_es_mucho_mas_lento_que_encima)
+Medido en la misma máquina: poner la marca debajo (con la comprobación de si queda tapada) cuesta ... ok
+test_debajo_no_tapa_el_texto_del_documento (__main__.MarcaDebajo.test_debajo_no_tapa_el_texto_del_documento) ... ok
+test_debajo_respeta_la_transparencia_pedida (__main__.MarcaDebajo.test_debajo_respeta_la_transparencia_pedida) ... ok
+test_debajo_sobre_escaneo_se_ve (__main__.MarcaDebajo.test_debajo_sobre_escaneo_se_ve) ... ok
+test_debajo_sobre_fondo_blanco_se_ve (__main__.MarcaDebajo.test_debajo_sobre_fondo_blanco_se_ve) ... ok
+test_debajo_sobre_fondo_blanco_se_ve_en_ghostscript (__main__.MarcaDebajo.test_debajo_sobre_fondo_blanco_se_ve_en_ghostscript) ... skipped 'no hay Ghostscript'
+test_debajo_sobre_fondo_blanco_se_ve_en_libreoffice (__main__.MarcaDebajo.test_debajo_sobre_fondo_blanco_se_ve_en_libreoffice) ... skipped 'no hay LibreOffice'
+test_documento_mixto_cada_hoja_se_ve (__main__.MarcaDebajo.test_documento_mixto_cada_hoja_se_ve) ... ok
+test_el_archivo_no_crece_de_mas_y_la_marca_se_guarda_una_sola_vez (__main__.MarcaDebajo.test_el_archivo_no_crece_de_mas_y_la_marca_se_guarda_una_sola_vez) ... ok
+test_el_tiempo_crece_en_linea_recta_con_las_hojas (__main__.MarcaDebajo.test_el_tiempo_crece_en_linea_recta_con_las_hojas)
+Guarda contra un coste que crezca con el cuadrado: 4 veces más hojas deben costar menos de 8 veces más. ... ok
+test_encima_nunca_usa_mezcla (__main__.MarcaDebajo.test_encima_nunca_usa_mezcla) ... ok
+test_la_marca_se_decodifica_una_sola_vez_por_documento (__main__.MarcaDebajo.test_la_marca_se_decodifica_una_sola_vez_por_documento)
+La comprobación necesita la forma de la marca; es la misma imagen en todas las hojas, así que se decodifica ... ok
+test_no_pierde_el_texto_del_documento (__main__.MarcaDebajo.test_no_pierde_el_texto_del_documento) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 46.970s
+
+OK (skipped=2)

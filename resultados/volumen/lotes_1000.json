@@ -1,0 +1,71 @@
+{
+  "n": 1000,
+  "entorno": {
+    "sistema": "Linux 6.18.44-fc-v1523",
+    "python": "3.12.3",
+    "cpus": 2,
+    "ram_gb": 7.8,
+    "etiqueta": "Linux 2 CPU / 7.8 GB (entorno de pruebas, no una PC de oficina con Windows)"
+  },
+  "crear_origen_s": 0.04,
+  "cortes": [
+    {
+      "corte": 1,
+      "terminadas_al_cortar": 336,
+      "en_curso_al_cortar": 2,
+      "trabajadores_huerfanos": 0
+    },
+    {
+      "corte": 2,
+      "terminadas_al_cortar": 713,
+      "en_curso_al_cortar": 2,
+      "trabajadores_huerfanos": 0
+    }
+  ],
+  "comprobaciones": {
+    "el_trabajo_termino": true,
+    "las_N_tareas_estan_ok": true,
+    "la_salida_tiene_exactamente_N_archivos": true,
+    "sin_duplicados_(1)": true,
+    "los_originales_no_cambiaron": true,
+    "no_queda_carpeta_de_preparacion": true,
+    "la_base_esta_integra": true,
+    "no_quedaron_trabajadores_huerfanos": true
+  },
+  "importar_s": 0.01,
+  "recuperaciones": [
+    {
+      "tareas_devueltas": 2,
+      "trabajos_pausados": 1,
+      "preparaciones_limpiadas": 2,
+      "confirmaciones_completadas": 0,
+      "confirmaciones_perdidas": 0
+    }
+  ],
+  "recuperar_y_terminar_s": 1.24,
+  "total_con_cortes_s": 4.96,
+  "final": {
+    "info": {
+      "tareas_devueltas": 2,
+      "trabajos_pausados": 1,
+      "preparaciones_limpiadas": 2,
+      "confirmaciones_completadas": 0,
+      "confirmaciones_perdidas": 0
+    },
+    "estado": "terminado",
+    "contadores": {
+      "pendiente": 0,
+      "en_curso": 0,
+      "confirmando": 0,
+      "ok": 1000,
+      "error": 0,
+      "omitido": 0,
+      "cancelado": 0,
+      "total": 1000
+    },
+    "reanudar_hasta_terminar_s": 1.17
+  },
+  "base_mb": 0.41,
+  "tareas_por_segundo_en_el_tramo_final": 231.5,
+  "todo_ok": true
+}

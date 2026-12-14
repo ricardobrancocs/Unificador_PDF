@@ -1,0 +1,31 @@
+1) Pestaña Unir: agregar archivos
+   ✓ 33 archivos en la lista
+2) Pestaña Organizar (carga automática)
+   ✓ organizador cargó 84 páginas (se omite el dañado)
+   arrastrando la página 3 al inicio con eventos de ratón…
+   ✓ la página 3 quedó primera tras arrastrar
+   ✓ rotación aplicada
+   ✓ duplicar inserta copia a continuación
+   ✓ eliminar dos páginas
+   ✓ deshacer restaura
+   ✓ rehacer vuelve a eliminar
+3) Visor de página grande
+4) Guardar el resultado organizado
+   ✓ vista previa abierta antes de guardar
+   ✓ PDF organizado con 83 páginas
+   ✓ primera página rotada 90° (Documento 2 - página 1)
+5) Pestaña Dividir
+   ✓ clic en miniatura agrega corte: '2, 4'
+   ✓ vista previa muestra 3 archivos
+   ✓ dividir creó ['con_indice_parte_01.pdf', 'con_indice_parte_02.pdf', 'con_indice_parte_03.pdf']
+6) Pestaña Herramientas: alternar y rotar
+   ✓ alternado.pdf creado
+   ✓ rotar creó 33 archivos (incluye reporte de problemas)
+7) Unir con la pestaña 1 (regresión)
+   ✓ unido.pdf creado
+8) Vista previa con aviso de calidad
+   ✓ aviso de baja resolución: «⚠ Imagen de 676×732 px, 96 ppp en la hoja: resolución baja, se verá bo…»
+   ✓ imagen nítida aprobada: «✔ Imagen de 2480×3508 px, 300 ppp en la hoja: buena calidad, también p…»
+   ✓ la imagen nítida se guardó con sus 2480 px originales
+
+RESULTADO: TODO OK

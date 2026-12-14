@@ -1,0 +1,33 @@
+truncado: antes → 6 página(s)
+    reparado: 6 págs (6 con texto) · ['se reconstruyó el índice interno del archivo', 'se corrigieron errores internos de contenido'] · perdidas []
+  ✓ truncado: se recupera lo que había
+  ✓ truncado: el resultado ya es un PDF sano (no necesita reparación)
+basura_al_inicio: antes → 6 página(s)
+    reparado: 6 págs (6 con texto) · ['se quitaron 400 bytes extraños al inicio'] · perdidas []
+  ✓ basura_al_inicio: se recuperan las 6 páginas
+  ✓ basura_al_inicio: el resultado ya es un PDF sano (no necesita reparación)
+xref_corrupto: antes → 6 página(s)
+    reparado: 6 págs (6 con texto) · ['se reconstruyó el índice interno del archivo', 'se corrigieron errores internos de contenido'] · perdidas []
+  ✓ xref_corrupto: se recuperan las 6 páginas
+  ✓ xref_corrupto: el resultado ya es un PDF sano (no necesita reparación)
+arbol_roto: antes → 2 página(s)
+    reparado: 6 págs (6 con texto) · ['se rearmó la lista de páginas (2 → 6)', 'se corrigieron errores internos de contenido'] · perdidas []
+  ✓ arbol_roto: se recuperan las 6 páginas
+  ✓ arbol_roto: el resultado ya es un PDF sano (no necesita reparación)
+contenido_danado: antes → 6 página(s)
+    reparado: 6 págs (6 con texto) · [] · perdidas []
+  ✓ contenido_danado: se recuperan las 6 páginas
+  ✓ contenido_danado: el resultado ya es un PDF sano (no necesita reparación)
+basura_total: antes → no abre página(s)
+    → no es un PDF o está totalmente dañado: no se encontró nada recuperable
+  ✓ basura_total: mensaje claro «no es un PDF o está totalmente dañado: no se encontró nada recuperable»
+RESULTADO: TODO OK
+
+[ORIGEN DEL CÓDIGO] programa instalado: C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273
+[ORIGEN] motor_pdf          C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\motor_pdf.py  (instalado)
+[ORIGEN] herramientas_pdf   C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\herramientas_pdf.py  (instalado)
+[ORIGEN] herramientas2_pdf  C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\herramientas2_pdf.py  (instalado)
+[ORIGEN] editor_pdf         C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\editor_pdf.py  (instalado)
+[ORIGEN] grilla_paginas     C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\grilla_paginas.py  (instalado)
+[ORIGEN] unificador_pdf     C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\unificador_pdf.py  (instalado)
+[GS] ruta_ghostscript() = C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\gs\bin\gswin64c.exe  (de la instalación)

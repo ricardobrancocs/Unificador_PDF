@@ -1,0 +1,15 @@
+test_admision_no_deja_pasar_si_queda_poca_memoria_libre_del_equipo (__main__.PruebasRecursos.test_admision_no_deja_pasar_si_queda_poca_memoria_libre_del_equipo) ... ok
+test_admision_siempre_deja_pasar_la_primera_y_respeta_el_presupuesto (__main__.PruebasRecursos.test_admision_siempre_deja_pasar_la_primera_y_respeta_el_presupuesto) ... ok
+test_configuracion_por_defecto_respeta_los_limites (__main__.PruebasRecursos.test_configuracion_por_defecto_respeta_los_limites) ... ok
+test_estimacion_crece_con_el_tamano_y_la_operacion (__main__.PruebasRecursos.test_estimacion_crece_con_el_tamano_y_la_operacion) ... ok
+test_job_object_limita_la_memoria_de_un_proceso (__main__.PruebasRecursos.test_job_object_limita_la_memoria_de_un_proceso) ... skipped 'Wine no hace cumplir el tope de memoria de los Job Objects (comprobado: un proceso dentro del Job reserva 600 MB con un tope de 200 y termina bien); solo se puede comprobar en Windows real'
+test_las_extensiones_de_oficina_coinciden_con_las_del_programa (__main__.PruebasRecursos.test_las_extensiones_de_oficina_coinciden_con_las_del_programa)
+El supervisor serializa LibreOffice según su propia lista (para no importar motor_pdf): no puede divergir. ... ok
+test_memoria_de_un_proceso_que_no_existe_es_none (__main__.PruebasRecursos.test_memoria_de_un_proceso_que_no_existe_es_none) ... ok
+test_memoria_libre_y_nucleos_son_razonables (__main__.PruebasRecursos.test_memoria_libre_y_nucleos_son_razonables) ... ok
+test_mide_la_memoria_de_un_proceso_ajeno (__main__.PruebasRecursos.test_mide_la_memoria_de_un_proceso_ajeno) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.688s
+
+OK (skipped=1)

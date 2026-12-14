@@ -1,0 +1,33 @@
+test_lotes_cierre_brusco | rc=0 | 3 s | Ran 1 test in 2.763s OK 
+test_lotes_cola | rc=0 | 49 s | Ran 32 tests in 48.018s OK 
+test_lotes_comun | rc=0 | 2 s | Ran 3 tests in 0.704s OK (skipped=1) 
+test_lotes_db | rc=0 | 1 s | Ran 30 tests in 0.618s OK 
+test_lotes_importar | rc=0 | 2 s | Ran 20 tests in 1.095s OK (skipped=2) 
+test_lotes_independencia | rc=0 | 2 s | Ran 8 tests in 1.352s OK 
+test_lotes_integracion_app | rc=0 | 25 s | Ran 8 tests in 22.905s OK 
+test_lotes_memoria_escala | rc=0 | 63 s | Ran 3 tests in 62.684s OK 
+test_lotes_operaciones_reales | rc=0 | 12 s | Ran 9 tests in 11.008s OK 
+test_lotes_pestana_ayudas | rc=0 | 2 s | Ran 23 tests in 0.921s OK 
+test_lotes_pestana_gui | rc=0 | 114 s | Ran 37 tests in 112.166s OK 
+test_lotes_recursos | rc=0 | 1 s | Ran 9 tests in 0.750s OK (skipped=1) 
+test_lotes_salida | rc=0 | 1 s | Ran 17 tests in 0.154s OK 
+test_lotes_servicio | rc=0 | 10 s | Ran 16 tests in 8.540s OK 
+test_lotes_trabajador | rc=0 | 25 s | Ran 23 tests in 23.973s OK 
+test_marca_debajo | rc=0 | 48 s | Ran 20 tests in 46.615s OK (skipped=2) 
+test_color_tapado | rc=0 | 24 s | Ran 34 tests in 21.934s OK 
+test_ajustes_gui | rc=0 | 14 s | Ran 22 tests in 11.525s OK 
+test_almacen | rc=0 | 4 s | Ran 81 tests in 3.616s OK 
+test_avisos_gui | rc=0 | 71 s | Ran 30 tests in 67.824s OK 
+test_censura_respaldos | rc=0 | 2 s | Ran 27 tests in 1.171s OK (skipped=1) 
+test_condiciones | rc=0 | 1 s | Ran 26 tests in 0.208s OK 
+test_enganche_motor | rc=0 | 2 s | Ran 28 tests in 0.974s OK 
+test_escala_almacen | rc=0 | 2 s | Ran 5 tests in 0.832s OK 
+test_escala_gui | rc=0 | 117 s | Ran 158 tests in 114.646s OK 
+test_escala_pantalla | rc=0 | 1 s | Ran 21 tests in 0.001s OK 
+test_fallos_y_politica | rc=0 | 2 s | Ran 34 tests in 0.607s OK 
+test_maquetacion_gui | rc=0 | 15 s | Ran 16 tests in 12.630s OK 
+test_privacidad | rc=0 | 1 s | Ran 34 tests in 0.370s OK (skipped=11) 
+test_recientes_gui | rc=0 | 105 s | Ran 68 tests in 101.513s OK (skipped=1) 
+test_refresco_gui | rc=0 | 10 s | Ran 10 tests in 8.055s OK 
+test_refuerzos_mutaciones | rc=0 | 2 s | Ran 20 tests in 0.242s OK (skipped=4) 
+FIN

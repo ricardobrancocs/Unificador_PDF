@@ -1,0 +1,24 @@
+
+solicitud.pdf
+  A) pdf2docx  abierto en LibreOffice: palabras en su sitio 33/33 · páginas 1->1 · desplazamiento mediano   0.1 pt · peor 10%    0.7 pt
+  B) LibreOffice fiel (.docx)       : palabras en su sitio 33/33 · páginas 1->1 · desplazamiento mediano  40.2 pt · peor 10%   40.2 pt
+  C) LibreOffice fiel (.odt)        : palabras en su sitio 33/33 · páginas 1->1 · desplazamiento mediano   0.0 pt · peor 10%    0.9 pt
+  D) programa «Automático» (libreoffice) .docx: palabras en su sitio 33/33 · páginas 1->1 · desplazamiento mediano   0.1 pt · peor 10%    0.7 pt
+
+formulario.pdf
+  A) pdf2docx  abierto en LibreOffice: palabras en su sitio 20/20 · páginas 1->1 · desplazamiento mediano   2.2 pt · peor 10%    3.2 pt
+  B) LibreOffice fiel (.docx)       : palabras en su sitio 20/20 · páginas 1->1 · desplazamiento mediano  41.7 pt · peor 10%   42.4 pt
+  C) LibreOffice fiel (.odt)        : palabras en su sitio 20/20 · páginas 1->1 · desplazamiento mediano   2.2 pt · peor 10%    3.2 pt
+  D) programa «Automático» (libreoffice) .docx: palabras en su sitio 20/20 · páginas 1->1 · desplazamiento mediano   2.2 pt · peor 10%    3.2 pt
+
+reporte_101.pdf
+  A) pdf2docx  abierto en LibreOffice: palabras en su sitio 76/76 · páginas 1->1 · desplazamiento mediano   1.8 pt · peor 10%    2.0 pt
+  B) LibreOffice fiel (.docx)       : palabras en su sitio 76/76 · páginas 1->1 · desplazamiento mediano  41.4 pt · peor 10%   41.5 pt
+  C) LibreOffice fiel (.odt)        : palabras en su sitio 76/76 · páginas 1->1 · desplazamiento mediano   1.8 pt · peor 10%    2.1 pt
+  D) programa «Automático» (libreoffice) .docx: palabras en su sitio 76/76 · páginas 1->1 · desplazamiento mediano   1.8 pt · peor 10%    2.0 pt
+
+con_indice.pdf
+  A) pdf2docx  abierto en LibreOffice: palabras en su sitio 438/438 · páginas 6->6 · desplazamiento mediano   1.8 pt · peor 10%    2.0 pt
+  B) LibreOffice fiel (.docx)       : palabras en su sitio 438/438 · páginas 6->6 · desplazamiento mediano  41.4 pt · peor 10%   41.5 pt
+  C) LibreOffice fiel (.odt)        : palabras en su sitio 438/438 · páginas 6->6 · desplazamiento mediano   1.8 pt · peor 10%    2.0 pt
+  D) programa «Automático» (libreoffice) .docx: palabras en su sitio 438/438 · páginas 6->6 · desplazamiento mediano   1.8 pt · peor 10%    2.0 pt

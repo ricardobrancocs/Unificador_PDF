@@ -1,0 +1,9 @@
+espacio_300 rc=0 1 s
+lotes_1000 rc=0 6 s
+lotes_10000 rc=0 37 s
+cierre_1000 rc=1 67 s
+rec_1000 rc=0 41 s
+gui_1000 rc=0 14 s
+gui_10000 rc=0 53 s
+rec_10000 rc=0 898 s
+FIN

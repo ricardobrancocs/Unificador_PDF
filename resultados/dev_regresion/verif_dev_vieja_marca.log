@@ -1,0 +1,30 @@
+Código probado: /home/claude/UnificadorPDF_4
+1) Una hoja en blanco: color y transparencia exactos
+  ✓ sobre blanco, el verde más oscuro es 209 (esperado ≈ 209; rojo sólido sería 26)
+  ✓ el rojo no se pasa de 242 (valor 239)
+  ✓ la marca NO es texto del PDF (no hay transparencia de texto que ignorar)
+  ✓ hay una imagen con la marca (1)
+2) La imagen se ve igual que el texto vectorial
+  ✓ hoja girada 0°: 6 textos/posiciones, peor caso 0.042 % de píxeles distintos (solo bordes suaves)
+  ✓ hoja girada 90°: 6 textos/posiciones, peor caso 0.088 % de píxeles distintos (solo bordes suaves)
+  ✓ hoja girada 180°: 6 textos/posiciones, peor caso 0.042 % de píxeles distintos (solo bordes suaves)
+  ✓ hoja girada 270°: 6 textos/posiciones, peor caso 0.087 % de píxeles distintos (solo bordes suaves)
+3) Hojas de tamaños distintos, mosaico, rangos y encima/debajo
+  ✓ mosaico en 5 hojas: 177 colocaciones, 1 sola imagen en el archivo
+  ✓ el archivo casi no crece (46 KB)
+  ✓ el texto del documento sigue en todas las hojas
+  ✓ 5 hojas con 3 anchos distintos → 3 imágenes (3), una por tamaño y no una por hoja
+  ✓ el archivo casi no crece (93 KB)
+  ✓ solo en las hojas 2-3: [0, 1, 1, 0, 0]
+  ✓ encima y debajo se generan sin error
+4) El original no se toca
+  ✓ el archivo de origen es idéntico (SHA-256)
+5) Abierto en LibreOffice la marca sigue siendo tenue (el fallo original)
+  ✓ LibreOffice, marca por omisión: verde más oscuro 209 (≥190 = tenue; 26 sería rojo sólido)
+  ✓ LibreOffice abre el PDF marcado con el mismo tamaño de hoja
+  ✓ no hay rojo sólido sobre el formulario (0 píxeles)
+  (información) con el modo vectorial LibreOffice muestra verde más oscuro 25: pierde la transparencia (rojo sólido)
+6) El modo vectorial sigue disponible
+  ✓ con «vectorial» el texto es texto de verdad (se puede buscar)
+
+RESULTADO: TODO OK

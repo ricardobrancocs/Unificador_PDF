@@ -1,0 +1,11 @@
+== pestana Recientes con 1000 documentos (2000 copias) · Linux 2 CPU / 7.8 GB (entorno de pruebas, no una PC de oficina con Windows)
+  poblar_carpeta_de_recuperacion           9.1215
+  abrir_la_pestana_armar_la_lista          0.2548
+  abrir_la_pestana_dibujar                 0.3074
+  refrescar_armar_la_lista                 0.2573
+  refrescar_dibujar                        0.0072
+  elegir_un_documento                      0.0085
+  cambiar_un_ajuste_y_refrescar            0.2749
+  abrir_condiciones_y_privacidad           0.4396
+  filas en la lista de documentos: 1000; memoria {'python_pico_mb': 9.0, 'rss_max_mb': 99.8}
+  comprobaciones: TODAS OK

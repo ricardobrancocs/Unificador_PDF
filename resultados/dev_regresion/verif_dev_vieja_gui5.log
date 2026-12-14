@@ -1,0 +1,18 @@
+1) Tapar la celda «A-0015» con un recuadro algo más grande que la celda
+2) Cambiar el texto «Código» de la primera celda
+   ✓ el editor muestra la página con lo tapado ya borrado (vista exacta)
+   ✓ en pantalla se ve el borde superior de la celda tapada (0, 0, 0)
+   ✓ en pantalla se ve el borde inferior de la celda tapada (118, 118, 118)
+   ✓ en pantalla se ve el borde izquierdo de la celda tapada (119, 119, 119)
+   ✓ en pantalla se ve el borde derecho de la celda tapada (119, 119, 119)
+   ✓ y el contenido de la celda ya no se ve (255, 255, 255)
+3) Guardar
+   ✓ guardado: celda borrada, fila de abajo intacta y texto cambiado
+   ✓ guardado: borde sup. presente
+   ✓ guardado: borde inf. presente
+   ✓ guardado: borde izq. presente
+   ✓ guardado: borde der. presente
+   ✓ guardado: borde sup. «Código» presente
+   ✓ guardado: borde inf. «Código» presente
+
+RESULTADO: TODO OK

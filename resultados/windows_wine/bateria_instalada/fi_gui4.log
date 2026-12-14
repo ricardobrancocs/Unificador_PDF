@@ -1,0 +1,81 @@
+1) Programa de conversión detectado
+    {'libreoffice': None, 'version': None, 'word': False, 'excel': False, 'powerpoint': False}
+   ✓ botón de arriba: «⚙ Conversión: Conversión básica  ⚠»
+   ✓ con LibreOffice se ofrece guardar en .odt
+   ✓ el diálogo ofrece 4 opciones (auto, LibreOffice, Office, incluida)
+   ✓ elegir «solo incluida» se aplica y se guarda
+   ✓ botón: «⚙ Conversión: Conversión incluida  ⚠»
+   ✓ sin LibreOffice en uso no se ofrece .odt
+   ✓ aviso en Word: «⚠ Sin LibreOffice ni Microsoft Word se usa la conversión incluida: alg…»
+   ✓ de vuelta en automático
+2) Word fiel en .odt, uno por documento
+   ✓ la opción dice «Word (.docx)  —  texto editable»
+   ✓ se crearon ['con_indice.docx', 'solicitud.docx']
+3) Word en un solo .docx, texto continuo
+   ✓ el diálogo propone .docx
+   ✓ unido.docx creado
+4) Excel «parecido al documento»
+   ✓ la casilla de «copiar texto» se oculta (ya va todo el texto)
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.
+   ✓ una hoja por documento, sin «Resumen» primero: ['con_indice', 'solicitud']
+5) Editor: abrir un documento
+   ✓ abierto con 6 páginas
+6) Escribir texto
+   ✓ aparece el cuadro para escribir sobre la página
+   ✓ texto agregado
+7) Cambiar un texto existente
+   ✓ al hacer clic sobre «Capítulo…» se puede editar ese texto
+8) Marcas, resaltado, dibujo, formas y tapar
+   ✓ ediciones: ['texto', 'cambiar', 'marca_si', 'marca_no', 'resaltar', 'trazo', 'rect', 'elipse', 'flecha', 'tapar']
+9) Deshacer / rehacer / mover / quitar
+   ✓ deshacer quita la última
+   ✓ rehacer la vuelve a poner
+      antes (299.63154689403166, 599.8781973203411, 399.5097442143727, 649.8172959805116) después (309.9847746650426, 609.6224116930573, 409.86297198538364, 659.5615103532278) sel 7 z 1.642
+   ✓ arrastrar con «Seleccionar» mueve el rectángulo
+   ✓ «Quitar lo seleccionado» lo elimina
+10) Firma dibujada e imagen
+   ✓ firma dibujada lista para colocar
+   ✓ firma e imagen colocadas en la página 2
+      imagen antes (59.68026796589522, 599.8781973203411, 179.65590742996343, 719.8538367844093) después (59.68026796589522, 599.8781973203411, 219.85079171741776, 760.0487210718636)
+   ✓ la esquina azul agranda la imagen sin deformarla
+11) Guardar con vista previa
+   ✓ vista previa del documento ya editado
+   ✓ editado.pdf guardado
+   ✓ el texto escrito está en el PDF
+   ✓ el texto cambiado reemplazó al original
+   ✓ marcas y formas dibujadas (51 trazos)
+   ✓ imagen y firma en la página 2
+   ✓ el editor sigue con el archivo guardado (se puede seguir editando)
+12) Herramientas
+   ✓ la vista previa dice cuánto pesará: Así quedará tu archivo: 24.9 MB → 824.9 KB (97 % menos). Revisa la nitidez con «100 %» o «
+   ✓ comprimido: 25491 KB → 824 KB
+13) Proteger con contraseña
+   [showwarning] Las dos contraseñas no coinciden. Escríbelas de nuevo.
+   ✓ avisa si las contraseñas no coinciden
+   ✓ protegido: pide la clave y abre con 1234
+   ✓ y no permite imprimir
+14) Quitar contraseña (con vista previa)
+   [showwarning] «con_indice_protegido.pdf»: contraseña incorrecta.
+   ✓ con la clave equivocada avisa «contraseña incorrecta»
+   ✓ desbloqueado: ya no pide clave
+15) Numerar páginas
+   ✓ numerado (sin número en la portada)
+   ✓ abajo a la derecha
+16) Marca de agua
+   ✓ marca de agua puesta (imagen con transparencia)
+17) PDF a imágenes
+   ✓ 6 PNG en la carpeta «con_indice»
+18) Borrar lo creado (el editor suelta el archivo)
+   [showinfo] Listo: 1 archivo(s) enviados a la Papelera.
+   ✓ editado.pdf a la Papelera y el editor quedó vacío
+
+RESULTADO: TODO OK
+
+[ORIGEN DEL CÓDIGO] programa instalado: C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273
+[ORIGEN] motor_pdf          C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\motor_pdf.py  (instalado)
+[ORIGEN] herramientas_pdf   C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\herramientas_pdf.py  (instalado)
+[ORIGEN] herramientas2_pdf  C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\herramientas2_pdf.py  (instalado)
+[ORIGEN] editor_pdf         C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\editor_pdf.py  (instalado)
+[ORIGEN] grilla_paginas     C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\grilla_paginas.py  (instalado)
+[ORIGEN] unificador_pdf     C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\unificador_pdf.py  (instalado)
+[GS] ruta_ghostscript() = C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\gs\bin\gswin64c.exe  (de la instalación)

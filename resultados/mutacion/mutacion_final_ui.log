@@ -1,0 +1,58 @@
+MATADO Desplazable: nunca muestra la barra  -> FAIL: test_si_no_cabe_en_alto_hay_barra_y_se_llega_hasta_abajo (test_escala_gui.Escala_1_0
+MATADO Desplazable: nunca oculta la barra  -> FAIL: test_cuando_vuelve_a_caber_la_barra_desaparece_y_se_vuelve_arriba (test_maquetacion_
+MATADO Desplazable: contenido no se estira  -> FAIL: test_si_cabe_no_hay_barra_y_el_contenido_ocupa_todo_el_alto (test_maquetacion_gui.Ba
+?? Desplazable: sin vigilante: patrón 0 veces
+MATADO Desplazable: sin reajustar  -> FAIL: test_las_listas_siguen_siendo_usables (test_escala_gui.Escala_1_0_1280x720_min.test_
+MATADO Desplazable: región de scroll no cambia  -> FAIL: test_si_no_cabe_en_alto_hay_barra_y_se_llega_hasta_abajo (test_escala_gui.Escala_1_0
+MATADO maquetación: sin ancho fijo inicial  -> FAIL: test_un_contenido_que_pide_un_ancho_distinto_del_que_recibe_no_deja_a_tk_dando_vuelt
+MATADO maquetación: el ancho no sigue al lienzo  -> FAIL: test_antes_de_calcular_nada_el_contenido_ya_mide_lo_que_el_lienzo (test_maquetacion_
+MATADO texto: sin comparar con el ancho actual  -> FAIL: test_si_el_ancho_no_cambia_no_pide_otra_maquetacion (test_maquetacion_gui.TextoQueSe
+MATADO texto: sin disyuntor  -> FAIL: test_disyuntor_un_texto_que_cambia_sin_parar_se_deja_quieto (test_maquetacion_gui.Te
+MATADO Desplazable: tareas en el widget hijo  -> FAIL: test_cancelar_todo_desde_la_ventana_y_destruirla_no_falla (test_maquetacion_gui.SeCi
+MATADO Desplazable: sin guarda de destrucción  -> FAIL: test_una_tarea_pendiente_de_un_contenedor_destruido_no_da_error (test_maquetacion_gu
+MATADO paneles cerrados se arman  -> FAIL: test_con_los_paneles_cerrados_no_los_arma (test_refresco_gui.RefrescoSinTrabajoRepet
+MATADO panel abierto no se refresca  -> FAIL: test_el_panel_que_esta_abierto_si_se_refresca (test_refresco_gui.RefrescoSinTrabajoR
+MATADO panel no se arma al abrirlo  -> FAIL: test_condiciones_se_abre_y_explica_con_los_ajustes_de_ahora (test_ajustes_gui.Ajuste
+MATADO refrescar lee dos veces  -> FAIL: test_cambiar_un_ajuste_tampoco_lee_las_copias_mas_de_una_vez (test_refresco_gui.Refr
+MATADO ajustes: siempre limpia  -> FAIL: test_cambiar_la_politica_o_el_limite_por_documento_no_limpia_la_carpeta (test_refres
+MATADO ajustes: nunca limpia  -> FAIL: test_bajar_un_limite_si_limpia_y_se_nota (test_refresco_gui.RefrescoSinTrabajoRepeti
+MATADO ajustes: sube limite y limpia mal  -> FAIL: test_bajar_un_limite_si_limpia_y_se_nota (test_refresco_gui.RefrescoSinTrabajoRepeti
+MATADO ajustes: política no se guarda  -> FAIL: test_condiciones_se_abre_y_explica_con_los_ajustes_de_ahora (test_ajustes_gui.Ajuste
+MATADO ajustes: límite por documento no se guarda  -> FAIL: test_al_cambiar_un_ajuste_el_panel_se_actualiza (test_ajustes_gui.AjustesNuevos.test
+MATADO lista: no marca lo que pasa del límite  -> FAIL: test_un_documento_que_pasa_el_limite_se_marca_en_la_lista (test_ajustes_gui.AjustesN
+MATADO lista: marca todo  -> FAIL: test_subir_el_limite_quita_la_marca_sin_reanotar (test_ajustes_gui.AjustesNuevos.tes
+MATADO borrar todo: sin confirmar  -> FAIL: test_la_pregunta_dice_que_se_borra_y_que_los_documentos_no_se_tocan (test_ajustes_gu
+MATADO borrar todo: no borra  -> FAIL: test_en_la_carpeta_solo_quedan_los_ajustes_y_carpetas_vacias (test_ajustes_gui.Ajust
+MATADO avisos: no se muestran  -> FAIL: test_la_pestana_recientes_lo_deja_a_la_vista (test_avisos_gui.ContinuarYAvisar.test_
+MATADO avisos: sin límite de líneas  -> FAIL: test_la_pestana_recientes_resume_en_cuatro_y_cuenta_el_resto (test_avisos_gui.Muchos
+MATADO avisos: detenido se explica como guardado  -> FAIL: test_queda_registrado_como_detenido (test_avisos_gui.Detener.test_queda_registrado_c
+MATADO escala: filas sin escalar  -> FAIL: test_las_filas_son_mas_altas_que_la_letra (test_escala_gui.Escala_1_25_1366x768_max.
+MATADO escala: px no escala  -> FAIL: test_las_filas_son_mas_altas_que_la_letra (test_escala_gui.Escala_1_25_1366x768_max.
+MATADO escala: mínimo de ventana fijo  -> FAIL: test_el_minimo_es_el_de_la_funcion (test_escala_gui.ElTamanoInicialSigueLaFuncion.te
+MATADO escala: tamaño inicial fijo  -> FAIL: test_el_minimo_es_el_de_la_funcion (test_escala_gui.ElTamanoInicialSigueLaFuncion.te
+MATADO escala: pestañas no se compactan  -> FAIL: test_las_pestanas_usan_el_aspecto_menos_compacto_que_cabe (test_escala_gui.Escala_1_
+MATADO escala: pestañas siempre cortas  -> FAIL: test_las_pestanas_usan_el_aspecto_menos_compacto_que_cabe (test_escala_gui.Escala_1_
+MATADO escala: pestañas sin cambiar el texto  -> FAIL: test_el_texto_y_el_relleno_de_las_pestanas_son_los_de_su_nivel (test_escala_gui.Esca
+MATADO escala: pestañas sin cambiar el relleno  -> FAIL: test_el_texto_y_el_relleno_de_las_pestanas_son_los_de_su_nivel (test_escala_gui.Esca
+MATADO escala: encabezado sin acortar  -> FAIL: test_el_encabezado_no_se_corta (test_escala_gui.Escala_1_0_1280x720_min.test_el_enca
+MATADO escala: encabezado nunca cambia  -> FAIL: test_el_encabezado_no_se_corta (test_escala_gui.Escala_1_0_1280x720_min.test_el_enca
+MATADO escala: encabezado sin escuchar  -> FAIL: test_el_encabezado_no_se_corta (test_escala_gui.Escala_1_0_1280x720_min.test_el_enca
+MATADO escala: pestañas sin escuchar  -> FAIL: test_las_pestanas_usan_el_aspecto_menos_compacto_que_cabe (test_escala_gui.Escala_1_
+MATADO arranque: sin mantenimiento  -> FAIL: test_el_mantenimiento_corre_en_segundo_plano_y_no_retrasa_la_ventana (test_recientes
+MATADO arranque: mantenimiento en el hilo principal bloquea  -> FAIL: test_el_mantenimiento_corre_en_segundo_plano_y_no_retrasa_la_ventana (test_recientes
+MATADO aviso copia: también los detenidos  -> FAIL: test_no_hay_ademas_un_cuadro_de_sin_copia_ni_pregunta (test_avisos_gui.Detener.test_
+MATADO aviso copia: no avisa  -> ERROR: test_el_cuadro_sale_antes_del_resumen_final (test_avisos_gui.ContinuarYAvisar.test_
+MATADO aviso copia: sin límite de líneas  -> FAIL: test_el_cuadro_lista_seis_y_dice_cuantos_mas (test_avisos_gui.MuchosArchivosSinCopia
+MATADO aviso copia: no marca como visto  -> FAIL: test_el_cuadro_sale_una_sola_vez (test_avisos_gui.MuchosArchivosSinCopia.test_el_cua
+MATADO censura: borra todas las copias  -> FAIL: test_al_decir_que_si_se_borran_solo_esas_copias (test_avisos_gui.CensurarConCopiasPr
+MATADO censura: borra sin preguntar  -> ERROR: test_restaurar_una_copia_anterior_al_censurado_pide_confirmacion_clara (test_avisos
+MATADO censura: no ofrece borrar  -> FAIL: test_si_dice_que_no_el_documento_no_cambia_y_si_dice_que_si_vuelve_el_texto (test_av
+MATADO censura: sí a la pregunta invertido  -> ERROR: test_restaurar_una_copia_anterior_al_censurado_pide_confirmacion_clara (test_avisos
+MATADO trabajo: avisa en cada cambio  -> FAIL: test_avisa_una_sola_vez_aunque_el_editor_lo_intente_tres_veces (test_avisos_gui.Trab
+MATADO trabajo: no avisa  -> FAIL: test_avisa_una_sola_vez_aunque_el_editor_lo_intente_tres_veces (test_avisos_gui.Trab
+MATADO trabajo: no recuerda que avisó  -> FAIL: test_avisa_una_sola_vez_aunque_el_editor_lo_intente_tres_veces (test_avisos_gui.Trab
+MATADO trabajo: sin aviso al fallar  -> FAIL: test_avisa_una_sola_vez_aunque_el_editor_lo_intente_tres_veces (test_avisos_gui.Trab
+MATADO pregunta: sin respuesta continúa  -> FAIL: test_si_nadie_contesta_se_detiene_y_el_original_no_se_toca (test_avisos_gui.Pregunta
+MATADO pregunta: respuesta invertida  -> FAIL: test_no_detiene_y_deja_el_original (test_avisos_gui.PreguntarYNo.test_no_detiene_y_d
+MATADO pregunta: no despierta al trabajo  -> FAIL: test_no_detiene_y_deja_el_original (test_avisos_gui.PreguntarYNo.test_no_detiene_y_d
+[ui] vivos (0): [] | patrones malos: ['Desplazable: sin vigilante']

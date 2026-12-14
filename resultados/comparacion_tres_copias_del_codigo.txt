@@ -1,0 +1,21 @@
+Comparación byte a byte de los 20 módulos .py: fuentes ↔ paquete del .exe ↔ .deb instalado
+= compilacion_pdf.py 876c0570331914e8
+= editor_pdf.py 6c3324e6e162fc56
+= grilla_paginas.py aebf405f96bd393c
+= herramientas2_pdf.py 4d14bd65b8fb788e
+= herramientas_pdf.py 5e8226ba55a273d9
+= lotes_catalogo.py 6c995e40764ef96c
+= lotes_cola.py 57255f285b23bb02
+= lotes_db.py 8b6444f8bc234786
+= lotes_importar.py 9d5280b8be9fcb07
+= lotes_operaciones.py 36d1cfe268af2e6a
+= lotes_pestana.py e6ccae5eba1e9f91
+= lotes_recursos.py 32c0421e6584c82c
+= lotes_salida.py 768839cfc3069f4a
+= lotes_servicio.py 256c7c1058b2bec9
+= lotes_trabajador.py 8e05b068ac17bd21
+= motor_pdf.py 91cbd80604bd7484
+= pestana_recientes.py 040e0d94d74ed941
+= plataforma.py d7256d031770ff0e
+= recuperacion_pdf.py a8007dfb41fdf06f
+= unificador_pdf.py f6e3589a8c6883c6

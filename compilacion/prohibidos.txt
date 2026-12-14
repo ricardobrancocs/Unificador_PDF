@@ -1,0 +1,6 @@
+# Rutas (relativas al paquete) que NO deben existir en el .exe. generar_compilacion.py --prohibidos se niega a construir si están.
+# 3.3.1 (H-26): sobrantes demostrados como no usados
+runtime/lib/python3.12      # pip, setuptools, wheel, packaging (fuera de sys.path)
+runtime/lib/python3.12/*
+runtime/library/lib/nmake   # plantillas nmake de Tcl
+runtime/library/lib/nmake/*

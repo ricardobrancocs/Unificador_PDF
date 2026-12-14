@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Unificador PDF
+GenericName=Unir, editar y convertir PDF
+Comment=Une, organiza, divide, edita y convierte PDF sin internet
+Exec=unificador-pdf %F
+Icon=unificador-pdf
+Terminal=false
+Categories=Office;
+MimeType=application/pdf;
+Keywords=pdf;unir;dividir;editar;ocr;comprimir;convertir;firmar;
+StartupNotify=true
+StartupWMClass=Unificador_pdf

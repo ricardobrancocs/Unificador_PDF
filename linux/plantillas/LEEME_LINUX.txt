@@ -1,0 +1,88 @@
+UNIFICADOR PDF para Linux (paquete .deb)
+========================================
+
+Es el mismo programa que en Windows: une, organiza, divide, edita y convierte PDF.
+Funciona en tu equipo, sin publicidad ni telemetría y sin enviar tus documentos a ningún sitio.
+Solo se conecta a internet si TÚ aceptas descargar, una única vez, el modelo de traducción (unos 90 MB).
+
+
+QUÉ NECESITA
+------------
+ - Ubuntu 24.04 o más nuevo, o Debian 13 o más nuevo (y derivados como Linux Mint), de 64 bits (amd64).
+   No hay versión para equipos ARM (por ejemplo, Raspberry Pi).
+ - Un escritorio gráfico. En Wayland hace falta XWayland (lo normal es que ya esté; si el programa
+   avisa de que no hay pantalla, instala el paquete «xwayland»).
+ - No necesita instalar Python: el programa trae el suyo y no toca el de tu sistema. La ventana la dibuja el
+   Tcl/Tk 8.6 de tu distribución (paquetes «libtcl8.6» y «libtk8.6», que apt instala solo): así usa las
+   fuentes de tu sistema y dibuja bien los símbolos.
+
+
+INSTALAR
+--------
+Abre una terminal en la carpeta donde descargaste el archivo y escribe:
+
+    sudo apt install ./unificador-pdf_VERSION_amd64.deb
+
+(sustituye VERSION por la del nombre de tu archivo). Usa «apt install ./archivo», con el «./», y no
+«dpkg -i»: así apt instala solos los programas que le faltan (Ghostscript y algunas bibliotecas).
+
+Para Word, Excel y PowerPoint se recomienda LibreOffice. Si no lo tienes:
+
+    sudo apt install libreoffice-writer libreoffice-calc libreoffice-impress
+
+Sin LibreOffice el programa funciona igual con PDF e imágenes; solo se pierde convertir esos documentos.
+
+
+ABRIR
+-----
+ - Busca «Unificador PDF» en el menú de aplicaciones, o
+ - escribe en una terminal:  unificador-pdf
+
+
+DESINSTALAR
+-----------
+    sudo apt remove unificador-pdf
+
+Tus ajustes, tus modelos de traducción y tus copias de seguridad NO se borran (están en tu carpeta personal, no en el paquete).
+Si también quieres borrarlos, elimina tú mismo estas dos carpetas:
+
+    ~/.config/UnificadorPDF          (ajustes y registro)
+    ~/.local/share/UnificadorPDF     (modelos de traducción, historial de lotes y la carpeta «recuperacion»:
+                                      documentos recientes, copias de seguridad de versiones anteriores de tus
+                                      archivos y trabajo del editor sin guardar)
+
+Las copias de seguridad son copias exactas de tus PDF: si trabajas con datos sensibles y ya no las quieres, también
+puedes borrarlas desde el programa (pestaña «7 · Recientes» → «Borrar todas las copias»).
+Desde la 4.2.1 la carpeta «recuperacion» se crea solo para tu cuenta (carpetas 0700 y archivos 0600; si una versión anterior las dejó abiertas, se corrigen al abrir el programa)
+y en «7 · Recientes» → ⚙ Ajustes → «Privacidad» ves dónde está y quién puede leerla. El programa NO cifra las copias: si necesitas protegerlas ante un robo o una pérdida del equipo,
+usa el cifrado de disco de tu sistema (LUKS) o el de tu carpeta personal. «Borrar todos los datos de recuperación…» elimina copias, lista de recientes, trabajo sin guardar y las rutas guardadas;
+no tocará tus documentos. En discos SSD o con registro de cambios no se puede garantizar un borrado seguro.
+
+
+DIFERENCIAS CON LA VERSIÓN DE WINDOWS
+-------------------------------------
+ - «Quitar» a la papelera: usa la papelera de tu escritorio (estándar freedesktop). Si no se puede mandar
+   un archivo a la papelera, el programa te lo avisa; nunca borra de forma permanente.
+ - Procesar por lotes: el límite de memoria de cada trabajador es «suave». El programa mide el uso y detiene
+   al trabajador que se pase, pero Linux no impone un tope duro como Windows. En equipos con poca memoria
+   usa menos trabajadores.
+ - Word y Excel se convierten solo con LibreOffice. No existe la conversión con Microsoft Office.
+ - Los tipos de letra se adaptan a los de tu sistema (DejaVu, Liberation, Noto, Ubuntu...).
+
+
+LÍMITES CONOCIDOS
+-----------------
+ - Se probó el programa y el paquete en Ubuntu 24.04 con una pantalla virtual (Xvfb), no en un escritorio
+   real con ratón y teclado. El comportamiento exacto en GNOME, KDE y Wayland no está comprobado. Si algo se ve
+   o se comporta raro, es información valiosa: dime qué distribución y escritorio usas.
+ - Arrastrar archivos a la ventana: se comprobó entre dos ventanas con un ratón simulado (incluye nombres con
+   espacios, tildes, % y #), pero no soltando desde Nautilus, Dolphin o Thunar. Si no funciona en tu gestor
+   de archivos, usa los botones «+ Archivos» y «Carpeta…».
+ - Debian 13 y Linux Mint no se han probado todavía.
+
+
+LICENCIAS
+---------
+Los componentes que incluye el paquete y sus licencias están en /usr/share/doc/unificador-pdf/COMPONENTES.txt
+y /usr/share/doc/unificador-pdf/copyright. PyMuPDF y pymupdf4llm se distribuyen bajo AGPL-3.0; el código del
+programa va incluido en el paquete como archivos .py legibles.

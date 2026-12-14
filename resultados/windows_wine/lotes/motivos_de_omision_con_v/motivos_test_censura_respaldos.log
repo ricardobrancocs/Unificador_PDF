@@ -1,0 +1,33 @@
+test_encuentra_el_texto_en_copias_que_no_son_pdf (__main__.AuditarContenido.test_encuentra_el_texto_en_copias_que_no_son_pdf) ... ok
+test_encuentra_el_texto_en_el_trabajo_sin_guardar (__main__.AuditarContenido.test_encuentra_el_texto_en_el_trabajo_sin_guardar) ... ok
+test_encuentra_el_texto_en_las_copias_aunque_cambien_mayusculas_y_tildes (__main__.AuditarContenido.test_encuentra_el_texto_en_las_copias_aunque_cambien_mayusculas_y_tildes) ... ok
+test_encuentra_el_texto_en_temporales_huerfanos_del_almacen (__main__.AuditarContenido.test_encuentra_el_texto_en_temporales_huerfanos_del_almacen) ... ok
+test_no_marca_las_copias_que_ya_no_tienen_el_texto (__main__.AuditarContenido.test_no_marca_las_copias_que_ya_no_tienen_el_texto) ... ok
+test_restringe_a_un_archivo_si_se_indica (__main__.AuditarContenido.test_restringe_a_un_archivo_si_se_indica) ... ok
+test_sin_textos_o_sin_almacen_no_falla (__main__.AuditarContenido.test_sin_textos_o_sin_almacen_no_falla) ... ok
+test_una_copia_ilegible_no_rompe_la_auditoria (__main__.AuditarContenido.test_una_copia_ilegible_no_rompe_la_auditoria) ... ok
+test_censurar_encima_de_un_resultado_con_copias_previas_las_marca_y_avisa (__main__.CensurarYTaparEnElMotor.test_censurar_encima_de_un_resultado_con_copias_previas_las_marca_y_avisa) ... ok
+test_dentro_de_una_vista_previa_el_aviso_de_respaldos_no_hace_nada (__main__.CensurarYTaparEnElMotor.test_dentro_de_una_vista_previa_el_aviso_de_respaldos_no_hace_nada)
+mutante: «censura: aviso dentro de una copia previa» (la protección existe aunque hoy la vista previa no llame al aviso) ... ok
+test_el_aviso_dice_cuantas_copias_todavia_contienen_el_texto_censurado (__main__.CensurarYTaparEnElMotor.test_el_aviso_dice_cuantas_copias_todavia_contienen_el_texto_censurado) ... ok
+test_en_todo_el_almacen_el_texto_solo_esta_en_las_copias_previas_avisadas (__main__.CensurarYTaparEnElMotor.test_en_todo_el_almacen_el_texto_solo_esta_en_las_copias_previas_avisadas) ... ok
+test_la_vista_previa_de_censurar_no_marca_ni_avisa (__main__.CensurarYTaparEnElMotor.test_la_vista_previa_de_censurar_no_marca_ni_avisa) ... ok
+test_otras_ediciones_en_el_mismo_archivo_siguen_guardando_copia_y_no_se_marcan (__main__.CensurarYTaparEnElMotor.test_otras_ediciones_en_el_mismo_archivo_siguen_guardando_copia_y_no_se_marcan) ... ok
+test_sin_copias_previas_no_hay_aviso_y_no_queda_nada_en_el_almacen (__main__.CensurarYTaparEnElMotor.test_sin_copias_previas_no_hay_aviso_y_no_queda_nada_en_el_almacen) ... ok
+test_tapar_en_el_editor_sobre_el_mismo_archivo_marca_las_copias_previas (__main__.CensurarYTaparEnElMotor.test_tapar_en_el_editor_sobre_el_mismo_archivo_marca_las_copias_previas) ... ok
+test_tapar_no_deja_copia_de_lo_que_reemplaza_ni_el_texto_en_otro_sitio (__main__.CensurarYTaparEnElMotor.test_tapar_no_deja_copia_de_lo_que_reemplaza_ni_el_texto_en_otro_sitio) ... ok
+test_un_error_al_marcar_no_impide_censurar (__main__.CensurarYTaparEnElMotor.test_un_error_al_marcar_no_impide_censurar) ... ok
+test_borrar_las_marcadas_no_borra_el_documento (__main__.MarcarCopiasPrevias.test_borrar_las_marcadas_no_borra_el_documento) ... ok
+test_borrar_solo_las_marcadas_deja_las_posteriores_y_las_de_otros_archivos (__main__.MarcarCopiasPrevias.test_borrar_solo_las_marcadas_deja_las_posteriores_y_las_de_otros_archivos) ... ok
+test_la_copia_marcada_sigue_siendo_valida_y_restaurable (__main__.MarcarCopiasPrevias.test_la_copia_marcada_sigue_siendo_valida_y_restaurable) ... ok
+test_marca_las_copias_de_ese_archivo_y_devuelve_cuantas (__main__.MarcarCopiasPrevias.test_marca_las_copias_de_ese_archivo_y_devuelve_cuantas) ... ok
+test_marcar_dos_veces_no_cambia_la_fecha_de_la_marca (__main__.MarcarCopiasPrevias.test_marcar_dos_veces_no_cambia_la_fecha_de_la_marca) ... ok
+test_no_marca_copias_de_otros_archivos (__main__.MarcarCopiasPrevias.test_no_marca_copias_de_otros_archivos) ... ok
+test_reescribir_la_meta_la_deja_privada (__main__.MarcarCopiasPrevias.test_reescribir_la_meta_la_deja_privada) ... skipped 'permisos de Linux/macOS'
+test_sin_copias_no_hay_nada_que_marcar (__main__.MarcarCopiasPrevias.test_sin_copias_no_hay_nada_que_marcar) ... ok
+test_una_copia_hecha_despues_no_queda_marcada (__main__.MarcarCopiasPrevias.test_una_copia_hecha_despues_no_queda_marcada) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 1.198s
+
+OK (skipped=1)

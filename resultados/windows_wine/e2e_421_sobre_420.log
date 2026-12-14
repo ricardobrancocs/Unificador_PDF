@@ -1,0 +1,54 @@
+=== Prueba de punta a punta con el .exe 4.2.1 REAL sobre una instalación 4.2.0 real (Wine 9.0)
+  .exe: /home/claude/build/salida/UnificadorPDF_4.2.1.exe
+  SHA-256 del .exe: aef9955f8f0ce92464060e8ef2e7ae09efbdc099d3305d7dde2de5e233b63d21 (115464818 bytes)
+  ✓ el .exe es el esperado (SHA-256 igual al del manifiesto)
+  ✓ punto de partida: programa-4.2.0-1204895f0280 instalada por el .exe 4.2.0 real (listo.txt = «4.2.0 1204895f0280»)
+  ✓ punto de partida: «Aplicaciones instaladas» dice 4.2.0 (4.2.0)
+  SHA-256 antes: {'recuperacion_recientes': 'c3f73b47ec92', 'recuperacion_copia': '64e7b30cd27d', 'recuperacion_meta': '1a177a8e5f5d', 'recuperacion_trabajo': '436352aaaab6', 'ajustes': '44136fa355b3', 'modelo.bin': '3084c33a0b65', 'metadata': 'ba5fbe7f6231', 'ajeno': '216aeb54031c'}
+
+E1) ejecutar el .exe 4.2.1 sobre la 4.2.0 ya instalada (con el programa 4.2.0 CERRADO)
+     rc=0, 37 s (el instalador termina cuando abre el programa; hay que cerrar lo que abrió)
+  ✓ el programa se abrió desde la carpeta de la compilación nueva (1 proceso)
+  ✓ no se abrió nada desde la carpeta de la 4.2.0
+  ✓ existe programa-4.2.1-e8cd5088c273
+  ✓ listo.txt = «4.2.1 e8cd5088c273»
+  ✓ app\compilacion.json y desinstalar.exe presentes
+  ✓ programa-4.2.0-1204895f0280 retirada (carpeta ya no existe)
+  ✓ sin carpetas «programa-*» sobrantes (.borrar/.preparando/4.2.0) []
+  ✓ intacto (SHA-256 igual): recuperacion_recientes
+  ✓ intacto (SHA-256 igual): recuperacion_copia
+  ✓ intacto (SHA-256 igual): recuperacion_meta
+  ✓ intacto (SHA-256 igual): recuperacion_trabajo
+  ✓ intacto (SHA-256 igual): ajustes
+  ✓ intacto (SHA-256 igual): modelo.bin
+  ✓ intacto (SHA-256 igual): metadata
+  ✓ intacto (SHA-256 igual): ajeno
+  ✓ Aplicaciones instaladas: versión 4.2.1, compilación e8cd5088c273, ubicación nueva ({'Comments': 'Compilaci�n e8cd5088c273', 'DisplayIcon': 'C:\\users\\root\\AppData\\Local\\UnificadorPDF\\programa-4.2.1-e8cd5088c273\\app\\icono.ico', 'DisplayName': 'Unificador PDF', 'DisplayVersion': '4.2.1', 'InstallLocation': 'C:\\users\\root\\AppData\\Local\\UnificadorPDF\\programa-4.2.1-e8cd5088c273', 'NoModify': '0x1', 'NoRepair': '0x1', 'Publisher': 'Uso libre', 'UninstallString': '"C:\\users\\root\\AppData\\Local\\UnificadorPDF\\programa-4.2.1-e8cd5088c273\\desinstalar.exe"'})
+  ✓ acceso del menú Inicio al día
+  ✓ 4.2.1: el mantenimiento al abrir (Python de Windows) borró los 3 restos viejos de un cierre brusco
+  ✓ 4.2.1: el resto reciente NO se tocó (podría estar escribiéndolo otra ventana)
+     comprobación rápida: Unificador PDF — comprobación de la instalación | Versión: 4.2.1 · compilación: e8cd5088c273 | Resultado: la instalación coincide con su compilación (75 archivos revisados).  [1.02 s en total, con el arranque de Python y de Wine]
+  ✓ la instalación hecha por el .exe final: comprobación rápida = coincide
+     comprobación rápida (2.ª vez): Unificador PDF — comprobación de la instalación | Versión: 4.2.1 · compilación: e8cd5088c273 | Resultado: la instalación coincide con su compilación (75 archivos revisados).  [0.62 s en total, con el arranque de Python y de Wine]
+  ✓ la instalación hecha por el .exe final: comprobación rápida (2.ª vez) = coincide
+     comprobación completa: Unificador PDF — comprobación de la instalación | Versión: 4.2.1 · compilación: e8cd5088c273 | Resultado: la instalación coincide con su compilación (5122 archivos revisados).  [17.66 s en total, con el arranque de Python y de Wine]
+  ✓ la instalación hecha por el .exe final: comprobación completa = coincide
+
+E2) volver a ejecutar el MISMO .exe: no reinstala (el árbol no cambia) y abre el programa
+  ✓ se abrió el programa
+  ✓ el contenido de la instalación no cambió (5125 archivos)
+
+E3) desinstalar con el desinstalar.exe REAL, en silencio (/S): conserva ajustes y modelos
+  ✓ la carpeta del programa desapareció
+  ✓ acceso del menú Inicio quitado
+  ✓ entrada de «Aplicaciones instaladas» quitada
+  ✓ intacto tras desinstalar (SHA-256 igual): recuperacion_recientes
+  ✓ intacto tras desinstalar (SHA-256 igual): recuperacion_copia
+  ✓ intacto tras desinstalar (SHA-256 igual): recuperacion_meta
+  ✓ intacto tras desinstalar (SHA-256 igual): recuperacion_trabajo
+  ✓ intacto tras desinstalar (SHA-256 igual): ajustes
+  ✓ intacto tras desinstalar (SHA-256 igual): modelo.bin
+  ✓ intacto tras desinstalar (SHA-256 igual): metadata
+  ✓ intacto tras desinstalar (SHA-256 igual): ajeno
+
+RESULTADO: OK — 0 fallo(s)

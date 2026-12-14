@@ -1,0 +1,63 @@
+{
+  "n": 10000,
+  "entorno": {
+    "sistema": "Linux 6.18.44-fc-v1523",
+    "python": "3.12.3",
+    "cpus": 2,
+    "ram_gb": 7.8,
+    "etiqueta": "Linux 2 CPU / 7.8 GB (entorno de pruebas, no una PC de oficina con Windows)"
+  },
+  "comprobaciones": {
+    "ronda_1_una_copia_por_documento": true,
+    "ronda_2_dos_copias_por_documento": true,
+    "todos_los_documentos_validos": true,
+    "todos_tienen_la_version_nueva": true,
+    "recientes_tope_1000": true,
+    "recientes_lo_ultimo_primero": true,
+    "recientes_traen_tamano": true,
+    "cada_documento_tiene_2_copias": true,
+    "auditar_un_documento_encuentra_sus_2_copias": true,
+    "trabajo_una_ranura_por_documento": true,
+    "trabajo_quitar_deja_el_resto": true,
+    "restaurar_devuelve_el_contenido_exacto": true,
+    "restaurar_dejo_lo_anterior_como_version": true,
+    "limite_total_se_respeta": true,
+    "limite_total_no_dejo_el_almacen_vacio": true,
+    "limite_por_documento_continua_sin_copia": true,
+    "limite_por_documento_queda_registrado": true,
+    "permisos_no_necesitaron_arreglos": true,
+    "revisar_privacidad_responde": true,
+    "borrar_todo_no_deja_nada": true,
+    "borrar_todo_no_toca_los_documentos": true
+  },
+  "tiempos_s": {
+    "crear_documentos": 1.5734,
+    "ronda_1_reemplazar": 279.4456,
+    "ronda_2_reemplazar": 560.3437,
+    "verificar_documentos": 3.9212,
+    "recientes_listar": 0.0271,
+    "versiones_listar_todas": 1.4017,
+    "uso_bytes": 1.9544,
+    "versiones_de_un_documento_ms_medio": 26.22,
+    "auditar_un_documento": 0.1459,
+    "trabajo_guardar_N_ranuras": 5.1072,
+    "trabajo_listar": 1.2809,
+    "trabajo_quitar_10_por_ciento": 0.0905,
+    "restaurar_100": 8.5056,
+    "limpiar_con_tope_de_1_MB": 9.492,
+    "proteger_recorrido_completo": 0.3566,
+    "revisar_privacidad": 1.7617,
+    "borrar_todo": 2.8376
+  },
+  "ms_por_documento_con_copia": 56.03,
+  "copias": 20000,
+  "uso_mb": 16.42,
+  "disco_real_almacen_mb": 21.75,
+  "copias_tras_limpiar": 1217,
+  "uso_antes_de_limpiar_mb": 16.5,
+  "memoria": {
+    "python_pico_mb": 71.2,
+    "rss_max_mb": 261.9
+  },
+  "todo_ok": true
+}

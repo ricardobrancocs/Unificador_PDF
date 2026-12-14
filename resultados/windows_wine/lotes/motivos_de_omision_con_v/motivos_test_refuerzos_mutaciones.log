@@ -1,0 +1,43 @@
+test_auditar_un_documento_no_mira_el_trabajo_de_otro (__main__.AuditoriaDeUnSoloDocumento.test_auditar_un_documento_no_mira_el_trabajo_de_otro)
+mutante: «censura: auditoría ignora el archivo pedido» ... ok
+test_borrar_todo_quita_el_diario_aunque_un_temporal_no_se_haya_podido_borrar (__main__.BorrarTodoNoDejaElDiarioAunqueUnTemporalSigaVivo.test_borrar_todo_quita_el_diario_aunque_un_temporal_no_se_haya_podido_borrar)
+mutante: «borrar todo: deja el diario» (un temporal con fecha futura se respeta al limpiar; el diario no debe quedar) ... ok
+test_borrar_todo_quita_tambien_el_diario_de_temporales (__main__.BorrarTodoYElDiario.test_borrar_todo_quita_tambien_el_diario_de_temporales)
+mutante: «borrar todo: deja el diario» ... ok
+test_la_carpeta_nace_0700_sin_depender_de_corregirla_despues (__main__.CarpetaNuevaNaceCerrada.test_la_carpeta_nace_0700_sin_depender_de_corregirla_despues)
+mutante: «privacidad: carpeta 0755» (sin una ventana en la que otra cuenta pueda entrar mientras se corrige) ... skipped 'los permisos 0700/0600 son de Linux/macOS'
+test_un_documento_apuntado_en_el_diario_no_se_borra (__main__.DiarioDeTemporalesExternos.test_un_documento_apuntado_en_el_diario_no_se_borra)
+mutante: «privacidad: diario puede borrar cualquier archivo» ... ok
+test_un_nombre_con_el_prefijo_pero_otra_extension_tampoco (__main__.DiarioDeTemporalesExternos.test_un_nombre_con_el_prefijo_pero_otra_extension_tampoco)
+mutante: «privacidad: diario puede borrar cualquier extensión» ... ok
+test_un_temporal_de_verdad_si_se_borra (__main__.DiarioDeTemporalesExternos.test_un_temporal_de_verdad_si_se_borra) ... ok
+test_un_tmp_ajeno_sin_el_prefijo_del_programa_tampoco (__main__.DiarioDeTemporalesExternos.test_un_tmp_ajeno_sin_el_prefijo_del_programa_tampoco)
+mutante: «privacidad: diario puede borrar cualquier archivo» (un «.tmp» de otro programa, junto al documento) ... ok
+test_mantenimiento_cierra_los_permisos_abiertos (__main__.MantenimientoAlAbrir.test_mantenimiento_cierra_los_permisos_abiertos)
+mutante: «privacidad: mantenimiento sin proteger» ... skipped 'los permisos 0700/0600 son de Linux/macOS'
+test_mantenimiento_quita_los_temporales_viejos_y_cuenta_lo_que_hizo (__main__.MantenimientoAlAbrir.test_mantenimiento_quita_los_temporales_viejos_y_cuenta_lo_que_hizo)
+mutante: «privacidad: mantenimiento sin temporales» ... ok
+test_una_carpeta_abierta_se_cierra_en_cuanto_se_escribe_en_ella (__main__.PermisosAlEscribir.test_una_carpeta_abierta_se_cierra_en_cuanto_se_escribe_en_ella)
+mutante: «privacidad: no corrige carpeta abierta» (sin esperar al mantenimiento del próximo arranque) ... skipped 'los permisos 0700/0600 son de Linux/macOS'
+test_lo_mas_nuevo_va_primero (__main__.RegistroDeAvisos.test_lo_mas_nuevo_va_primero)
+mutante: «fallos: orden al revés» ... ok
+test_olvidar_los_avisos_tambien_pone_el_contador_en_cero (__main__.RegistroDeAvisos.test_olvidar_los_avisos_tambien_pone_el_contador_en_cero)
+mutante: «fallos: olvidar no reinicia total» ... ok
+test_el_documento_restaurado_conserva_los_permisos_que_tenia (__main__.RestaurarConservaLosPermisos.test_el_documento_restaurado_conserva_los_permisos_que_tenia)
+mutante: «restaurar: no conserva los permisos del original» ... skipped 'los permisos 0700/0600 son de Linux/macOS'
+test_cuenta_los_documentos_que_solo_estan_en_el_trabajo_sin_guardar (__main__.TextoDeLaRevisionDePrivacidad.test_cuenta_los_documentos_que_solo_estan_en_el_trabajo_sin_guardar)
+mutante: «privacidad: rutas sin trabajos» ... ok
+test_cuenta_los_documentos_que_solo_estan_en_recientes (__main__.TextoDeLaRevisionDePrivacidad.test_cuenta_los_documentos_que_solo_estan_en_recientes)
+mutante: «privacidad: rutas sin recientes» ... ok
+test_dice_con_claridad_que_no_cifra_y_que_hacer (__main__.TextoDeLaRevisionDePrivacidad.test_dice_con_claridad_que_no_cifra_y_que_hacer)
+mutante: «privacidad: no menciona que no cifra» ... ok
+test_un_mismo_documento_en_varios_sitios_cuenta_una_vez (__main__.TextoDeLaRevisionDePrivacidad.test_un_mismo_documento_en_varios_sitios_cuenta_una_vez) ... ok
+test_cada_politica_se_explica_distinto (__main__.TextosDeLasCondiciones.test_cada_politica_se_explica_distinto)
+mutante: «condiciones: detener no se explica» ... ok
+test_marcar_vistos_un_tipo_deja_sin_ver_los_demas (__main__.VistoPorTipo.test_marcar_vistos_un_tipo_deja_sin_ver_los_demas)
+mutante: «fallos: marcar visto ignora tipo» (el aviso de censura no debe apagar el de una copia que falló) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.236s
+
+OK (skipped=4)

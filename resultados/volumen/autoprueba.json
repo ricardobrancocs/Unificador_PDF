@@ -1,0 +1,73 @@
+{
+  "entorno": {
+    "sistema": "Linux 6.18.44-fc-v1523",
+    "python": "3.12.3",
+    "cpus": 2,
+    "ram_gb": 7.8,
+    "etiqueta": "Linux 2 CPU / 7.8 GB (entorno de pruebas, no una PC de oficina con Windows)"
+  },
+  "rondas": [
+    {
+      "documentos_validos": 100,
+      "restos_antes": 0,
+      "json_invalidos": 1,
+      "json_en_temporales": 0,
+      "json_invalidos_rutas": [
+        "versiones/45eb647a62afcd30-1796960758912-000054-784e22/meta.json"
+      ],
+      "copias": 88,
+      "copias_danadas": 0,
+      "recientes": 89,
+      "trabajos": 88,
+      "restos_despues": 0,
+      "json_invalidos_despues": 1,
+      "copias_listadas_despues": 88,
+      "carpeta_modo_ok": true,
+      "ronda": 1,
+      "vivio_s": 0.23
+    },
+    {
+      "documentos_validos": 100,
+      "restos_antes": 1,
+      "json_invalidos": 2,
+      "json_en_temporales": 0,
+      "json_invalidos_rutas": [
+        "versiones/e41dcf665101373a-1796960759722-000122-3fe7d4/meta.json",
+        "versiones/45eb647a62afcd30-1796960758912-000054-784e22/meta.json"
+      ],
+      "copias": 313,
+      "copias_danadas": 0,
+      "recientes": 100,
+      "trabajos": 100,
+      "restos_despues": 0,
+      "json_invalidos_despues": 2,
+      "copias_listadas_despues": 313,
+      "carpeta_modo_ok": true,
+      "ronda": 2,
+      "vivio_s": 0.83
+    },
+    {
+      "documentos_validos": 100,
+      "restos_antes": 0,
+      "json_invalidos": 2,
+      "json_en_temporales": 0,
+      "json_invalidos_rutas": [
+        "versiones/e41dcf665101373a-1796960759722-000122-3fe7d4/meta.json",
+        "versiones/45eb647a62afcd30-1796960758912-000054-784e22/meta.json"
+      ],
+      "copias": 494,
+      "copias_danadas": 0,
+      "recientes": 100,
+      "trabajos": 100,
+      "restos_despues": 0,
+      "json_invalidos_despues": 2,
+      "copias_listadas_despues": 494,
+      "carpeta_modo_ok": true,
+      "ronda": 3,
+      "vivio_s": 0.84
+    }
+  ],
+  "documentos": 100,
+  "restos_que_dejaron_los_cortes": 1,
+  "todo_ok": false
+}

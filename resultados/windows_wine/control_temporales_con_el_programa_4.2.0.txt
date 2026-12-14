@@ -1,0 +1,2 @@
+CONTROL con el programa 4.2.0 real: restos viejos que SIGUEN ahí tras 40 s abierto: 3 de 3
+=> la comprobación nueva del e2e (los 3 desaparecen) FALLARÍA con la 4.2.0: la prueba puede detectar la ausencia del mantenimiento

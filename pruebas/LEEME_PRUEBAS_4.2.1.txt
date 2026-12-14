@@ -1,0 +1,31 @@
+Pruebas de Unificador PDF 4.2.1 («Recuperación reforzada»)
+=========================================================
+
+Se escribieron y ejecutaron en Linux (Ubuntu 24.04, 2 CPU / 8 GB, pantalla virtual Xvfb) y, las de Windows, con Wine 9.0. NINGUNA se ejecutó en un Windows real ni en un escritorio Linux real.
+Casi todas tienen rutas del entorno de desarrollo (/home/claude/…, /tmp/…); hay que ajustarlas para usarlas en otro equipo.
+
+  pruebas_recuperacion/     580 pruebas  (cd pruebas_recuperacion/.. && python -W error -m unittest discover -s pruebas_recuperacion; NO uses «-t .»)
+      test_almacen (81), test_enganche_motor (28), test_recientes_gui (68), test_censura_respaldos (27), test_condiciones (26), test_fallos_y_politica (34), test_privacidad (34),
+      test_escala_pantalla (21), test_escala_almacen (5), test_escala_gui (158), test_maquetacion_gui (16), test_ajustes_gui (22), test_avisos_gui (30), test_refresco_gui (10),
+      test_refuerzos_mutaciones (20). Las de interfaz (…_gui) manejan la aplicación real con Tk y un ratón simulado y necesitan DISPLAY (Xvfb); sin él se omiten.
+  pruebas_volumen/          volumen_recuperacion.py, volumen_gui.py, volumen_lotes.py, cierre_inesperado.py, espacio.py: guiones de 1 000 y 10 000 documentos, cierres con SIGKILL y disco lleno de verdad.
+                            Uso: python volumen_recuperacion.py 10000 · python volumen_gui.py 10000 · python volumen_lotes.py 10000 --cortes 3 · python cierre_inesperado.py 40 1000 · python espacio.py 300
+                            (necesitan DISPLAY los de interfaz; espacio.py monta un tmpfs de 3 MB y por eso necesita permisos de root).
+  mutacion/                 mutar_421.py (159 mutantes del código nuevo: almacén 63, motor 20, plataforma 19, interfaz 57; el «sin vigilante», corregido, tiene su propio registro) y todo_421.sh.
+  mutacion_4.2.0_almacen_motor_ui/   los guiones de la 4.2.0 (mutar.py, mutar_motor.py, mutar_ui.py), para referencia.
+  pruebas_color_tapado/, pruebas_linux/, pruebas_deb/, pruebas_marca/   sin cambios respecto a la 4.2.0 (color: 34, Linux: 56, .deb: 20 + 7, marca: 20).
+  verif_dev_421.sh, verif_instalado_421.sh                   las baterías contra el código de desarrollo y contra el .deb instalado.
+  e2e_exe_4.2.1_sobre_4.2.0.py                               punta a punta con el .exe 4.2.1 REAL sobre una instalación 4.2.0 REAL en Wine (38 comprobaciones); preparar_antes_420.py y control_temporales_420.py preparan el prefijo
+                                                             y hacen el control con el programa 4.2.0.
+  instalar_grande_421.py, bateria_instalada_wine.sh, wine_lotes_421.sh, wine_todo_421.sh   instalar el .exe en Wine y correr las baterías y las pruebas con el Python de Windows.
+  gen_verif_exe_421.py, armar_entrega_421.py, capturar_escala.py, correr.sh   inventario del .exe, armado de esta entrega, capturas de pantalla con escala simulada, corridas de volumen.
+  instalador_heredado_de_4.2.0_no_repetido/                  la batería de 53 comprobaciones del desinstalador y sus mutantes: SIN CAMBIOS y NO repetida en 4.2.1 (el .nsi solo cambió el número de versión).
+
+Variables: UNIFICADOR_CODIGO (carpeta del código a probar), UNIFICADOR_RECUPERACION (carpeta de copias), UNIFICADOR_PYTHON, UNIFICADOR_GS, DEB, PREFIJO_WINE.
+
+Método (honestidad):
+- Los fallos que aparecieron se escribieron como prueba antes de corregirlos. NO TODO el código nuevo se escribió así: el contenedor desplazable, el cableado de los ajustes y la compactación de la barra de pestañas
+  se escribieron antes o a la vez que sus pruebas; después los cubrí con pruebas y mutaciones (INFORME_v4.2.1.md, sección 5).
+- Las primeras corridas de 10 000 documentos con la interfaz y la primera de «cierres inesperados» con el comprobador antiguo se conservan en resultados/volumen/primera_corrida_comprobador_viejo/ (la de cierres dio «HAY FALLOS» por un defecto de mi comprobador).
+- Los tiempos de interfaz con 10 000 documentos variaron entre corridas; el informe da el rango de tres corridas.
+- Lo que NO se probó está en INFORME_v4.2.1.md, sección 6.

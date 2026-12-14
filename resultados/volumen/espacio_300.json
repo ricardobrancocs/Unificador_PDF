@@ -1,0 +1,104 @@
+{
+  "entorno": {
+    "sistema": "Linux 6.18.44-fc-v1523",
+    "python": "3.12.3",
+    "cpus": 2,
+    "ram_gb": 7.8,
+    "etiqueta": "Linux 2 CPU / 7.8 GB (entorno de pruebas, no una PC de oficina con Windows)"
+  },
+  "metodo": "tmpfs de 3 MB montado como disco de la carpeta de recuperación",
+  "escenarios": {
+    "continuar": {
+      "datos": {
+        "documentos": 300,
+        "reemplazados": 300,
+        "detenidos_por_falta_de_copia": 0,
+        "excepciones_otras": 0,
+        "con_version_nueva": 300,
+        "intactos_con_el_original": 0,
+        "pdf_validos": 300,
+        "copias_guardadas": 69,
+        "copias_danadas": 0,
+        "restos_en_la_carpeta": 0,
+        "fallos_registrados": 231,
+        "fallos_total_contado": 231,
+        "libre_kb_al_final": 32
+      },
+      "comprobaciones": {
+        "ningun_documento_a_medias": true,
+        "no_hubo_excepciones_inesperadas": true,
+        "ninguna_copia_danada": true,
+        "sin_restos_a_medias": true,
+        "el_disco_se_lleno_de_verdad": true,
+        "hay_aviso_de_lo_que_no_se_copio": true,
+        "todo_se_reemplazo": true,
+        "registro_con_tope": true,
+        "cada_falta_de_copia_contada": true,
+        "tras_liberar_espacio_vuelve_a_copiar": true,
+        "guardar_trabajo_sin_espacio_no_lanza": true
+      },
+      "ok": true
+    },
+    "preguntar": {
+      "datos": {
+        "documentos": 300,
+        "reemplazados": 69,
+        "detenidos_por_falta_de_copia": 231,
+        "excepciones_otras": 0,
+        "con_version_nueva": 69,
+        "intactos_con_el_original": 231,
+        "pdf_validos": 300,
+        "copias_guardadas": 69,
+        "copias_danadas": 0,
+        "restos_en_la_carpeta": 0,
+        "fallos_registrados": 231,
+        "fallos_total_contado": 231,
+        "libre_kb_al_final": 32
+      },
+      "comprobaciones": {
+        "ningun_documento_a_medias": true,
+        "no_hubo_excepciones_inesperadas": true,
+        "ninguna_copia_danada": true,
+        "sin_restos_a_medias": true,
+        "el_disco_se_lleno_de_verdad": true,
+        "hay_aviso_de_lo_que_no_se_copio": true,
+        "lo_sin_copia_no_se_toco": true,
+        "lo_respaldado_si_se_reemplazo": true,
+        "tras_liberar_espacio_vuelve_a_copiar": true,
+        "guardar_trabajo_sin_espacio_no_lanza": true
+      },
+      "ok": true
+    },
+    "detener": {
+      "datos": {
+        "documentos": 300,
+        "reemplazados": 69,
+        "detenidos_por_falta_de_copia": 231,
+        "excepciones_otras": 0,
+        "con_version_nueva": 69,
+        "intactos_con_el_original": 231,
+        "pdf_validos": 300,
+        "copias_guardadas": 69,
+        "copias_danadas": 0,
+        "restos_en_la_carpeta": 0,
+        "fallos_registrados": 231,
+        "fallos_total_contado": 231,
+        "libre_kb_al_final": 32
+      },
+      "comprobaciones": {
+        "ningun_documento_a_medias": true,
+        "no_hubo_excepciones_inesperadas": true,
+        "ninguna_copia_danada": true,
+        "sin_restos_a_medias": true,
+        "el_disco_se_lleno_de_verdad": true,
+        "hay_aviso_de_lo_que_no_se_copio": true,
+        "lo_sin_copia_no_se_toco": true,
+        "lo_respaldado_si_se_reemplazo": true,
+        "tras_liberar_espacio_vuelve_a_copiar": true,
+        "guardar_trabajo_sin_espacio_no_lanza": true
+      },
+      "ok": true
+    }
+  },
+  "todo_ok": true
+}

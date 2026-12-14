@@ -1,0 +1,22 @@
+1) Tapar la celda «A-0015» con un recuadro algo más grande que la celda
+2) Cambiar el texto «Código» de la primera celda
+   ✓ el editor muestra la página con lo tapado ya borrado (vista exacta)
+3) Guardar
+   ✓ guardado: celda borrada, fila de abajo intacta y texto cambiado
+   ✓ guardado: borde sup. presente
+   ✓ guardado: borde inf. presente
+   ✓ guardado: borde izq. presente
+   ✓ guardado: borde der. presente
+   ✓ guardado: borde sup. «Código» presente
+   ✓ guardado: borde inf. «Código» presente
+
+RESULTADO: TODO OK
+
+[ORIGEN DEL CÓDIGO] programa instalado: C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273
+[ORIGEN] motor_pdf          C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\motor_pdf.py  (instalado)
+[ORIGEN] herramientas_pdf   C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\herramientas_pdf.py  (instalado)
+[ORIGEN] herramientas2_pdf  C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\herramientas2_pdf.py  (instalado)
+[ORIGEN] editor_pdf         C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\editor_pdf.py  (instalado)
+[ORIGEN] grilla_paginas     C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\grilla_paginas.py  (instalado)
+[ORIGEN] unificador_pdf     C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\unificador_pdf.py  (instalado)
+[GS] ruta_ghostscript() = C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\gs\bin\gswin64c.exe  (de la instalación)

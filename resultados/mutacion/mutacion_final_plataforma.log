@@ -1,0 +1,20 @@
+MATADO escala: sin tope inferior  -> FAIL: test_por_debajo_de_100_no_se_encoge (test_escala_pantalla.EscalaDePantalla.test_por_
+MATADO escala: sin tope superior  -> FAIL: test_infinito_tiene_tope (test_escala_pantalla.EscalaDePantalla.test_infinito_tiene_
+MATADO escala: sin redondear  -> FAIL: test_el_ruido_de_milimetros_se_redondea (test_escala_pantalla.EscalaDePantalla.test_
+MATADO escala: NaN  -> FAIL: test_un_valor_que_no_es_numero_es_100 (test_escala_pantalla.EscalaDePantalla.test_un
+MATADO escala: error devuelve otra cosa  -> FAIL: test_si_la_consulta_falla_es_100 (test_escala_pantalla.EscalaDePantalla.test_si_la_c
+MATADO geometría: ancho sin escala  -> FAIL: test_a_mayor_escala_el_minimo_crece_en_pixeles_hasta_donde_cabe (test_escala_pantall
+MATADO geometría: alto sin escala  -> FAIL: test_a_mayor_escala_el_minimo_crece_en_pixeles_hasta_donde_cabe (test_escala_pantall
+MATADO geometría: mínimo ancho sin escala  -> FAIL: test_a_mayor_escala_el_minimo_crece_en_pixeles_hasta_donde_cabe (test_escala_pantall
+MATADO geometría: mínimo alto sin escala  -> FAIL: test_a_mayor_escala_el_minimo_crece_en_pixeles_hasta_donde_cabe (test_escala_pantall
+MATADO geometría: mínimo mayor que la ventana  -> FAIL: test_el_minimo_nunca_supera_el_tamano_inicial_ni_la_pantalla (test_escala_pantalla.G
+MATADO geometría: tapa la barra de tareas  -> FAIL: test_nunca_se_sale_de_la_pantalla (test_escala_pantalla.GeometriaInicial.test_nunca_
+MATADO geometría: se sale de la pantalla  -> FAIL: test_el_minimo_nunca_supera_el_tamano_inicial_ni_la_pantalla (test_escala_pantalla.G
+MATADO geometría: ventana en una esquina  -> FAIL: test_la_ventana_queda_centrada (test_escala_pantalla.GeometriaInicial.test_la_ventan
+MATADO pestañas: elige siempre el primero  -> FAIL: test_elige_el_primer_nivel_que_cabe (test_escala_pantalla.Pestanas.test_elige_el_pri
+MATADO pestañas: elige siempre el último  -> FAIL: test_elige_el_primer_nivel_que_cabe (test_escala_pantalla.Pestanas.test_elige_el_pri
+MATADO pestañas: compara mal  -> FAIL: test_elige_el_primer_nivel_que_cabe (test_escala_pantalla.Pestanas.test_elige_el_pri
+MATADO pestañas: corto no quita número  -> FAIL: test_texto_corto_quita_el_numero (test_escala_pantalla.Pestanas.test_texto_corto_qui
+MATADO pestañas: último nivel no es corto  -> FAIL: test_hay_cuatro_niveles_cada_vez_mas_compactos (test_escala_pantalla.Pestanas.test_h
+MATADO pestañas: niveles sin compactar  -> FAIL: test_hay_cuatro_niveles_cada_vez_mas_compactos (test_escala_pantalla.Pestanas.test_h
+[plataforma] vivos (0): [] | patrones malos: []

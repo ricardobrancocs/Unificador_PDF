@@ -1,0 +1,17 @@
+seguridad | rc=0 | ✓=0 ✗=0 | fuera_de_instalación=0 | 9 s | 
+seguridad(log propio) | ✓=102 ✗=0 | RESULTADO: TODO OK
+marca | rc=0 | ✓=17 ✗=0 | fuera_de_instalación=0 | 10 s | RESULTADO: TODO OK
+integridad | rc=0 | ✓=370 ✗=0 | fuera_de_instalación=0 | 7 s | RESULTADO: TODO OK
+cancelar | rc=0 | ✓=44 ✗=0 | fuera_de_instalación=0 | 16 s | RESULTADO: TODO OK
+nuevo | rc=0 | ✓=22 ✗=0 | fuera_de_instalación=0 | 7 s | RESULTADO: TODO OK
+extras | rc=0 | ✓=38 ✗=0 | fuera_de_instalación=0 | 6 s | RESULTADO: TODO OK
+reparar | rc=0 | ✓=11 ✗=0 | fuera_de_instalación=0 | 2 s | RESULTADO: TODO OK
+ocr | rc=0 | ✓=13 ✗=0 | fuera_de_instalación=0 | 20 s | RESULTADO: TODO OK
+gui_win | rc=0 | ✓=20 ✗=0 | fuera_de_instalación=0 | 131 s | RESULTADO: TODO OK
+gui3 | rc=0 | ✓=18 ✗=0 | fuera_de_instalación=0 | 21 s | RESULTADO: TODO OK
+gui4 | rc=0 | ✓=45 ✗=0 | fuera_de_instalación=0 | 67 s | RESULTADO: TODO OK
+gui5 | rc=0 | ✓=8 ✗=0 | fuera_de_instalación=0 | 10 s | RESULTADO: TODO OK
+gui6 | rc=0 | ✓=21 ✗=0 | fuera_de_instalación=0 | 61 s | RESULTADO: TODO OK
+gui7 | rc=0 | ✓=35 ✗=0 | fuera_de_instalación=0 | 79 s | RESULTADO: TODO OK
+motor_win | rc=0 | ✓=19 ✗=0 | fuera_de_instalación=0 | 10 s | RESULTADO: TODO OK
+FIN

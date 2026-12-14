@@ -1,0 +1,7 @@
+# MANIFIESTO SHA-256 del ejecutable UnificadorPDF_4.2.1.exe — versión 4.2.1, compilación e8cd5088c273
+# Generado el 2026-12-10 con hashlib DESPUÉS de comprobar el contenido del .exe con verificar_exe.py (no se copió ningún hash de otro archivo).
+# Las pruebas y evidencias están en ../INFORME_v4.2.1.md y en ../resultados/.
+#
+# Datos del .exe: 115464818 bytes · compilado el 2026-12-10 con makensis v3.09-4 (NSIS 3.09), fechas de los archivos normalizadas (SOURCE_DATE_EPOCH).
+
+aef9955f8f0ce92464060e8ef2e7ae09efbdc099d3305d7dde2de5e233b63d21  UnificadorPDF_4.2.1.exe

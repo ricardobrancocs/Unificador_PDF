@@ -1,0 +1,49 @@
+[organizar] ok (0.08s) salidas=1 errores=[('danado.pdf', 'no se pudo abrir (archivo dañado o formato no compatible)')]
+   ✓ 6 páginas (la del dañado se omite): 6
+   ✓ orden correcto ['Capítulo 6', 'Documento', 'Capítulo 1', 'Capítulo 1', '', 'Capítulo 3']
+   ✓ rotaciones [0, 90, 0, 180, 270, 0]
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[organizar→word] ok (3.07s) salidas=1 errores=[]
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.
+[organizar→excel] ok (1.10s) salidas=1 errores=[]
+   ✓ Word y Excel creados
+[organizar pesado] ok (0.84s) salidas=1 errores=[]
+   pico de RAM hasta aquí: 0 MB, tamaño 259 MB
+[dividir cada_pagina ''] ok (0.04s) salidas=6 errores=[]
+   ✓ 6 archivos ['con_indice_pag_01.pdf', 'con_indice_pag_02.pdf', 'con_indice_pag_03.pdf', 'con_indice_pag_04.pdf'] páginas [1, 1, 1, 1, 1, 1]
+[dividir cada_n '4'] ok (0.02s) salidas=2 errores=[]
+   ✓ 2 archivos ['con_indice_parte_01.pdf', 'con_indice_parte_02.pdf'] páginas [4, 2]
+[dividir despues_de '2, 4'] ok (0.03s) salidas=3 errores=[]
+   ✓ 3 archivos ['con_indice_parte_01.pdf', 'con_indice_parte_02.pdf', 'con_indice_parte_03.pdf'] páginas [2, 2, 2]
+[dividir rangos '1-2, 5, 6-'] ok (0.02s) salidas=3 errores=[]
+   ✓ 3 archivos ['con_indice_parte_01_pags_1-2.pdf', 'con_indice_parte_02_pag_5.pdf', 'con_indice_parte_03_pag_6.pdf'] páginas [2, 1, 1]
+[dividir extraer '1-2, 5'] ok (0.01s) salidas=1 errores=[]
+   ✓ 1 archivos ['con_indice_extracto.pdf'] páginas [3]
+[dividir marcadores '1'] ok (0.03s) salidas=3 errores=[]
+   ✓ 3 archivos ['con_indice_01 - Capítulo 1.pdf', 'con_indice_02 - Capítulo 2.pdf', 'con_indice_03 - Capítulo 3.pdf'] páginas [2, 2, 2]
+[dividir marcadores '2'] ok (0.02s) salidas=3 errores=[]
+   ✓ 3 archivos ['con_indice_01 - Inicio.pdf', 'con_indice_02 - Sección 1.1.pdf', 'con_indice_03 - Sección 2.1.pdf'] páginas [1, 2, 3]
+[dividir tamano 30MB] ok (0.45s) salidas=4 errores=[]
+   ✓ partes [25.8, 25.8, 25.8, 5.2] MB, 16 páginas en total
+   ✓ '' -> Escribe las páginas, por ejemplo: 1-3, 5, 8-10
+   ✓ 'abc' -> No entiendo «abc». Usa números y guiones, por ejemplo: 1-3, 5, 8-10
+   ✓ '9' -> La página 9 no existe: el PDF tiene 6 páginas.
+   ✓ '5-2' -> El rango «5-2» está al revés (escribe el número menor primero).
+   ✓ '0-3' -> Las páginas empiezan en 1.
+[alternar] ok (0.03s) salidas=1 errores=[]
+   ✓ alternar páginas 4 = 3+1
+   primeras: ['Documento 2 - página 1', 'Documento 3 - página 1', 'Documento 2 - página 2', 'Documento 2 - página 3']
+[rotar] ok (0.06s) salidas=2 errores=[('con_clave.pdf', 'está protegido con contraseña')]
+   ✓ rotaciones impares [90, 0, 90, 0, 90, 0]
+[unir pdf] ok (2.20s) salidas=1 errores=[('con_clave.pdf', 'está protegido con contraseña'), ('danado.pdf', 'no se pudo abrir (archivo dañado o formato no compatible)'), ('vacio.pdf', 'no se pudo abrir (archivo dañado o formato no compatible)')]
+
+RESULTADO: TODO OK
+
+[ORIGEN DEL CÓDIGO] programa instalado: C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273
+[ORIGEN] motor_pdf          C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\motor_pdf.py  (instalado)
+[ORIGEN] herramientas_pdf   C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\herramientas_pdf.py  (instalado)
+[ORIGEN] herramientas2_pdf  C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\herramientas2_pdf.py  (instalado)
+[ORIGEN] editor_pdf         C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\editor_pdf.py  (instalado)
+[ORIGEN] grilla_paginas     C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\grilla_paginas.py  (instalado)
+[ORIGEN] unificador_pdf     C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\unificador_pdf.py  (instalado)
+[GS] ruta_ghostscript() = C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\gs\bin\gswin64c.exe  (de la instalación)

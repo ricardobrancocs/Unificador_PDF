@@ -1,0 +1,21 @@
+MATADO política: detener ignorada  -> FAIL: test_con_detener_el_original_no_se_toca_y_el_mensaje_dice_por_que (test_fallos_y_pol
+MATADO política: siempre detener  -> ERROR: test_si_ni_siquiera_se_pueden_leer_los_ajustes_la_operacion_continua (test_fallos_y
+MATADO política: error leyendo ajustes detiene  -> ERROR: test_si_ni_siquiera_se_pueden_leer_los_ajustes_la_operacion_continua (test_fallos_y
+MATADO política: preguntar sin respuesta continúa  -> FAIL: test_preguntar_sin_nadie_que_responda_se_comporta_como_detener (test_fallos_y_politi
+MATADO política: error al preguntar continúa  -> FAIL: test_si_la_pregunta_falla_se_protege_el_original (test_fallos_y_politica.PoliticaEnE
+MATADO política: respuesta sin recordar  -> FAIL: test_preguntar_consulta_una_sola_vez_por_operacion_y_se_acuerda (test_fallos_y_polit
+MATADO política: respuesta invertida  -> ERROR: test_la_respuesta_de_una_operacion_no_vale_para_la_siguiente (test_fallos_y_politic
+MATADO política: resolución invertida  -> FAIL: test_el_aviso_dice_si_se_continuo_o_se_detuvo (test_fallos_y_politica.PoliticaEnElMo
+MATADO política: no resuelve el fallo  -> FAIL: test_el_aviso_dice_si_se_continuo_o_se_detuvo (test_fallos_y_politica.PoliticaEnElMo
+MATADO política: sin aviso al continuar  -> FAIL: test_continuar_reemplaza_y_deja_aviso_visible (test_fallos_y_politica.PoliticaEnElMo
+MATADO política: error raro sin registrar  -> FAIL: test_un_error_imprevisto_se_registra_con_su_tipo_y_la_operacion_continua (test_fallo
+MATADO política: error raro se traga el aviso  -> FAIL: test_con_detener_el_original_no_se_toca_y_el_mensaje_dice_por_que (test_fallos_y_pol
+MATADO política: detener deja el temporal  -> FAIL: test_detener_con_error_de_disco_tambien_protege (test_fallos_y_politica.PoliticaEnEl
+MATADO política: copia grande sin aviso (códigos)  -> FAIL: test_cada_hilo_tiene_su_propia_respuesta (test_fallos_y_politica.PoliticaEnElMotor.t
+MATADO censura: no marca las copias previas  -> ERROR: test_el_aviso_dice_cuantas_copias_todavia_contienen_el_texto_censurado (test_censur
+MATADO censura: no registra el aviso  -> ERROR: test_el_aviso_dice_cuantas_copias_todavia_contienen_el_texto_censurado (test_censur
+MATADO censura: no avisa en el registro  -> FAIL: test_censurar_encima_de_un_resultado_con_copias_previas_las_marca_y_avisa (test_cens
+MATADO censura: no audita el contenido  -> FAIL: test_el_aviso_dice_cuantas_copias_todavia_contienen_el_texto_censurado (test_censura
+MATADO censura: no cuenta cantidad  -> FAIL: test_censurar_encima_de_un_resultado_con_copias_previas_las_marca_y_avisa (test_cens
+MATADO censura: aviso dentro de una copia previa  -> FAIL: test_dentro_de_una_vista_previa_el_aviso_de_respaldos_no_hace_nada (test_censura_res
+[motor] vivos (0): [] | patrones malos: []

@@ -1,0 +1,31 @@
+{
+  "n": 10000,
+  "entorno": {
+    "sistema": "Linux 6.18.44-fc-v1478",
+    "python": "3.12.3",
+    "cpus": 2,
+    "ram_gb": 7.8,
+    "etiqueta": "Linux 2 CPU / 7.8 GB (entorno de pruebas, no una PC de oficina con Windows)"
+  },
+  "tiempos_s": {
+    "poblar_carpeta_de_recuperacion": 189.7041,
+    "abrir_la_pestana_primera_vez": 23.1264,
+    "refrescar_la_pestana": 8.5706,
+    "elegir_un_documento": 0.0398,
+    "cambiar_un_ajuste_y_refrescar": 17.6309,
+    "abrir_condiciones_y_privacidad": 6.7289
+  },
+  "comprobaciones": {
+    "la_lista_muestra_algo_acotado": true,
+    "al_elegir_se_ven_sus_versiones": true,
+    "los_avisos_de_la_sesion_se_ven": true,
+    "el_trabajo_sin_guardar_se_ve": true
+  },
+  "copias": 20000,
+  "filas_en_la_lista_de_documentos": 10000,
+  "memoria": {
+    "python_pico_mb": 75.1,
+    "rss_max_mb": 326.5
+  },
+  "todo_ok": true
+}

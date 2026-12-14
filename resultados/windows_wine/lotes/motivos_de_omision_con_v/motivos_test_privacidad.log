@@ -1,0 +1,40 @@
+test_con_la_carpeta_inexistente_no_falla (__main__.BorrarTodo.test_con_la_carpeta_inexistente_no_falla) ... ok
+test_no_queda_ninguna_ruta_ni_copia_solo_los_ajustes (__main__.BorrarTodo.test_no_queda_ninguna_ruta_ni_copia_solo_los_ajustes) ... ok
+test_no_toca_los_documentos_del_usuario (__main__.BorrarTodo.test_no_toca_los_documentos_del_usuario) ... ok
+test_tambien_olvida_los_avisos_de_la_sesion (__main__.BorrarTodo.test_tambien_olvida_los_avisos_de_la_sesion) ... ok
+test_guardar_copia_en_otro_sitio_sale_con_los_permisos_normales_no_0600 (__main__.PermisosRestrictivos.test_guardar_copia_en_otro_sitio_sale_con_los_permisos_normales_no_0600) ... skipped 'los permisos 0700/0600 son de Linux/macOS (en Windows manda la ACL de la carpeta del usuario)'
+test_las_carpetas_son_0700_y_los_archivos_0600 (__main__.PermisosRestrictivos.test_las_carpetas_son_0700_y_los_archivos_0600) ... skipped 'los permisos 0700/0600 son de Linux/macOS (en Windows manda la ACL de la carpeta del usuario)'
+test_las_copias_y_su_meta_son_privadas (__main__.PermisosRestrictivos.test_las_copias_y_su_meta_son_privadas) ... skipped 'los permisos 0700/0600 son de Linux/macOS (en Windows manda la ACL de la carpeta del usuario)'
+test_los_ajustes_no_contienen_rutas (__main__.PermisosRestrictivos.test_los_ajustes_no_contienen_rutas) ... skipped 'los permisos 0700/0600 son de Linux/macOS (en Windows manda la ACL de la carpeta del usuario)'
+test_proteger_corrige_lo_que_otra_version_dejo_abierto (__main__.PermisosRestrictivos.test_proteger_corrige_lo_que_otra_version_dejo_abierto) ... skipped 'los permisos 0700/0600 son de Linux/macOS (en Windows manda la ACL de la carpeta del usuario)'
+test_proteger_no_sigue_enlaces_simbolicos (__main__.PermisosRestrictivos.test_proteger_no_sigue_enlaces_simbolicos) ... skipped 'los permisos 0700/0600 son de Linux/macOS (en Windows manda la ACL de la carpeta del usuario)'
+test_proteger_no_toca_nada_si_ya_estaba_bien (__main__.PermisosRestrictivos.test_proteger_no_toca_nada_si_ya_estaba_bien) ... skipped 'los permisos 0700/0600 son de Linux/macOS (en Windows manda la ACL de la carpeta del usuario)'
+test_restaurar_conserva_los_permisos_del_documento (__main__.PermisosRestrictivos.test_restaurar_conserva_los_permisos_del_documento) ... skipped 'los permisos 0700/0600 son de Linux/macOS (en Windows manda la ACL de la carpeta del usuario)'
+test_todo_lo_que_se_crea_queda_privado_aunque_el_umask_sea_abierto (__main__.PermisosRestrictivos.test_todo_lo_que_se_crea_queda_privado_aunque_el_umask_sea_abierto) ... skipped 'los permisos 0700/0600 son de Linux/macOS (en Windows manda la ACL de la carpeta del usuario)'
+test_una_carpeta_que_no_existe_no_es_un_error (__main__.PermisosRestrictivos.test_una_carpeta_que_no_existe_no_es_un_error) ... skipped 'los permisos 0700/0600 son de Linux/macOS (en Windows manda la ACL de la carpeta del usuario)'
+test_avisa_si_la_carpeta_esta_en_un_servicio_de_nube_sincronizada (__main__.RevisionDePrivacidad.test_avisa_si_la_carpeta_esta_en_un_servicio_de_nube_sincronizada) ... ok
+test_avisa_si_la_carpeta_esta_en_una_unidad_de_red (__main__.RevisionDePrivacidad.test_avisa_si_la_carpeta_esta_en_una_unidad_de_red) ... ok
+test_avisa_si_la_carpeta_la_eligio_la_variable_de_entorno (__main__.RevisionDePrivacidad.test_avisa_si_la_carpeta_la_eligio_la_variable_de_entorno) ... ok
+test_avisa_si_los_permisos_estan_abiertos_y_deja_de_avisar_al_corregirlos (__main__.RevisionDePrivacidad.test_avisa_si_los_permisos_estan_abiertos_y_deja_de_avisar_al_corregirlos) ... skipped 'los permisos 0700/0600 son de Linux/macOS (en Windows manda la ACL de la carpeta del usuario)'
+test_cada_hallazgo_tiene_nivel_y_texto_legibles (__main__.RevisionDePrivacidad.test_cada_hallazgo_tiene_nivel_y_texto_legibles) ... ok
+test_dice_cuantas_rutas_completas_hay_guardadas (__main__.RevisionDePrivacidad.test_dice_cuantas_rutas_completas_hay_guardadas) ... ok
+test_siempre_dice_que_no_cifra_y_que_hacer (__main__.RevisionDePrivacidad.test_siempre_dice_que_no_cifra_y_que_hacer) ... ok
+test_sin_nada_guardado_no_inventa_rutas (__main__.RevisionDePrivacidad.test_sin_nada_guardado_no_inventa_rutas) ... ok
+test_una_carpeta_normal_no_da_aviso_de_ubicacion (__main__.RevisionDePrivacidad.test_una_carpeta_normal_no_da_aviso_de_ubicacion) ... ok
+test_el_diario_ignora_lo_que_no_se_parece_a_un_temporal_de_restaurar (__main__.TemporalesHuerfanos.test_el_diario_ignora_lo_que_no_se_parece_a_un_temporal_de_restaurar)
+Un diario manipulado o dañado nunca debe llevar a borrar un documento cualquiera. ... ok
+test_limpiar_tambien_los_borra (__main__.TemporalesHuerfanos.test_limpiar_tambien_los_borra) ... ok
+test_no_borra_archivos_de_verdad_aunque_sean_viejos (__main__.TemporalesHuerfanos.test_no_borra_archivos_de_verdad_aunque_sean_viejos) ... ok
+test_restaurar_apunta_su_temporal_en_un_diario_y_lo_quita_al_terminar (__main__.TemporalesHuerfanos.test_restaurar_apunta_su_temporal_en_un_diario_y_lo_quita_al_terminar) ... ok
+test_si_restaurar_falla_el_temporal_y_el_diario_quedan_limpios (__main__.TemporalesHuerfanos.test_si_restaurar_falla_el_temporal_y_el_diario_quedan_limpios) ... ok
+test_un_cierre_brusco_a_mitad_de_restaurar_se_limpia_en_el_siguiente_arranque (__main__.TemporalesHuerfanos.test_un_cierre_brusco_a_mitad_de_restaurar_se_limpia_en_el_siguiente_arranque) ... ok
+test_un_diario_roto_no_rompe_el_mantenimiento (__main__.TemporalesHuerfanos.test_un_diario_roto_no_rompe_el_mantenimiento) ... ok
+test_un_temporal_de_restaurar_demasiado_reciente_se_respeta (__main__.TemporalesHuerfanos.test_un_temporal_de_restaurar_demasiado_reciente_se_respeta) ... ok
+test_un_tmp_reciente_no_se_toca_otra_ventana_puede_estar_escribiendo (__main__.TemporalesHuerfanos.test_un_tmp_reciente_no_se_toca_otra_ventana_puede_estar_escribiendo) ... ok
+test_un_tmp_viejo_de_una_escritura_a_medias_se_borra_en_cada_carpeta (__main__.TemporalesHuerfanos.test_un_tmp_viejo_de_una_escritura_a_medias_se_borra_en_cada_carpeta) ... ok
+test_una_carpeta_tmp_de_copia_a_medias_tambien (__main__.TemporalesHuerfanos.test_una_carpeta_tmp_de_copia_a_medias_tambien) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.348s
+
+OK (skipped=11)

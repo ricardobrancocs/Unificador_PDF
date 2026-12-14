@@ -1,0 +1,128 @@
+Código probado: /usr/lib/unificador-pdf/app | Python 3.12.12 | linux
+1) Modelo de traducción (.zip): instalación normal
+  ✓ instala un modelo válido
+  ✓ queda listo para usar
+  ✓ solo extrae lo que el modelo necesita (ni .exe ni carpetas ajenas)
+  ✓ guarda el SHA-256 de lo instalado
+  ✓ no deja carpetas temporales
+2) Zip Slip y rutas peligrosas
+  ✓ rechaza: ../ (sube de carpeta)
+  ✓ rechaza: ruta absoluta
+  ✓ rechaza: barra invertida de Windows
+  ✓ rechaza: letra de unidad
+  ✓ rechaza: unidad con barra
+  ✓ rechaza: doble punto en medio
+  ✓ rechaza: carpeta con punto final
+  ✓ rechaza: nombre reservado CON
+  ✓ rechaza: nombre reservado NUL.txt
+  ✓ rechaza: nombre reservado COM1
+  ✓ rechaza: caracteres prohibidos (:)
+  ✓ rechaza: doble barra
+  ✓ rechaza: barra invertida simple
+  ✓ ningún archivo se escribió fuera de la carpeta del modelo
+  ✓ no quedan carpetas temporales tras los rechazos
+  ✓ el modelo ya instalado sigue intacto tras los intentos maliciosos
+3) Enlaces simbólicos, archivos especiales y cifrado
+  ✓ rechaza un enlace simbólico
+  ✓ rechaza un archivo especial (dispositivo)
+  ✓ (preparación: archivo con una entrada marcada como cifrada)
+  ✓ rechaza entradas cifradas
+4) Bombas de descompresión y límites
+  ✓ (la bomba de prueba pesa menos de 1 MB comprimida)
+  ✓ rechaza razón de compresión absurda
+  ✓ rechaza demasiados archivos
+  ✓ rechaza si ocuparía demasiado descomprimido
+  ✓ rechaza un archivo comprimido demasiado grande
+  ✓ rechaza nombres repetidos
+  ✓ sin temporales tras los límites
+5) Archivos que no son modelos / metadata dudoso
+  ✓ archivo vacío
+  ✓ archivo que no es zip
+  ✓ archivo inexistente
+  ✓ metadata que no es JSON
+  ✓ metadata que no es un objeto
+  ✓ metadata con tipos raros (no revienta)
+  ✓ idiomas que el programa no usa
+  ✓ metadata enorme
+  ✓ modelo incompleto
+  ✓ un modelo roto no destruye el instalado
+  ✓ sin temporales
+6) Suma SHA-256
+  ✓ acepta si la suma .sha256 coincide
+  ✓ rechaza si la suma .sha256 NO coincide
+  ✓ rechaza con sha256_esperado distinto
+  ✓ acepta con sha256_esperado correcto (mayúsculas o minúsculas)
+  ✓ rechaza si no coincide con la tabla de sumas oficiales
+  ✓ sin temporales
+7) Descarga del modelo (servidor local de pruebas)
+  ✓ por defecto solo acepta HTTPS (rechaza un espejo http://)
+  ✓ informa el SHA-256 de lo descargado
+  ✓ descarga e instala el modelo
+  ✓ no deja el archivo temporal de descarga
+  ✓ rechaza un archivo que anuncia un tamaño enorme
+  ✓ corta una descarga sin tamaño que supera el máximo
+  ✓ no sigue una redirección a file://
+  ✓ no sigue una redirección a ftp://
+  ✓ cancelar detiene la descarga
+  ✓ sin temporales tras cancelar
+8) Programas externos: código de salida, tiempo máximo, cancelación
+  ✓ código 0 = éxito
+  ✓ código distinto de 0 = fallo, con el motivo
+  ✓ tiempo máximo: se detiene y se informa
+  ✓ cancelar detiene el programa externo
+  ✓ rechaza un comando que no es lista (str)
+  ✓ rechaza un comando que no es lista (bytes)
+  ✓ rechaza un comando que no es lista (NoneType)
+  ✓ los argumentos llegan tal cual (sin interpretar comillas, $() ni ;)
+  ✓ no se ejecutó ningún comando escondido en el nombre
+9) Conversión con LibreOffice que falla
+  ✓ si LibreOffice termina con error NO se da por buena la conversión, y se explica
+  ✓ no deja una salida a medias
+  ✓ con código 0 y archivo creado: éxito
+  ✓ el nombre con comillas, $() y ñ llega entero como UN solo argumento
+  ✓ sin efectos secundarios
+  ✓ documento que no se puede convertir → error claro, no un PDF falso
+  ✓ no queda un PDF falso en la caché
+10) Las rutas de Office no se mezclan con el script
+  ✓ el script de PowerShell lee las rutas de variables de entorno
+  ✓ las rutas viajan por entorno y no se pegan dentro del texto del comando
+  ✓ Ghostscript se ejecuta con -dSAFER (sin acceso peligroso al sistema)
+11) Descargas web: solo http(s), sin red interna desde páginas externas
+  ✓ no abre file://
+  ✓ no abre ftp://
+  ✓ no abre data:
+  ✓ no sigue una redirección a file://
+  ✓ no sigue una redirección a ftp://
+  ✓ puede bloquear destinos de red interna
+  ✓ reconoce direcciones privadas, locales y públicas
+  ✓ una página no puede hacer que se lean archivos locales (file://) ni ftp://; la imagen http normal sí se baja
+  ✓ las referencias peligrosas no se reescriben a archivos locales
+  ✓ la conversión sigue funcionando con la página de prueba
+12) Contraseñas fuera de los registros
+  ✓ el PDF protegido pide contraseña
+  ✓ desbloquea con la clave correcta
+  ✓ con clave incorrecta falla sin crear nada
+  ✓ ni las claves ni el contenido del documento aparecen en los mensajes del programa
+  ✓ ni en los nombres de archivo
+13) Errores de permisos y de disco
+  ✓ traduce «OSError: [Errno 28] No space left on device»
+  ✓ traduce «PermissionError: [Errno 13] Permission denied»
+  ✓ traduce «OSError: [Errno 36] File name too long»
+  ✓ traduce «FileNotFoundError: [Errno 2] No such file or directory»
+  ✓ traduce «RuntimeError: cannot open file 'x': No such file or »
+  ✓ traduce «RuntimeError: code=28: No space left on device»
+  ✓ lo que no reconoce se queda sin traducir (no inventa)
+  ✓ Windows: archivo en uso (error 32)
+  ✓ Windows: ruta demasiado larga (error 206)
+  ✓ Windows: disco lleno (error 112)
+  ✓ unir hacia una carpeta imposible → la interfaz puede explicarlo
+  ✓ herramienta hacia carpeta imposible → error explicado en español
+  ✓ archivo bloqueado por otro programa → mensaje claro en español
+  ✓ y no deja el temporal
+14) Registro de errores con tamaño limitado
+  ✓ el registro grande se rota
+  ✓ uno pequeño no se toca
+15) Copias temporales de documentos convertidos
+  ✓ se borran las copias viejas de tus documentos; se conservan las recientes y el perfil de LibreOffice
+
+RESULTADO: TODO OK

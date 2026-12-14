@@ -1,0 +1,8 @@
+.exe: salida/UnificadorPDF_4.2.1.exe
+  SHA-256 aef9955f8f0ce92464060e8ef2e7ae09efbdc099d3305d7dde2de5e233b63d21  (115464818 bytes)
+paquete: paquete
+  ✓ mismos archivos dentro del .exe y en el paquete (5123 y 5123)
+  ✓ SHA-256 y tamaño idénticos en todos (0 distintos [])
+  ✓ el manifiesto app/compilacion.json (compilación e8cd5088c273, versión 4.2.1, 5122 archivos) coincide con lo que hay DENTRO del .exe (0 distintos [])
+  ✓ nada dentro del .exe fuera del manifiesto (salvo el propio manifiesto) ([])
+  (el identificador va en el programa de instalación, comprimido: se prueba en la instalación real: listo.txt, nombre de carpeta y registro)

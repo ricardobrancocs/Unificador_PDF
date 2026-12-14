@@ -1,0 +1,40 @@
+PyMuPDF 1.28.2 | LibreOffice: {'libreoffice': None, 'version': None, 'word': False, 'excel': False, 'powerpoint': False}
+Word
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  ✓ modo fluido .docx: pdf2docx
+Excel parecido al documento
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.
+  ✓ una hoja por documento: ['solicitud', 'con_indice']
+  ✓ incluye texto fuera de tablas y las tablas (11 celdas)
+  ✓ primera celda: 'Solicitud de cuenta de red'
+  ✓ modo datos: «Datos» primero
+Herramientas
+  ✓ comprimir: ['escaneo_1_comprimido.pdf']
+  ✓ proteger: ['con_indice_protegido.pdf']
+  ✓ numerar: ['con_indice_numerado.pdf']
+  ✓ marca: ['con_indice_marca_agua.pdf']
+  ✓ imagenes: ['con_indice_p001.jpg', 'con_indice_p002.jpg', 'con_indice_p003.jpg']
+  ✓ comprimir: 21105 KB -> 8820 KB
+  ✓ proteger: pide clave y abre con la correcta
+  ✓ desbloquear: ya no pide clave
+  ✓ numerar: «Página 6 de 6» en la última
+  ✓ marca de agua presente (imagen con transparencia, no texto)
+  ✓ PDF a imágenes: 6 JPG
+Editor
+  ✓ detecta el texto bajo el cursor: 'Capítulo 1'
+  ✓ texto agregado
+  ✓ texto cambiado (el original ya no está)
+  ✓ tapar borró de verdad el texto debajo (4 palabras)
+  ✓ marcas y formas dibujadas
+  ✓ imagen insertada en la página 2
+
+RESULTADO: TODO OK
+
+[ORIGEN DEL CÓDIGO] programa instalado: C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273
+[ORIGEN] motor_pdf          C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\motor_pdf.py  (instalado)
+[ORIGEN] herramientas_pdf   C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\herramientas_pdf.py  (instalado)
+[ORIGEN] herramientas2_pdf  C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\herramientas2_pdf.py  (instalado)
+[ORIGEN] editor_pdf         C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\editor_pdf.py  (instalado)
+[ORIGEN] grilla_paginas     C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\grilla_paginas.py  (instalado)
+[ORIGEN] unificador_pdf     C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\unificador_pdf.py  (instalado)
+[GS] ruta_ghostscript() = C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\gs\bin\gswin64c.exe  (de la instalación)

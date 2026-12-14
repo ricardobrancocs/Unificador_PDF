@@ -1,0 +1,62 @@
+glibc máxima exigida:    GLIBC_2.28
+libstdc++ máxima exigida: GLIBCXX_3.4.22 (-> libstdc++6 >= 8)
+
+== bibliotecas del SISTEMA que cargan los binarios (fuera del paquete) ==
+   (se mide con LD_LIBRARY_PATH=python/lib: sin eso ldd resolvería el Tk del sistema y engañaría)
+-- cuántos archivos del paquete necesitan cada una (y qué paquete de Ubuntu/Debian la trae, si dpkg lo sabe) --
+   62  libc.so.6                  libc6
+   44  libpthread.so.0            libc6
+   41  libm.so.6                  libc6
+   16  libgcc_s.so.1              libgcc-s1
+   16  libdl.so.2                 libc6
+   14  libstdc++.so.6             libstdc++6
+   10  libz.so.1                  zlib1g
+    6  librt.so.1                 libc6
+    4  libutil.so.1               libc6
+    2  libxcb.so.1                libxcb1
+    2  libmd.so.0                 libmd0
+    2  libbsd.so.0                libbsd0
+    2  libXrender.so.1            libxrender1
+    2  libXdmcp.so.6              libxdmcp6
+    2  libXau.so.6                libxau6
+    2  libX11.so.6                libx11-6
+    1  libtk8.6.so                libtk8.6
+    1  libtcl8.6.so               libtcl8.6
+    1  libpng16.so.16             libpng16-16t64
+    1  libfreetype.so.6           libfreetype6
+    1  libfontconfig.so.1         libfontconfig1
+    1  libexpat.so.1              libexpat1
+    1  libcrypt.so.1              libcrypt1
+    1  libbz2.so.1.0              libbz2-1.0
+    1  libbrotlidec.so.1          libbrotli1
+    1  libbrotlicommon.so.1       libbrotli1
+    1  libXss.so.1                libxss1
+    1  libXft.so.2                libxft2
+    1  libXfixes.so.3             libxfixes3
+    1  libXext.so.6               libxext6
+    1  libXcursor.so.1            libxcursor1
+
+-- las que NO son de glibc/libstdc++/libgcc, con un ejemplo de archivo que las pide --
+  libz.so.1  <- python/lib/python3.12/site-packages/cv2/cv2.abi3.so
+  libXcursor.so.1  <- python/lib/python3.12/site-packages/tkinterdnd2/tkdnd/linux-x64/libtkdnd2.10.3.so
+  libX11.so.6  <- python/lib/python3.12/site-packages/tkinterdnd2/tkdnd/linux-x64/libtkdnd2.10.3.so
+  libXrender.so.1  <- python/lib/python3.12/site-packages/tkinterdnd2/tkdnd/linux-x64/libtkdnd2.10.3.so
+  libXfixes.so.3  <- python/lib/python3.12/site-packages/tkinterdnd2/tkdnd/linux-x64/libtkdnd2.10.3.so
+  libxcb.so.1  <- python/lib/python3.12/site-packages/tkinterdnd2/tkdnd/linux-x64/libtkdnd2.10.3.so
+  libXau.so.6  <- python/lib/python3.12/site-packages/tkinterdnd2/tkdnd/linux-x64/libtkdnd2.10.3.so
+  libXdmcp.so.6  <- python/lib/python3.12/site-packages/tkinterdnd2/tkdnd/linux-x64/libtkdnd2.10.3.so
+  libbsd.so.0  <- python/lib/python3.12/site-packages/tkinterdnd2/tkdnd/linux-x64/libtkdnd2.10.3.so
+  libmd.so.0  <- python/lib/python3.12/site-packages/tkinterdnd2/tkdnd/linux-x64/libtkdnd2.10.3.so
+  libcrypt.so.1  <- python/lib/python3.12/lib-dynload/_crypt.cpython-312-x86_64-linux-gnu.so
+  libtcl8.6.so  <- python/lib/python3.12/lib-dynload/_tkinter.cpython-312-x86_64-linux-gnu.so
+  libtk8.6.so  <- python/lib/python3.12/lib-dynload/_tkinter.cpython-312-x86_64-linux-gnu.so
+  libXft.so.2  <- python/lib/python3.12/lib-dynload/_tkinter.cpython-312-x86_64-linux-gnu.so
+  libfontconfig.so.1  <- python/lib/python3.12/lib-dynload/_tkinter.cpython-312-x86_64-linux-gnu.so
+  libXss.so.1  <- python/lib/python3.12/lib-dynload/_tkinter.cpython-312-x86_64-linux-gnu.so
+  libfreetype.so.6  <- python/lib/python3.12/lib-dynload/_tkinter.cpython-312-x86_64-linux-gnu.so
+  libexpat.so.1  <- python/lib/python3.12/lib-dynload/_tkinter.cpython-312-x86_64-linux-gnu.so
+  libXext.so.6  <- python/lib/python3.12/lib-dynload/_tkinter.cpython-312-x86_64-linux-gnu.so
+  libbz2.so.1.0  <- python/lib/python3.12/lib-dynload/_tkinter.cpython-312-x86_64-linux-gnu.so
+  libpng16.so.16  <- python/lib/python3.12/lib-dynload/_tkinter.cpython-312-x86_64-linux-gnu.so
+  libbrotlidec.so.1  <- python/lib/python3.12/lib-dynload/_tkinter.cpython-312-x86_64-linux-gnu.so
+  libbrotlicommon.so.1  <- python/lib/python3.12/lib-dynload/_tkinter.cpython-312-x86_64-linux-gnu.so

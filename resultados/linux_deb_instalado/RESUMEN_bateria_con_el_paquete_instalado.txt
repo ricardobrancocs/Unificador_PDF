@@ -1,0 +1,25 @@
+gs del sistema: /usr/bin/gs 10.02.1
+color_tapado | rc=0 | 7 s | Ran 34 tests in 7.226s OK 
+linux | rc=0 | 12 s | Ran 56 tests in 11.512s OK 
+recuperacion | rc=0 | 112 s | Ran 580 tests in 111.837s OK 
+lotes | rc=0 | 45 s | Ran 239 tests in 45.112s OK (skipped=2) 
+marca | rc=0 | 35 s | Ran 20 tests in 34.719s OK 
+vieja_marca | rc=0 | ✓=20 ✗=0 | 7 s | RESULTADO: TODO OK
+vieja_seguridad | rc=0 | ✓=110 ✗=0 | 5 s | RESULTADO: TODO OK
+vieja_cancelar | rc=0 | ✓=42 ✗=0 | 11 s | RESULTADO: TODO OK
+vieja_nuevo | rc=0 | ✓=25 ✗=0 | 5 s | RESULTADO: TODO OK
+vieja_extras | rc=0 | ✓=38 ✗=0 | 2 s | RESULTADO: TODO OK
+vieja_reparar | rc=0 | ✓=11 ✗=0 | 1 s | RESULTADO: TODO OK
+vieja_ocr | rc=0 | ✓=13 ✗=0 | 21 s | RESULTADO: TODO OK
+vieja_fidelidad | rc=0 | ✓=0 ✗=0 | 1 s | 
+vieja_word | rc=0 | ✓=0 ✗=0 | 29 s | 
+vieja_integridad | rc=0 | ✓=370 ✗=0 | 4 s | RESULTADO: TODO OK
+vieja_calidad | rc=0 | ✓=0 ✗=0 | 5 s | 
+vieja_gui2 | rc=0 | ✓=20 ✗=0 | 26 s | RESULTADO: TODO OK
+vieja_gui3 | rc=0 | ✓=18 ✗=0 | 7 s | RESULTADO: TODO OK
+vieja_gui4 | rc=0 | ✓=45 ✗=0 | 19 s | RESULTADO: TODO OK
+vieja_gui5 | rc=0 | ✓=13 ✗=0 | 3 s | RESULTADO: TODO OK
+vieja_gui6 | rc=0 | ✓=21 ✗=0 | 31 s | RESULTADO: TODO OK
+vieja_gui7 | rc=0 | ✓=35 ✗=0 | 24 s | RESULTADO: TODO OK
+vieja_carga_grilla | rc=0 | ✓=0 ✗=0 | 2 s | 
+FIN

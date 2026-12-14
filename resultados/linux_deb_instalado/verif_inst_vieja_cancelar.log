@@ -1,0 +1,49 @@
+Unir 12 escaneos grandes (≈260 MB) en un PDF
+  ✓ cancelar a 0.02 s: no se escriben errores técnicos en stderr (0 caracteres)
+  ✓ cancelar a 0.02 s (cancelado, 0.04 s): sin temporales []
+  ✓ cancelar a 0.02 s: no queda el archivo de salida a medias
+  ✓ cancelar a 0.02 s: los originales no cambiaron
+  ✓ cancelar a  0.1 s: no se escriben errores técnicos en stderr (0 caracteres)
+  ✓ cancelar a  0.1 s (cancelado, 0.13 s): sin temporales []
+  ✓ cancelar a  0.1 s: no queda el archivo de salida a medias
+  ✓ cancelar a  0.1 s: los originales no cambiaron
+  ✓ cancelar a 0.25 s: no se escriben errores técnicos en stderr (0 caracteres)
+  ✓ cancelar a 0.25 s (completo, 0.38 s): sin temporales []
+  ✓ cancelar a 0.25 s: los originales no cambiaron
+Unir 100+ archivos en un PDF
+  ✓ cancelar a 0.05 s: no se escriben errores técnicos en stderr (0 caracteres)
+  ✓ cancelar a 0.05 s (cancelado, 0.08 s): sin temporales []
+  ✓ cancelar a 0.05 s: no queda el archivo de salida a medias
+  ✓ cancelar a 0.05 s: los originales no cambiaron
+  ✓ cancelar a  0.3 s: no se escriben errores técnicos en stderr (0 caracteres)
+  ✓ cancelar a  0.3 s (cancelado, 0.32 s): sin temporales []
+  ✓ cancelar a  0.3 s: no queda el archivo de salida a medias
+  ✓ cancelar a  0.3 s: los originales no cambiaron
+  ✓ cancelar a  1.0 s: no se escriben errores técnicos en stderr (0 caracteres)
+  ✓ cancelar a  1.0 s (completo, 1.05 s): sin temporales []
+  ✓ cancelar a  1.0 s: los originales no cambiaron
+Pasar varios a Excel (un libro)
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.
+  ✓ cancelar a  0.2 s: no se escriben errores técnicos en stderr (0 caracteres)
+  ✓ cancelar a  0.2 s (cancelado, 0.21 s): sin temporales []
+  ✓ cancelar a  0.2 s: no queda el archivo de salida a medias
+  ✓ cancelar a  0.2 s: los originales no cambiaron
+  ✓ cancelar a  1.0 s: no se escriben errores técnicos en stderr (0 caracteres)
+  ✓ cancelar a  1.0 s (cancelado, 1.01 s): sin temporales []
+  ✓ cancelar a  1.0 s: no queda el archivo de salida a medias
+  ✓ cancelar a  1.0 s: los originales no cambiaron
+  ✓ cancelar a  2.5 s: no se escriben errores técnicos en stderr (0 caracteres)
+  ✓ cancelar a  2.5 s (cancelado, 2.51 s): sin temporales []
+  ✓ cancelar a  2.5 s: no queda el archivo de salida a medias
+  ✓ cancelar a  2.5 s: los originales no cambiaron
+Pasar varios a Word, uno por documento
+  ✓ cancelar a  0.5 s: no se escriben errores técnicos en stderr (0 caracteres)
+  ✓ cancelar a  0.5 s (cancelado, 1.11 s): sin temporales []
+  ✓ cancelar a  0.5 s: los archivos ya terminados están completos (1)
+  ✓ cancelar a  0.5 s: los originales no cambiaron
+  ✓ cancelar a  2.0 s: no se escriben errores técnicos en stderr (0 caracteres)
+  ✓ cancelar a  2.0 s (cancelado, 2.02 s): sin temporales []
+  ✓ cancelar a  2.0 s: los archivos ya terminados están completos (2)
+  ✓ cancelar a  2.0 s: los originales no cambiaron
+
+RESULTADO: TODO OK

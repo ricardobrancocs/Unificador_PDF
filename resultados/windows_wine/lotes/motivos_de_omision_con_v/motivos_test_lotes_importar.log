@@ -1,0 +1,26 @@
+test_analizar_no_toca_la_base_y_resume_por_extension (__main__.PruebasImportar.test_analizar_no_toca_la_base_y_resume_por_extension) ... ok
+test_cancelar_deja_lo_ya_importado_y_no_marca_importado (__main__.PruebasImportar.test_cancelar_deja_lo_ya_importado_y_no_marca_importado) ... ok
+test_el_progreso_se_emite_con_frecuencia_limitada (__main__.PruebasImportar.test_el_progreso_se_emite_con_frecuencia_limitada) ... ok
+test_guarda_tamano_y_fecha_de_cada_archivo (__main__.PruebasImportar.test_guarda_tamano_y_fecha_de_cada_archivo) ... ok
+test_importa_por_lotes_y_marca_el_trabajo_como_importado (__main__.PruebasImportar.test_importa_por_lotes_y_marca_el_trabajo_como_importado) ... ok
+test_importar_otra_vez_no_duplica (__main__.PruebasImportar.test_importar_otra_vez_no_duplica) ... ok
+test_el_origen_inexistente_se_informa (__main__.PruebasRecorrido.test_el_origen_inexistente_se_informa) ... ok
+test_es_perezoso_y_recorre_subcarpetas_en_orden_estable (__main__.PruebasRecorrido.test_es_perezoso_y_recorre_subcarpetas_en_orden_estable) ... ok
+test_filtro_de_extensiones_sin_distinguir_mayusculas (__main__.PruebasRecorrido.test_filtro_de_extensiones_sin_distinguir_mayusculas) ... ok
+test_filtro_de_fecha_de_modificacion (__main__.PruebasRecorrido.test_filtro_de_fecha_de_modificacion) ... ok
+test_filtro_de_nombre_incluir_y_excluir (__main__.PruebasRecorrido.test_filtro_de_nombre_incluir_y_excluir) ... ok
+test_filtro_de_tamano (__main__.PruebasRecorrido.test_filtro_de_tamano) ... ok
+test_ignora_temporales_y_ocultos_salvo_que_se_pidan (__main__.PruebasRecorrido.test_ignora_temporales_y_ocultos_salvo_que_se_pidan) ... ok
+test_no_sigue_enlaces_simbolicos (__main__.PruebasRecorrido.test_no_sigue_enlaces_simbolicos) ... skipped 'el sistema no lista los enlaces recién creados (ocurre con Wine): aquí no se puede comprobar'
+test_no_sigue_uniones_de_windows (__main__.PruebasRecorrido.test_no_sigue_uniones_de_windows)
+Una unión (`mklink /J`, no pide permisos) apunta a otra carpeta: seguirla duplicaría o saldría de la carpeta ... skipped "no se pudo crear la unión en este sistema: Failed to open 'C:\\users\\root\\Temp\\lotes_prueba_mied6nqq\\origen\\union'"
+test_omite_archivos_solo_en_la_nube_por_defecto (__main__.PruebasRecorrido.test_omite_archivos_solo_en_la_nube_por_defecto) ... ok
+test_origenes_anidados_no_cuentan_dos_veces (__main__.PruebasRecorrido.test_origenes_anidados_no_cuentan_dos_veces) ... ok
+test_sin_subcarpetas_y_profundidad (__main__.PruebasRecorrido.test_sin_subcarpetas_y_profundidad) ... ok
+test_un_archivo_elegido_a_mano_tambien_pasa_por_los_filtros (__main__.PruebasRecorrido.test_un_archivo_elegido_a_mano_tambien_pasa_por_los_filtros) ... ok
+test_una_carpeta_sin_acceso_no_detiene_el_recorrido (__main__.PruebasRecorrido.test_una_carpeta_sin_acceso_no_detiene_el_recorrido) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 1.097s
+
+OK (skipped=2)

@@ -1,0 +1,391 @@
+1) Unir (con índice por archivo)
+  ✓ unir p1: se ve idéntica
+  ✓ unir p1: mismo texto
+  ✓ unir p1: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ unir p1: enlaces (2/2)
+  ✓ unir p1: notas y resaltados (['Highlight', 'Text'])
+  ✓ unir p1: campos de formulario ([])
+  ✓ unir p2: se ve idéntica
+  ✓ unir p2: mismo texto
+  ✓ unir p2: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ unir p2: enlaces (0/0)
+  ✓ unir p2: notas y resaltados ([])
+  ✓ unir p2: campos de formulario ([('acepta', 'Yes'), ('nombre', 'Ricardo')])
+  ✓ unir p3: se ve idéntica
+  ✓ unir p3: mismo texto
+  ✓ unir p3: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ unir p3: enlaces (0/0)
+  ✓ unir p3: notas y resaltados ([])
+  ✓ unir p3: campos de formulario ([])
+  ✓ unir p4: se ve idéntica
+  ✓ unir p4: mismo texto
+  ✓ unir p4: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ unir p4: enlaces (0/0)
+  ✓ unir p4: notas y resaltados ([])
+  ✓ unir p4: campos de formulario ([])
+  ✓ unir: archivo adjunto «factura.xml»
+  ✓ unir: índice con el nombre de cada archivo y sus marcadores dentro
+2) Unir (sin índice por archivo)
+  ✓ unir sin índice: se conservan los marcadores originales
+3) Organizar (orden cambiado)
+  ✓ organizar p1: se ve idéntica
+  ✓ organizar p1: mismo texto
+  ✓ organizar p1: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ organizar p1: enlaces (0/0)
+  ✓ organizar p1: notas y resaltados ([])
+  ✓ organizar p1: campos de formulario ([])
+  ✓ organizar p2: se ve idéntica
+  ✓ organizar p2: mismo texto
+  ✓ organizar p2: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ organizar p2: enlaces (2/2)
+  ✓ organizar p2: notas y resaltados (['Highlight', 'Text'])
+  ✓ organizar p2: campos de formulario ([])
+  ✓ organizar p3: se ve idéntica
+  ✓ organizar p3: mismo texto
+  ✓ organizar p3: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ organizar p3: enlaces (0/0)
+  ✓ organizar p3: notas y resaltados ([])
+  ✓ organizar p3: campos de formulario ([])
+  ✓ organizar p4: se ve idéntica
+  ✓ organizar p4: mismo texto
+  ✓ organizar p4: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ organizar p4: enlaces (0/0)
+  ✓ organizar p4: notas y resaltados ([])
+  ✓ organizar p4: campos de formulario ([('acepta', 'Yes'), ('nombre', 'Ricardo')])
+  ✓ organizar: marcadores (4/4)
+  ✓ organizar: metadatos (título, autor)
+  ✓ organizar: archivo adjunto «factura.xml»
+4) Dividir por rangos
+  ✓ dividir parte 1 p1: el enlace web sigue
+  ✓ dividir parte 1 p1: se ve idéntica, imágenes y notas intactas
+  ✓ dividir parte 1 p2: se ve idéntica
+  ✓ dividir parte 1 p2: mismo texto
+  ✓ dividir parte 1 p2: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ dividir parte 1 p2: enlaces (0/0)
+  ✓ dividir parte 1 p2: notas y resaltados ([])
+  ✓ dividir parte 1 p2: campos de formulario ([('acepta', 'Yes'), ('nombre', 'Ricardo')])
+  ✓ dividir parte 1: marcadores (2/2)
+  ✓ dividir parte 1: metadatos (título, autor)
+  ✓ dividir parte 1: archivo adjunto «factura.xml»
+  ✓ dividir parte 2 p1: se ve idéntica
+  ✓ dividir parte 2 p1: mismo texto
+  ✓ dividir parte 2 p1: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ dividir parte 2 p1: enlaces (0/0)
+  ✓ dividir parte 2 p1: notas y resaltados ([])
+  ✓ dividir parte 2 p1: campos de formulario ([])
+  ✓ dividir parte 2 p2: se ve idéntica
+  ✓ dividir parte 2 p2: mismo texto
+  ✓ dividir parte 2 p2: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ dividir parte 2 p2: enlaces (0/0)
+  ✓ dividir parte 2 p2: notas y resaltados ([])
+  ✓ dividir parte 2 p2: campos de formulario ([])
+  ✓ dividir parte 2: marcadores (2/2)
+  ✓ dividir parte 2: metadatos (título, autor)
+  ✓ dividir parte 2: archivo adjunto «factura.xml»
+5) Rotar
+  ✓ rotar p1: mismo texto
+  ✓ rotar p1: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ rotar p1: enlaces (2/2)
+  ✓ rotar p1: notas y resaltados (['Highlight', 'Text'])
+  ✓ rotar p1: campos de formulario ([])
+  ✓ rotar p2: mismo texto
+  ✓ rotar p2: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ rotar p2: enlaces (0/0)
+  ✓ rotar p2: notas y resaltados ([])
+  ✓ rotar p2: campos de formulario ([('acepta', 'Yes'), ('nombre', 'Ricardo')])
+  ✓ rotar p3: mismo texto
+  ✓ rotar p3: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ rotar p3: enlaces (0/0)
+  ✓ rotar p3: notas y resaltados ([])
+  ✓ rotar p3: campos de formulario ([])
+  ✓ rotar p4: mismo texto
+  ✓ rotar p4: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ rotar p4: enlaces (0/0)
+  ✓ rotar p4: notas y resaltados ([])
+  ✓ rotar p4: campos de formulario ([])
+  ✓ rotar: marcadores (4/4)
+  ✓ rotar: metadatos (título, autor)
+  ✓ rotar: archivo adjunto «factura.xml»
+6) Editar (texto agregado en la página 4)
+  ✓ editar p1: se ve idéntica
+  ✓ editar p1: mismo texto
+  ✓ editar p1: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ editar p1: enlaces (2/2)
+  ✓ editar p1: notas y resaltados (['Highlight', 'Text'])
+  ✓ editar p1: campos de formulario ([])
+  ✓ editar p2: se ve idéntica
+  ✓ editar p2: mismo texto
+  ✓ editar p2: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ editar p2: enlaces (0/0)
+  ✓ editar p2: notas y resaltados ([])
+  ✓ editar p2: campos de formulario ([('acepta', 'Yes'), ('nombre', 'Ricardo')])
+  ✓ editar p3: se ve idéntica
+  ✓ editar p3: mismo texto
+  ✓ editar p3: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ editar p3: enlaces (0/0)
+  ✓ editar p3: notas y resaltados ([])
+  ✓ editar p3: campos de formulario ([])
+  ✓ editar: marcadores (3/3)
+  ✓ editar: metadatos (título, autor)
+  ✓ editar: archivo adjunto «factura.xml»
+  ✓ editar: el texto nuevo está
+7) Comprimir sin pérdida
+  ✓ comprimir p1: se ve idéntica
+  ✓ comprimir p1: mismo texto
+  ✓ comprimir p1: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ comprimir p1: enlaces (2/2)
+  ✓ comprimir p1: notas y resaltados (['Highlight', 'Text'])
+  ✓ comprimir p1: campos de formulario ([])
+  ✓ comprimir p2: se ve idéntica
+  ✓ comprimir p2: mismo texto
+  ✓ comprimir p2: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ comprimir p2: enlaces (0/0)
+  ✓ comprimir p2: notas y resaltados ([])
+  ✓ comprimir p2: campos de formulario ([('acepta', 'Yes'), ('nombre', 'Ricardo')])
+  ✓ comprimir p3: se ve idéntica
+  ✓ comprimir p3: mismo texto
+  ✓ comprimir p3: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ comprimir p3: enlaces (0/0)
+  ✓ comprimir p3: notas y resaltados ([])
+  ✓ comprimir p3: campos de formulario ([])
+  ✓ comprimir p4: se ve idéntica
+  ✓ comprimir p4: mismo texto
+  ✓ comprimir p4: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ comprimir p4: enlaces (0/0)
+  ✓ comprimir p4: notas y resaltados ([])
+  ✓ comprimir p4: campos de formulario ([])
+  ✓ comprimir: marcadores (4/4)
+  ✓ comprimir: metadatos (título, autor)
+  ✓ comprimir: archivo adjunto «factura.xml»
+  ✓ comprimir: no pesa más que el original
+8) Proteger y desbloquear
+  ✓ proteger→desbloquear p1: se ve idéntica
+  ✓ proteger→desbloquear p1: mismo texto
+  ✓ proteger→desbloquear p1: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ proteger→desbloquear p1: enlaces (2/2)
+  ✓ proteger→desbloquear p1: notas y resaltados (['Highlight', 'Text'])
+  ✓ proteger→desbloquear p1: campos de formulario ([])
+  ✓ proteger→desbloquear p2: se ve idéntica
+  ✓ proteger→desbloquear p2: mismo texto
+  ✓ proteger→desbloquear p2: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ proteger→desbloquear p2: enlaces (0/0)
+  ✓ proteger→desbloquear p2: notas y resaltados ([])
+  ✓ proteger→desbloquear p2: campos de formulario ([('acepta', 'Yes'), ('nombre', 'Ricardo')])
+  ✓ proteger→desbloquear p3: se ve idéntica
+  ✓ proteger→desbloquear p3: mismo texto
+  ✓ proteger→desbloquear p3: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ proteger→desbloquear p3: enlaces (0/0)
+  ✓ proteger→desbloquear p3: notas y resaltados ([])
+  ✓ proteger→desbloquear p3: campos de formulario ([])
+  ✓ proteger→desbloquear p4: se ve idéntica
+  ✓ proteger→desbloquear p4: mismo texto
+  ✓ proteger→desbloquear p4: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ proteger→desbloquear p4: enlaces (0/0)
+  ✓ proteger→desbloquear p4: notas y resaltados ([])
+  ✓ proteger→desbloquear p4: campos de formulario ([])
+  ✓ proteger→desbloquear: marcadores (4/4)
+  ✓ proteger→desbloquear: metadatos (título, autor)
+  ✓ proteger→desbloquear: archivo adjunto «factura.xml»
+9) Reparar un archivo sano
+  ✓ reparar p1: se ve idéntica
+  ✓ reparar p1: mismo texto
+  ✓ reparar p1: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ reparar p1: enlaces (2/2)
+  ✓ reparar p1: notas y resaltados (['Highlight', 'Text'])
+  ✓ reparar p1: campos de formulario ([])
+  ✓ reparar p2: se ve idéntica
+  ✓ reparar p2: mismo texto
+  ✓ reparar p2: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ reparar p2: enlaces (0/0)
+  ✓ reparar p2: notas y resaltados ([])
+  ✓ reparar p2: campos de formulario ([('acepta', 'Yes'), ('nombre', 'Ricardo')])
+  ✓ reparar p3: se ve idéntica
+  ✓ reparar p3: mismo texto
+  ✓ reparar p3: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ reparar p3: enlaces (0/0)
+  ✓ reparar p3: notas y resaltados ([])
+  ✓ reparar p3: campos de formulario ([])
+  ✓ reparar p4: se ve idéntica
+  ✓ reparar p4: mismo texto
+  ✓ reparar p4: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ reparar p4: enlaces (0/0)
+  ✓ reparar p4: notas y resaltados ([])
+  ✓ reparar p4: campos de formulario ([])
+  ✓ reparar: marcadores (4/4)
+  ✓ reparar: metadatos (título, autor)
+  ✓ reparar: archivo adjunto «factura.xml»
+10) OCR de un documento que ya tiene texto
+  ✓ ocr p1: se ve idéntica
+  ✓ ocr p1: mismo texto
+  ✓ ocr p1: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ ocr p1: enlaces (2/2)
+  ✓ ocr p1: notas y resaltados (['Highlight', 'Text'])
+  ✓ ocr p1: campos de formulario ([])
+  ✓ ocr p2: se ve idéntica
+  ✓ ocr p2: mismo texto
+  ✓ ocr p2: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ ocr p2: enlaces (0/0)
+  ✓ ocr p2: notas y resaltados ([])
+  ✓ ocr p2: campos de formulario ([('acepta', 'Yes'), ('nombre', 'Ricardo')])
+  ✓ ocr p3: se ve idéntica
+  ✓ ocr p3: mismo texto
+  ✓ ocr p3: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ ocr p3: enlaces (0/0)
+  ✓ ocr p3: notas y resaltados ([])
+  ✓ ocr p3: campos de formulario ([])
+  ✓ ocr p4: se ve idéntica
+  ✓ ocr p4: mismo texto
+  ✓ ocr p4: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ ocr p4: enlaces (0/0)
+  ✓ ocr p4: notas y resaltados ([])
+  ✓ ocr p4: campos de formulario ([])
+  ✓ ocr: marcadores (4/4)
+  ✓ ocr: metadatos (título, autor)
+  ✓ ocr: archivo adjunto «factura.xml»
+11) Numerar (el resto debe quedar igual)
+  ✓ numerar p1: el texto original sigue
+  ✓ numerar p1: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ numerar p1: enlaces (2/2)
+  ✓ numerar p1: notas y resaltados (['Highlight', 'Text'])
+  ✓ numerar p1: campos de formulario ([])
+  ✓ numerar p2: el texto original sigue
+  ✓ numerar p2: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ numerar p2: enlaces (0/0)
+  ✓ numerar p2: notas y resaltados ([])
+  ✓ numerar p2: campos de formulario ([('acepta', 'Yes'), ('nombre', 'Ricardo')])
+  ✓ numerar p3: el texto original sigue
+  ✓ numerar p3: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ numerar p3: enlaces (0/0)
+  ✓ numerar p3: notas y resaltados ([])
+  ✓ numerar p3: campos de formulario ([])
+  ✓ numerar p4: el texto original sigue
+  ✓ numerar p4: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ numerar p4: enlaces (0/0)
+  ✓ numerar p4: notas y resaltados ([])
+  ✓ numerar p4: campos de formulario ([])
+  ✓ numerar: marcadores (4/4)
+  ✓ numerar: metadatos (título, autor)
+  ✓ numerar: archivo adjunto «factura.xml»
+12) Censurar «Ana» (no debe tocar «Mariana»)
+  ✓ censurar palabra completa: «Mariana» intacta (0 censurados)
+  ✓ censurar sin importar mayúsculas: solo ese nombre
+13) PDF a imágenes: un escaneo sale con sus píxeles originales
+  ✓ la imagen sale idéntica al JPG original (escaneo_p001.jpg)
+14) Foto de celular con orientación EXIF
+  ✓ la foto vertical del celular queda vertical (225×300)
+15) Marca de agua de texto y de imagen (lo demás debe quedar igual)
+  ✓ marca de agua (texto) p1: el texto original sigue
+  ✓ marca de agua (texto) p1: imágenes originales intactas (mismos bytes)
+  ✓ marca de agua (texto) p1: enlaces (2/2)
+  ✓ marca de agua (texto) p1: notas y resaltados (['Highlight', 'Text'])
+  ✓ marca de agua (texto) p1: campos de formulario ([])
+  ✓ marca de agua (texto) p2: el texto original sigue
+  ✓ marca de agua (texto) p2: imágenes originales intactas (mismos bytes)
+  ✓ marca de agua (texto) p2: enlaces (0/0)
+  ✓ marca de agua (texto) p2: notas y resaltados ([])
+  ✓ marca de agua (texto) p2: campos de formulario ([('acepta', 'Yes'), ('nombre', 'Ricardo')])
+  ✓ marca de agua (texto) p3: el texto original sigue
+  ✓ marca de agua (texto) p3: imágenes originales intactas (mismos bytes)
+  ✓ marca de agua (texto) p3: enlaces (0/0)
+  ✓ marca de agua (texto) p3: notas y resaltados ([])
+  ✓ marca de agua (texto) p3: campos de formulario ([])
+  ✓ marca de agua (texto) p4: el texto original sigue
+  ✓ marca de agua (texto) p4: imágenes originales intactas (mismos bytes)
+  ✓ marca de agua (texto) p4: enlaces (0/0)
+  ✓ marca de agua (texto) p4: notas y resaltados ([])
+  ✓ marca de agua (texto) p4: campos de formulario ([])
+  ✓ marca de agua (texto): marcadores (4/4)
+  ✓ marca de agua (texto): metadatos (título, autor)
+  ✓ marca de agua (texto): archivo adjunto «factura.xml»
+  ✓ marca de agua (texto vectorial) p1: el texto original sigue
+  ✓ marca de agua (texto vectorial) p1: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ marca de agua (texto vectorial) p1: enlaces (2/2)
+  ✓ marca de agua (texto vectorial) p1: notas y resaltados (['Highlight', 'Text'])
+  ✓ marca de agua (texto vectorial) p1: campos de formulario ([])
+  ✓ marca de agua (texto vectorial) p2: el texto original sigue
+  ✓ marca de agua (texto vectorial) p2: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ marca de agua (texto vectorial) p2: enlaces (0/0)
+  ✓ marca de agua (texto vectorial) p2: notas y resaltados ([])
+  ✓ marca de agua (texto vectorial) p2: campos de formulario ([('acepta', 'Yes'), ('nombre', 'Ricardo')])
+  ✓ marca de agua (texto vectorial) p3: el texto original sigue
+  ✓ marca de agua (texto vectorial) p3: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ marca de agua (texto vectorial) p3: enlaces (0/0)
+  ✓ marca de agua (texto vectorial) p3: notas y resaltados ([])
+  ✓ marca de agua (texto vectorial) p3: campos de formulario ([])
+  ✓ marca de agua (texto vectorial) p4: el texto original sigue
+  ✓ marca de agua (texto vectorial) p4: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ marca de agua (texto vectorial) p4: enlaces (0/0)
+  ✓ marca de agua (texto vectorial) p4: notas y resaltados ([])
+  ✓ marca de agua (texto vectorial) p4: campos de formulario ([])
+  ✓ marca de agua (texto vectorial): marcadores (4/4)
+  ✓ marca de agua (texto vectorial): metadatos (título, autor)
+  ✓ marca de agua (texto vectorial): archivo adjunto «factura.xml»
+  ✓ marca de agua (imagen) p1: el texto original sigue
+  ✓ marca de agua (imagen) p1: imágenes originales intactas (mismos bytes)
+  ✓ marca de agua (imagen) p1: enlaces (2/2)
+  ✓ marca de agua (imagen) p1: notas y resaltados (['Highlight', 'Text'])
+  ✓ marca de agua (imagen) p1: campos de formulario ([])
+  ✓ marca de agua (imagen) p2: el texto original sigue
+  ✓ marca de agua (imagen) p2: imágenes originales intactas (mismos bytes)
+  ✓ marca de agua (imagen) p2: enlaces (0/0)
+  ✓ marca de agua (imagen) p2: notas y resaltados ([])
+  ✓ marca de agua (imagen) p2: campos de formulario ([('acepta', 'Yes'), ('nombre', 'Ricardo')])
+  ✓ marca de agua (imagen) p3: el texto original sigue
+  ✓ marca de agua (imagen) p3: imágenes originales intactas (mismos bytes)
+  ✓ marca de agua (imagen) p3: enlaces (0/0)
+  ✓ marca de agua (imagen) p3: notas y resaltados ([])
+  ✓ marca de agua (imagen) p3: campos de formulario ([])
+  ✓ marca de agua (imagen) p4: el texto original sigue
+  ✓ marca de agua (imagen) p4: imágenes originales intactas (mismos bytes)
+  ✓ marca de agua (imagen) p4: enlaces (0/0)
+  ✓ marca de agua (imagen) p4: notas y resaltados ([])
+  ✓ marca de agua (imagen) p4: campos de formulario ([])
+  ✓ marca de agua (imagen): marcadores (4/4)
+  ✓ marca de agua (imagen): metadatos (título, autor)
+  ✓ marca de agua (imagen): archivo adjunto «factura.xml»
+16) Recortar manual (se oculta, no se borra)
+  ✓ recortar p1: mismo texto
+  ✓ recortar p1: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ recortar p1: enlaces (2/2)
+  ✓ recortar p1: notas y resaltados (['Highlight', 'Text'])
+  ✓ recortar p1: campos de formulario ([])
+  ✓ recortar p2: mismo texto
+  ✓ recortar p2: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ recortar p2: enlaces (0/0)
+  ✓ recortar p2: notas y resaltados ([])
+  ✓ recortar p2: campos de formulario ([('acepta', 'Yes'), ('nombre', 'Ricardo')])
+  ✓ recortar p3: mismo texto
+  ✓ recortar p3: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ recortar p3: enlaces (0/0)
+  ✓ recortar p3: notas y resaltados ([])
+  ✓ recortar p3: campos de formulario ([])
+  ✓ recortar p4: mismo texto
+  ✓ recortar p4: imágenes intactas (mismos bytes, sin recomprimir)
+  ✓ recortar p4: enlaces (0/0)
+  ✓ recortar p4: notas y resaltados ([])
+  ✓ recortar p4: campos de formulario ([])
+  ✓ recortar: marcadores (4/4)
+  ✓ recortar: metadatos (título, autor)
+  ✓ recortar: archivo adjunto «factura.xml»
+  ✓ recortar: la hoja mide 567 pt (esperado 567)
+  ✓ recortar: la hoja original sigue completa por detrás (solo se ocultó)
+17) Rellenar un formulario: solo cambia lo que se escribió
+  ✓ formulario: [('acepta', 'Yes'), ('nombre', 'Ana Ñandú')]
+  ✓ formulario p1: idéntica, imágenes y notas intactas
+  ✓ formulario p3: idéntica, imágenes y notas intactas
+  ✓ formulario p4: idéntica, imágenes y notas intactas
+  ✓ formulario: adjunto, índice y metadatos
+18) PDF/A: todo se ve y se conserva igual
+  ✓ PDF/A-3 declarado en los metadatos
+  ✓ PDF/A: las 4 páginas se ven iguales (diferencia máxima por píxel [17, 0, 0, 0] de 255: solo la conversión de color estándar)
+  ✓ PDF/A: los píxeles de las fotos son exactamente los mismos (sin pérdida)
+  ✓ PDF/A p1: texto, notas y enlaces
+  ✓ PDF/A p3: texto, notas y enlaces
+  ✓ PDF/A p4: texto, notas y enlaces
+  ✓ PDF/A: adjunto idéntico
+  ✓ PDF/A: índice y metadatos
+  ✓ PDF/A: el original no se tocó
+19) HTML a PDF no toca el .html original
+  ✓ HTML: original intacto y PDF con su texto
+
+RESULTADO: TODO OK

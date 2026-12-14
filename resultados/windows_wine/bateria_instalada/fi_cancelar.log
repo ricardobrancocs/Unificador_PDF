@@ -1,0 +1,61 @@
+Unir 12 escaneos grandes (≈260 MB) en un PDF
+  ✓ cancelar a 0.02 s: no se escriben errores técnicos en stderr (0 caracteres)
+  ✓ cancelar a 0.02 s (cancelado, 0.02 s): sin temporales []
+  ✓ cancelar a 0.02 s: no queda el archivo de salida a medias
+  ✓ cancelar a 0.02 s: los originales no cambiaron
+  ✓ cancelar a  0.1 s: no se escriben errores técnicos en stderr (0 caracteres)
+  ✓ cancelar a  0.1 s (cancelado, 0.12 s): sin temporales []
+  ✓ cancelar a  0.1 s: no queda el archivo de salida a medias
+  ✓ cancelar a  0.1 s: los originales no cambiaron
+  ✓ cancelar a 0.25 s: no se escriben errores técnicos en stderr (0 caracteres)
+  ✓ cancelar a 0.25 s (cancelado, 0.27 s): sin temporales []
+  ✓ cancelar a 0.25 s: no queda el archivo de salida a medias
+  ✓ cancelar a 0.25 s: los originales no cambiaron
+Unir 100+ archivos en un PDF
+  ✓ cancelar a 0.05 s: no se escriben errores técnicos en stderr (0 caracteres)
+  ✓ cancelar a 0.05 s (cancelado, 0.05 s): sin temporales []
+  ✓ cancelar a 0.05 s: no queda el archivo de salida a medias
+  ✓ cancelar a 0.05 s: los originales no cambiaron
+  ✓ cancelar a  0.3 s: no se escriben errores técnicos en stderr (0 caracteres)
+  ✓ cancelar a  0.3 s (cancelado, 0.31 s): sin temporales []
+  ✓ cancelar a  0.3 s: no queda el archivo de salida a medias
+  ✓ cancelar a  0.3 s: los originales no cambiaron
+  ✓ cancelar a  1.0 s: no se escriben errores técnicos en stderr (0 caracteres)
+  ✓ cancelar a  1.0 s (cancelado, 1.02 s): sin temporales []
+  ✓ cancelar a  1.0 s: no queda el archivo de salida a medias
+  ✓ cancelar a  1.0 s: los originales no cambiaron
+Pasar varios a Excel (un libro)
+  ✓ cancelar a  0.2 s: no se escriben errores técnicos en stderr (0 caracteres)
+  ✓ cancelar a  0.2 s (cancelado, 1.54 s): sin temporales []
+  ✓ cancelar a  0.2 s: no queda el archivo de salida a medias
+  ✓ cancelar a  0.2 s: los originales no cambiaron
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.
+  ✓ cancelar a  1.0 s: no se escriben errores técnicos en stderr (0 caracteres)
+  ✓ cancelar a  1.0 s (cancelado, 1.03 s): sin temporales []
+  ✓ cancelar a  1.0 s: no queda el archivo de salida a medias
+  ✓ cancelar a  1.0 s: los originales no cambiaron
+  ✓ cancelar a  2.5 s: no se escriben errores técnicos en stderr (0 caracteres)
+  ✓ cancelar a  2.5 s (cancelado, 2.51 s): sin temporales []
+  ✓ cancelar a  2.5 s: no queda el archivo de salida a medias
+  ✓ cancelar a  2.5 s: los originales no cambiaron
+Pasar varios a Word, uno por documento
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  ✓ cancelar a  0.5 s: no se escriben errores técnicos en stderr (0 caracteres)
+  ✓ cancelar a  0.5 s (cancelado, 1.16 s): sin temporales []
+  ✓ cancelar a  0.5 s: los archivos ya terminados están completos (0)
+  ✓ cancelar a  0.5 s: los originales no cambiaron
+  ✓ cancelar a  2.0 s: no se escriben errores técnicos en stderr (0 caracteres)
+  ✓ cancelar a  2.0 s (cancelado, 2.52 s): sin temporales []
+  ✓ cancelar a  2.0 s: los archivos ya terminados están completos (1)
+  ✓ cancelar a  2.0 s: los originales no cambiaron
+
+RESULTADO: TODO OK
+
+[ORIGEN DEL CÓDIGO] programa instalado: C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273
+[ORIGEN] motor_pdf          C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\motor_pdf.py  (instalado)
+[ORIGEN] herramientas_pdf   C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\herramientas_pdf.py  (instalado)
+[ORIGEN] herramientas2_pdf  C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\herramientas2_pdf.py  (instalado)
+[ORIGEN] editor_pdf         C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\editor_pdf.py  (instalado)
+[ORIGEN] grilla_paginas     C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\grilla_paginas.py  (instalado)
+[ORIGEN] unificador_pdf     C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\unificador_pdf.py  (instalado)
+[GS] ruta_ghostscript() = C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\gs\bin\gswin64c.exe  (de la instalación)

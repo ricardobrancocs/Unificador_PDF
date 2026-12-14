@@ -1,0 +1,160 @@
+Cómo se crea UnificadorPDF_4.2.1.exe (versión 4.2.1: recuperación reforzada —avisos visibles, política «si falla la copia», privacidad de la carpeta, límite por documento configurable y «7 · Recientes» con escala de pantalla—; la 4.2.0 añadió la pestaña «7 · Recientes» con versiones anteriores y recuperación del trabajo sin guardar; la 4.1.1 permitió tapar y censurar con el color que se elija, también blanco; la 4.1.0 trajo el arreglo de la marca «Debajo» y el soporte para Linux; la 4.0.0 fue la «Fase 1» del motor masivo)
+=====================================================================
+
+Se creó desde Linux (sin Windows) y se probó con Wine. El resultado es un único .exe (instalador NSIS) que trae
+dentro su propio Python, todas las librerías, Ghostscript y los datos del OCR. No descarga nada al abrirse.
+
+Lo que NO se pudo comprobar en este entorno está listado en AUDITORIA.md, sección 6, y en LEEME.txt («Pendiente en Windows real»).
+
+Novedades de la 3.3.1 en la compilación (todas con su prueba; ver AUDITORIA.md):
+  · IDENTIFICADOR DE COMPILACIÓN (H-25): 12 caracteres hexadecimales que salen del CONTENIDO de todos los archivos del paquete.
+    Dos .exe con la misma versión pero distinto código tienen distinto identificador, y por eso distinta carpeta de instalación
+    (programa-<versión>-<identificador>): ya no es posible que una actualización conserve código viejo.
+  · app\compilacion.json: lista de todos los archivos con su SHA-256 y tamaño. El programa lo comprueba al abrirse (modo rápido:
+    código del programa) y se puede comprobar todo a mano:  runtime\python.exe app\compilacion_pdf.py --completa
+  · generar_compilacion.py: calcula el identificador, escribe el manifiesto, se NIEGA a construir si faltan los .pyc o están
+    desactualizados (código 4) o si existe algo de prohibidos.txt (código 3: lo quitado en H-26 no puede volver a colarse).
+  · construir.sh: hace todo en el orden correcto. El .exe NO se compila a mano con makensis (falta -DBUILD_ID y se detiene).
+  · borrado_seguro.nsh (H-28): el instalador y el desinstalador no usan «RMDir /r» (sigue junctions y enlaces simbólicos).
+
+Novedades de la 4.2.1 en la compilación:
+  · Sin módulos nuevos y sin dependencias nuevas. Frente a la 4.2.0 cambian 5 de los 20 módulos de app\ (motor_pdf, plataforma, recuperacion_pdf, pestana_recientes y unificador_pdf); los otros 15 son idénticos byte a byte
+    (lotes_db.py y el resto de Lotes no cambian). Ver resultados\comparacion_codigo_frente_a_4.2.0.txt en la carpeta de la entrega.
+  · UnificadorPDF.nsi: solo cambia la versión (VERSION "4.2.1"). El desinstalador es el mismo de la 4.2.0.
+  · construir.sh: el nombre por defecto del .exe pasa a UnificadorPDF_4.2.1.exe. Reproducibilidad comprobada otra vez (SOLO_EMPAQUETAR=1: .exe idéntico byte a byte).
+  · El .deb se construye aparte con /home/claude/deb/construir_deb.sh; el CHANGELOG.md va dentro: déjalo definitivo ANTES de construirlo.
+
+Novedades de la 4.2.0 en la compilación:
+  · Dos módulos nuevos en app\: recuperacion_pdf.py (almacén local de recientes, versiones y trabajo sin guardar) y pestana_recientes.py (la pestaña «7 · Recientes»).
+    construir.sh los copia solos (copia todos los *.py de nivel superior). No hay dependencias nuevas ni el .exe cambia de estructura.
+  · Respecto a la 4.1.1 cambian además motor_pdf, editor_pdf y unificador_pdf (enganche de las copias al reemplazar archivos, ranuras de recuperación por documento, pestaña nueva).
+    En total 5 módulos distintos frente a la 4.1.1: 3 cambiados y 2 nuevos (comparado con cmp contra el código entregado de la 4.1.1; ver la carpeta de la entrega).
+  · UnificadorPDF.nsi: la versión (VERSION "4.2.0") y el desinstalador: con «borrar también mis datos» ahora borra también la carpeta «recuperacion»
+    (recientes, copias de seguridad y trabajo del editor sin guardar), sin seguir enlaces; en silencio (/S) se conserva. El cuadro lo dice.
+  · construir.sh: el nombre por defecto del .exe pasa a UnificadorPDF_4.2.0.exe. El .deb se construye aparte, con /home/claude/deb/construir_deb.sh
+    (el CHANGELOG.md va dentro del .deb: déjalo definitivo ANTES de construirlo).
+
+Novedades de la 4.1.1 en la compilación:
+  · Respecto a la 4.1.0 cambian 3 módulos (editor_pdf, herramientas_pdf y unificador_pdf). No hay módulos nuevos ni dependencias nuevas.
+  · UnificadorPDF.nsi: solo la versión (VERSION "4.1.1"). El .deb se construye aparte, con /home/claude/deb/construir_deb.sh.
+
+Novedades de la 4.1.0 en la compilación:
+  · Un módulo nuevo en app\: plataforma.py (diferencias Windows/Linux). construir.sh lo copia solo (copia todos los *.py de nivel superior);
+    en Windows devuelve lo mismo que hacía el código antes. El .exe NO cambia de estructura ni gana dependencias.
+  · Respecto a la 4.0.0 cambian 6 módulos (editor_pdf, grilla_paginas, herramientas2_pdf —arreglo de la marca de agua «Debajo»—, herramientas_pdf,
+    lotes_recursos —solo un comentario— y unificador_pdf) y se añade 1 (plataforma). El resto del programa es el mismo código.
+  · UnificadorPDF.nsi: solo la versión (VERSION "4.1.0").
+  · El paquete para Linux (.deb) se construye aparte, con /home/claude/deb/construir_deb.sh.
+
+Novedades de la 4.0.0 en la compilación (ver ARQUITECTURA_LOTES.md e INFORME_v4.0.0_fase1.md):
+  · 10 módulos nuevos en app\: lotes_catalogo, lotes_cola, lotes_db, lotes_importar, lotes_operaciones, lotes_pestana, lotes_recursos,
+    lotes_salida, lotes_servicio y lotes_trabajador. construir.sh copia TODOS los *.py de nivel superior de la carpeta de código, así que
+    no hay que listarlos a mano; el manifiesto (app\compilacion.json) y el identificador de compilación los incluyen.
+    Las pruebas (pruebas_lotes\) NO van dentro del .exe.
+  · Ninguna dependencia nueva: el motor masivo usa solo la biblioteca estándar (sqlite3, subprocess, ctypes) y PyMuPDF/Ghostscript/Tesseract ya incluidos.
+  · UnificadorPDF.nsi: el desinstalador ahora también borra la carpeta «lotes» (la base de trabajos) cuando el usuario elige borrar sus datos
+    (antes la dejaba; hallazgo de la verificación, con prueba en rojo y en verde).
+  · Reproducibilidad comprobada con la 4.0.0: SOLO_EMPAQUETAR=1 con otra ruta de salida (SALIDA=/tmp/x.exe) da un .exe idéntico byte a byte
+    (SHA-256 daad05582d0583fe0131fcbe5336df7e276b67995f98b4a4dc65980fcfd81ce7; mismo equipo y mismo NSIS 3.09).
+
+0) Qué hace falta
+-----------------
+  - Python 3.12 (python3.12; para precompilar y para generar el manifiesto: con otra versión los .pyc no sirven) y pip.
+  - micromamba (https://micro.mamba.pm) para bajar Python y Ghostscript de conda-forge para Windows.
+  - NSIS 3.09 o superior (probado con «makensis v3.09» en Linux). En Windows: instalar NSIS desde nsis.sourceforge.io;
+    el mismo .nsi sirve (no probado compilando en Windows). Con NSIS 3.09 salen 2 avisos «6010 … not referenced»: son normales
+    (BorrarCarpetaFija y QuitarSiVacia solo las usa el desinstalador).
+  - 7-Zip (solo para verificar_exe.py).
+  - Unos 3 GB libres en disco.
+
+1) Python 3.12 para Windows
+---------------------------
+    micromamba create -p runtime --platform win-64 -c conda-forge python=3.12 tk
+
+2) Librerías: las versiones EXACTAS de requirements.txt (así el .exe es reproducible)
+-----------------------------------------------------------------------------------
+    pip install --target runtime/Lib/site-packages --platform win_amd64 --python-version 3.12 \
+        --implementation cp --abi cp312 --only-binary=:all: -r codigo/requirements.txt
+
+   Comprobar que no hay vulnerabilidades conocidas en esas versiones (necesita internet):
+    pip install pip-audit
+    pip-audit -r codigo/requirements.txt --no-deps
+
+3) Ghostscript 10.08.0 (para «PDF a PDF/A»; AGPL, se incluye sin modificar y se ejecuta siempre con -dSAFER)
+--------------------------------------------------------------------------------------------------------
+    micromamba create -p gsenv --platform win-64 -c conda-forge "ghostscript=10.08.0"
+    mkdir -p paquete/app/gs
+    for d in CIDFSubst CIDFont CMap ColorSpace Decoding Encoding Font IdiomSet Init SubstCID bin; do
+        cp -r gsenv/Library/$d paquete/app/gs/
+    done
+    rm -f paquete/app/gs/bin/gs.exe paquete/app/gs/bin/gswin64.exe        # solo se usa gswin64c.exe
+   Comprobar la versión (en Windows): paquete\app\gs\bin\gswin64c.exe --version   -> 10.08.0
+   (Versiones anteriores a 10.08 tienen fallos de seguridad conocidos, p. ej. CVE-2026-39919.)
+
+4) Recortar lo innecesario y precompilar el runtime
+---------------------------------------------------
+    sh recortar.sh runtime
+    python3.12 -m compileall -j0 --invalidation-mode unchecked-hash runtime/Lib
+   recortar.sh (3.3.1, H-26) quita además lib/python3.12 (pip, setuptools, wheel, packaging: 880 archivos fuera de sys.path)
+   y Library/lib/nmake (5 plantillas): 885 archivos, 9,15 MB. NO se tocó _tkinter.pyd (H-27, ver AUDITORIA.md).
+   IMPORTANTE: recortar.sh borra también TODOS los __pycache__ y .pyi: ejecútalo SIEMPRE antes de precompilar, nunca después.
+   IMPORTANTE: con «unchecked-hash» Python NO vuelve a mirar el .py. Si cambias un .py, hay que precompilarlo de nuevo
+   (construir.sh lo hace con los de app/).
+
+5) Armar el paquete
+-------------------
+    paquete/runtime/   <- el Python de los pasos 1, 2 y 4
+    paquete/app/       <- los .py (unificador_pdf, motor_pdf, herramientas_pdf, herramientas2_pdf, editor_pdf,
+                          grilla_paginas, compilacion_pdf y los 10 lotes_*.py), icono.ico, icono.png, icono_32.png, la carpeta gs/ del paso 3
+                          y tessdata/ (tessdata/alta = spa+eng de tessdata_best; tessdata/rapida = spa+eng de tessdata_fast)
+   (construir.sh copia los .py desde la carpeta de código y comprueba cada uno con cmp.)
+
+6) Compilar
+-----------
+    ./construir.sh [carpeta_con_los_py]          (por defecto /home/claude/UnificadorPDF; la 4.0.0, la 4.1.0, la 4.1.1, la 4.2.0 y la 4.2.1 se construyeron con /home/claude/UnificadorPDF_4)
+   Orden (NO cambiarlo: el identificador depende de TODOS los archivos y nada puede cambiar después del paso 3):
+     1. copia de los .py a paquete/app y comprobación byte a byte
+     2. .pyc de app/ («unchecked-hash», Python 3.12)
+     3. generar_compilacion.py: prohibidos.txt, .pyc al día, app/compilacion.json y el identificador
+     4. generar_compilacion.py --comprobar: el manifiesto corresponde EXACTAMENTE al paquete
+     4b. se fijan las fechas de los archivos (SOURCE_DATE_EPOCH): NSIS guarda la fecha de cada archivo dentro del .exe y, sin esto,
+         dos construcciones del mismo paquete no salían idénticas byte a byte (comprobado: sí salen iguales con esto)
+     5. makensis -V2 -DMB_NECESARIOS=590 -DBUILD_ID=<id>            ->  salida/UnificadorPDF_4.2.1.exe   (≈4 min, LZMA sólido)
+     6. SHA-256 del .exe
+   Para cambiar de versión: sube APP_VERSION en unificador_pdf.py Y VERSION en UnificadorPDF.nsi (construir.sh se detiene si no coinciden).
+   Nombre del .exe: UnificadorPDF_<versión>.exe — no reutilices el nombre de un .exe ya entregado para otro contenido.
+   MB_NECESARIOS = espacio libre que se exige al abrir por primera vez (el paquete ya descomprimido pesa ≈440 MB; se deja margen).
+
+7) Comprobar el resultado
+-------------------------
+  a) Que el .exe lleva EXACTAMENTE el paquete y el manifiesto (sin ejecutarlo):
+        python3 verificar_exe.py salida/UnificadorPDF_4.2.1.exe paquete /ruta/a/7z
+  b) Huella SHA-256 (publícala por un camino distinto al del .exe):
+        Linux:    sha256sum salida/UnificadorPDF_4.2.1.exe
+        Windows:  certutil -hashfile UnificadorPDF_4.2.1.exe SHA256        (o)   Get-FileHash .\UnificadorPDF_4.2.1.exe -Algorithm SHA256
+  c) En un Windows 10/11 limpio (ideal: una máquina virtual):
+        - Doble clic en el .exe: la primera vez muestra «Preparando…» y abre el programa; las siguientes abre directo.
+          La barra de título dice «Unificador PDF  v4.2.1  ·  compilación <8 caracteres>».
+        - Se crea la carpeta %LOCALAPPDATA%\UnificadorPDF\programa-4.2.1-<identificador>, el acceso «Unificador PDF» del menú
+          Inicio y la entrada «Unificador PDF» en Configuración → Aplicaciones instaladas (con «Compilación <identificador>»).
+        - Actualizar desde una 3.3.1 o 4.0.0: la carpeta programa-3.3.1-… o programa-4.0.0-… debe desaparecer (si nadie la usa); tus ajustes y modelos deben seguir.
+        - Desinstalar desde ahí: debe quitar el programa y el acceso, preguntar por ajustes/modelos y NO tocar documentos.
+        - Comprobación de integridad completa de lo instalado (desde la carpeta de la instalación):
+              runtime\python.exe -I -X utf8 app\compilacion_pdf.py --completa
+        - PRUEBA_JUNCTION_WINDOWS.ps1 (en windows_real/): comprueba junctions y enlaces simbólicos en Windows real.
+        - Con LibreOffice instalado: abrir un .docx en la pestaña «Unir y convertir» y comprobar la vista previa.
+        - Poner una marca de agua de texto a un PDF y abrirlo en LibreOffice (y en Word, que NO se pudo probar aquí):
+          debe verse tenue, no en color sólido.
+  d) Pruebas automáticas (carpeta pruebas/ del ZIP; ver pruebas/LEEME_PRUEBAS.txt):
+        python3.12 pruebas/probar_compilacion.py <código> <generar_compilacion.py>     (identificador e integridad)
+        python3 pruebas/nsis/probar_borrado_nsis.py nuevo                              (borrado seguro; «viejo» = control en rojo)
+        python3 pruebas/nsis/probar_instalador_nsis.py nuevo                           (instalador y desinstalador en Wine)
+        python3 pruebas/probar_seguridad.py · probar_integridad.py · probar_cancelar.py · probar_marca.py   (como en la 3.3)
+        Motor masivo (Fase 1), desde la carpeta «codigo»:   python pruebas_lotes\test_lotes_cola.py   (uno por archivo; 15 archivos, 239 pruebas)
+          Sobre una instalación ya hecha:  UNIFICADOR_CODIGO=<carpeta app de la instalación>  y el Python incluido (runtime\python.exe).
+        Rendimiento: python pruebas_lotes\rendimiento\matriz_rendimiento.py --trabajo <carpeta> --resultados <carpeta>   (≈1 h y ≈8 GB libres)
+        Comprobaciones en Wine del Job Object y de los trabajadores:  pruebas_lotes\wine_humo_job.py · wine_humo_lotes.py
+     El .exe se puede probar con el Python incluido (paquete/runtime/python.exe) desde Windows.
+
+El .exe y el paquete no están firmados digitalmente: Windows SmartScreen puede avisar la primera vez
+(«Más información → Ejecutar de todas formas»). Firmarlo requiere un certificado de pago, que queda fuera de esta versión.

@@ -1,0 +1,25 @@
+.....invalid command name "140108253324352_vigilar"
+    while executing
+"140108253324352_vigilar"
+    ("after" script)
+invalid command name "140108247642496_vigilar"
+    while executing
+"140108247642496_vigilar"
+    ("after" script)
+invalid command name "140108247434624_vigilar"
+    while executing
+"140108247434624_vigilar"
+    ("after" script)
+...invalid command name "140108248453696_vigilar"
+    while executing
+"140108248453696_vigilar"
+    ("after" script)
+invalid command name "140108248486272_vigilar"
+    while executing
+"140108248486272_vigilar"
+    ("after" script)
+........
+----------------------------------------------------------------------
+Ran 16 tests in 12.630s
+
+OK

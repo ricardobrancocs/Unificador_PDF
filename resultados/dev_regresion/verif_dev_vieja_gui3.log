@@ -1,0 +1,32 @@
+1) Subir documentos de oficina (elegidos a mano, incluido uno desconocido)
+   ✓ 6 documentos en la lista (también el desconocido)
+   páginas: {'solicitud.docx': 1, 'ventas.xlsx': 2, 'diapositivas.pptx': 1, 'solicitud.doc': 1, 'notas.txt': 2, 'raro.xyz': 'dañado'}
+   métodos: {'solicitud.docx': 'libreoffice', 'ventas.xlsx': 'libreoffice', 'diapositivas.pptx': 'libreoffice', 'solicitud.doc': 'libreoffice', 'notas.txt': None, 'raro.xyz': None}
+   ✓ Word, Excel, PowerPoint y texto se pueden usar
+   ✓ el archivo desconocido queda marcado en rojo, sin romper nada
+2) Unir todo a PDF (sin vista previa)
+   ✓ unidos.pdf creado a partir de documentos de oficina
+   ✓ tiene las 7 páginas esperadas
+   ✓ aparece el diálogo final (con «Borrar…» y «Empezar de nuevo»)
+3) Borrar lo creado
+   [showinfo] Listo: 2 archivo(s) enviados a la Papelera.
+   ✓ unidos.pdf enviado a la Papelera
+4) Borrar los originales usados
+   [showinfo] Listo: 2 archivo(s) originales enviados a la Papelera.
+   ✓ originales enviados a la Papelera
+   ✓ y se quitaron de la lista (4 quedan)
+5) Dividir: cargar un Word, vista previa y quitar
+   ✓ Excel cargado para dividir (2 págs.)
+   ✓ vista previa antes de dividir
+   ✓ dividir creó 2 archivo(s)
+   ✓ «Quitar archivo» deja Dividir vacío
+6) Alternar: quitar A y B
+   ✓ A y B quitados
+7) Rotar con vista previa
+   ✓ la vista previa muestra las páginas ya giradas
+   ✓ rotar creó 3 copias
+8) Empezar de nuevo
+   ✓ la lista quedó vacía (sin borrar archivos del equipo)
+   ✓ los documentos siguen en el equipo
+
+RESULTADO: TODO OK

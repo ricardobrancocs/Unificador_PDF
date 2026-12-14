@@ -1,0 +1,45 @@
+1) Reparar
+   ✓ vista previa: «Se recuperaron 6 página(s) de «danado.pdf» (se rearmó la lista de páginas (2 → 6); se corr…»
+   ✓ danado_reparado.pdf con 6 páginas
+2) OCR
+   ✓ la vista previa muestra el texto reconocido
+   ✓ escaneo_ocr.pdf: las 3 páginas escaneadas tienen texto
+3) Censurar
+   ✓ vista previa con los datos tapados
+   ✓ datos_censurado.pdf sin DNI, nombre ni correos
+   [showinfo] En «con_indice.pdf» no se encontró nada que censurar con esas opciones. Revisa las palabras (se buscan tal cual, sin importar mayúsculas).
+   ✓ si no encuentra nada, avisa y no guarda
+4) Comparar
+   ✓ vista previa: «4 cambio(s): 14 palabra(s) quitadas (rojo) y 5 agregadas (verde), en 1 página(s)»
+   ✓ comparacion.pdf guardado (lista de cambios al inicio)
+5) PDF a Markdown
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.
+   ✓ ventana con el Markdown
+   ✓ con_indice.md con título y tabla
+6) Resumir
+   ✓ vista previa del resumen
+   ✓ informe_resumen.docx con las ideas principales
+7) Traducir (sin modelo instalado: pide descargarlo, lo descarga y sigue solo)
+   ✓ avisa que el modelo se descargará una vez
+   ✓ pidió permiso para descargar el modelo
+   ✓ modelo descargado e instalado
+   ✓ siguió solo hasta la vista previa de la traducción
+   ✓ el panel ya dice «instalado»
+   ✓ con_indice_traducido_en.pdf con sus 6 páginas traducidas
+   [showinfo] El documento ya parece estar en español. Elige el otro idioma en «Traducir al».
+   ✓ si ya está en ese idioma, lo dice
+8) Firmar
+   ✓ abre el editor con la herramienta de firma
+
+   (fin)
+
+RESULTADO: TODO OK
+
+[ORIGEN DEL CÓDIGO] programa instalado: C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273
+[ORIGEN] motor_pdf          C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\motor_pdf.py  (instalado)
+[ORIGEN] herramientas_pdf   C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\herramientas_pdf.py  (instalado)
+[ORIGEN] herramientas2_pdf  C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\herramientas2_pdf.py  (instalado)
+[ORIGEN] editor_pdf         C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\editor_pdf.py  (instalado)
+[ORIGEN] grilla_paginas     C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\grilla_paginas.py  (instalado)
+[ORIGEN] unificador_pdf     C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\unificador_pdf.py  (instalado)
+[GS] ruta_ghostscript() = C:\users\root\AppData\Local\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\gs\bin\gswin64c.exe  (de la instalación)

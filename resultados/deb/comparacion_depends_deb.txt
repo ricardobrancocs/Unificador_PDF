@@ -1,0 +1,8 @@
+# Comparación de los campos Depends/Recommends del .deb 4.2.1 frente al 4.2.0 (dpkg-deb -f), 2026-12-10
+## 4.2.0
+Depends: libc6 (>= 2.28), libstdc++6 (>= 8), libgcc-s1, libcrypt1, zlib1g, libtcl8.6 (>= 8.6.14), libtk8.6 (>= 8.6.14), libx11-6, libxcursor1, libxfixes3, libxrender1, ghostscript, xdg-utils, fonts-dejavu-core | fonts-liberation | fonts-noto-core
+Recommends: libreoffice-writer, libreoffice-calc, libreoffice-impress
+## 4.2.1
+Depends: libc6 (>= 2.28), libstdc++6 (>= 8), libgcc-s1, libcrypt1, zlib1g, libtcl8.6 (>= 8.6.14), libtk8.6 (>= 8.6.14), libx11-6, libxcursor1, libxfixes3, libxrender1, ghostscript, xdg-utils, fonts-dejavu-core | fonts-liberation | fonts-noto-core
+Recommends: libreoffice-writer, libreoffice-calc, libreoffice-impress
+IDENTICOS

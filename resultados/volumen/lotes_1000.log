@@ -1,0 +1,5 @@
+== Lotes 1000 documentos, 2 cierres con SIGKILL · Linux 2 CPU / 7.8 GB (entorno de pruebas, no una PC de oficina con Windows)
+  cortes: [{'corte': 1, 'terminadas_al_cortar': 336, 'en_curso_al_cortar': 2, 'trabajadores_huerfanos': 0}, {'corte': 2, 'terminadas_al_cortar': 713, 'en_curso_al_cortar': 2, 'trabajadores_huerfanos': 0}]
+  importar 0.01 s · recuperar y terminar 1.24 s · total 4.96 s · base 0.41 MB
+  estado final: terminado {'pendiente': 0, 'en_curso': 0, 'confirmando': 0, 'ok': 1000, 'error': 0, 'omitido': 0, 'cancelado': 0, 'total': 1000}
+  comprobaciones: TODAS OK

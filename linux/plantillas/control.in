@@ -1,0 +1,22 @@
+Package: unificador-pdf
+Version: @VERSION@
+Architecture: amd64
+Maintainer: Unificador PDF <unificador-pdf@invalid>
+Installed-Size: @TAMANO_KB@
+Depends: libc6 (>= @GLIBC@), libstdc++6 (>= @GLIBCXX@), libgcc-s1, libcrypt1, zlib1g, libtcl8.6 (>= 8.6.14), libtk8.6 (>= 8.6.14), libx11-6, libxcursor1, libxfixes3, libxrender1, ghostscript, xdg-utils, fonts-dejavu-core | fonts-liberation | fonts-noto-core
+Recommends: libreoffice-writer, libreoffice-calc, libreoffice-impress
+Section: utils
+Priority: optional
+Description: Une, organiza, divide, edita y convierte PDF, sin internet
+ Programa de escritorio para trabajar con documentos: unir PDF, Word, Excel,
+ PowerPoint e imágenes; organizar y dividir páginas; editar y firmar; comprimir,
+ reparar, reconocer texto (OCR) en escaneos, proteger con contraseña, censurar,
+ comparar, numerar, poner marca de agua, convertir a Word, Excel, Markdown, PDF/A,
+ traducir (español e inglés) y procesar carpetas enteras por lotes.
+ .
+ Trabaja en tu equipo: no tiene publicidad ni telemetría y no envía tus
+ documentos a ningún sitio. Solo se conecta a internet si tú aceptas descargar,
+ una única vez, el modelo de traducción (unos 90 MB). Lleva su propio Python y
+ las bibliotecas fijadas, así que no depende de la versión de Python de tu
+ distribución. Las conversiones de Word, Excel y PowerPoint usan LibreOffice
+ (recomendado, no obligatorio).

@@ -1,0 +1,21 @@
+== N=10000 · Linux 2 CPU / 7.8 GB (entorno de pruebas, no una PC de oficina con Windows)
+  crear_documentos                           1.5734
+  ronda_1_reemplazar                         279.4456
+  ronda_2_reemplazar                         560.3437
+  verificar_documentos                       3.9212
+  recientes_listar                           0.0271
+  versiones_listar_todas                     1.4017
+  uso_bytes                                  1.9544
+  versiones_de_un_documento_ms_medio         26.22
+  auditar_un_documento                       0.1459
+  trabajo_guardar_N_ranuras                  5.1072
+  trabajo_listar                             1.2809
+  trabajo_quitar_10_por_ciento               0.0905
+  restaurar_100                              8.5056
+  limpiar_con_tope_de_1_MB                   9.492
+  proteger_recorrido_completo                0.3566
+  revisar_privacidad                         1.7617
+  borrar_todo                                2.8376
+  ms por documento (copia+reciente)          56.03
+  copias 20000, uso 16.42 MB, disco real 21.75 MB; memoria {'python_pico_mb': 71.2, 'rss_max_mb': 261.9}
+  comprobaciones: TODAS OK

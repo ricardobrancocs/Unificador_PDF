@@ -1,0 +1,16 @@
+  10.0 s · {'paginas_ocr': 3, 'palabras': 87, 'enderezadas': [2]}
+  ✓ página 1: texto reconocido (29 palabras)
+  ✓ página 2: texto reconocido (29 palabras)
+  ✓ página 3: texto reconocido (29 palabras)
+  ✓ con tildes: áéióú i
+Con
+  ✓ se enderezó solo la página de costado ([2])
+  ✓ la página que ya tenía texto quedó igual
+  ✓ página 1: al seleccionar «Reporte» se marca justo la palabra impresa (1116 px de tinta)
+  ✓ página 3: al seleccionar «Reporte» se marca justo la palabra impresa (588 px de tinta)
+  ✓ página 1: se ve exactamente igual que antes (0 px distintos)
+  ✓ página 3: se ve exactamente igual que antes (0 px distintos)
+  ✓ página 4: se ve exactamente igual que antes (0 px distintos)
+  ✓ la página de costado ahora se ve derecha (vertical)
+  ✓ la imagen original se conserva con sus píxeles (1653×2339)
+RESULTADO: TODO OK

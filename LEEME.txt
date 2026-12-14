@@ -1,0 +1,477 @@
+﻿UNIFICADOR PDF  v4.2.1
+======================
+
+Programa para unir, organizar, dividir, EDITAR y convertir documentos: PDF, Word, Excel,
+PowerPoint, LibreOffice, imágenes, texto… (y convertir a PDF, Word o Excel).
+Además: comprimir, reparar, OCR (escaneos), contraseñas, censurar, firmar, comparar, numerar,
+marca de agua, PDF a imágenes, PDF a Markdown, resumir, traducir (español ↔ inglés),
+PDF a PDF/A, recortar, formularios y HTML a PDF.
+NUEVO en la 4.2.1: «7 · Recientes» y las copias de seguridad quedan más seguras y más claras. Si falla una copia, ahora SE VE (cuadro al terminar y aviso en la pestaña); tú eliges qué hacer si no se pudo guardar
+la versión anterior (continuar, preguntar o detener); la carpeta de copias es solo tuya en Linux y se limpia de restos de cierres bruscos; el límite de 300 MB por documento se cambia en Ajustes;
+y la pestaña se adapta a pantallas pequeñas y a la escala de Windows al 125 % y 150 %.
+De la 4.2.0: la pestaña «7 · Recientes» muestra lo último que hiciste, deja VOLVER A UNA VERSIÓN ANTERIOR de un archivo que ya habías guardado y te ofrece
+RECUPERAR el trabajo del editor que quedó sin guardar si se fue la luz o el programa se cerró mal.
+De la 4.1.1: «Tapar» (en el editor) y «Censurar» ya pueden tapar con el color que elijas, también en BLANCO (antes solo negro).
+De la 4.1.0: la marca de agua «Debajo» ya se ve en hojas con fondo blanco, en escaneos y en celdas rellenas (antes quedaba tapada), y hay un
+paquete .deb para Linux (Ubuntu 24.04+, Debian 13+, Linux Mint; se entrega aparte y trae su propio LEEME).
+De la 4.0.0: la pestaña «6 · Lotes» procesa carpetas completas (de unos pocos archivos a miles) con una cola
+que se puede pausar, reanudar, cancelar y que se recupera si el programa se cierra de golpe.
+Este .exe funciona en Windows 10/11.
+
+
+CÓMO ABRIRLO
+------------
+Opción recomendada: UnificadorPDF_4.2.1.exe
+  1. Guarda «UnificadorPDF_4.2.1.exe» donde quieras (escritorio, Documentos…) y ábrelo con doble clic.
+  2. La PRIMERA vez muestra una ventana con una barra de progreso unos segundos (se prepara en tu carpeta de usuario) y se abre solo.
+     Las siguientes veces abre directo.
+     SI YA TENÍAS LA 3.3, LA 3.3.1, LA 4.0.0, LA 4.1.0, LA 4.1.1 O LA 4.2.0: cierra el programa y abre el .exe nuevo. Se prepara en su propia carpeta
+     (programa-4.2.1-<compilación>), retira la versión anterior (si no estaba abierta) y NO toca tus ajustes ni tus
+     modelos de traducción. Ya no hace falta borrar nada a mano: el problema de la 3.3, en la que un .exe nuevo
+     abría la versión vieja ya instalada, está corregido (H-25).
+     Cada compilación del programa lleva un identificador (por ejemplo «c60cff15»), que aparece en la barra de
+     título de la ventana y en «Aplicaciones instaladas»: así se distingue un .exe de otro aunque sean de la misma versión.
+  3. No necesita internet ni instalar Python: trae todo adentro.
+  4. También aparece en el menú Inicio: escribe «Unificador» en la búsqueda de Windows.
+  5. Truco: arrastra PDF sobre el .exe para abrirlo con ellos ya cargados.
+
+  Aviso de Windows: como el programa no tiene firma digital comercial, la primera vez
+  Windows puede mostrar «Windows protegió su PC». Haz clic en «Más información» y luego
+  en «Ejecutar de todas formas». Es normal en programas hechos a medida.
+
+  Requisitos: Windows 10 u 11 de 64 bits.
+
+Opción para programadores: carpeta «codigo»
+  El código fuente en Python y el lanzador «Iniciar_Unificador_PDF.bat» (instala lo
+  necesario con pip la primera vez). La carpeta «compilacion» trae lo usado para crear el .exe.
+  Para el OCR en la versión de código, copia en «codigo\tessdata\alta» los archivos spa.traineddata
+  y eng.traineddata de github.com/tesseract-ocr/tessdata_best, y en «codigo\tessdata\rapida» los de
+  github.com/tesseract-ocr/tessdata_fast (el .exe ya los trae).
+
+
+NOVEDADES 4.2.1  (recuperación reforzada: avisos visibles, privacidad de las copias, límite configurable y pantallas con escala)
+-----------------------------------------------------------------------------------------------------------------------
+- Si falla una copia de seguridad, ahora SE VE: un cuadro al terminar la operación con los archivos que quedaron sin copia y el motivo, y un aviso en «7 · Recientes» hasta que lo cierres.
+- Nuevo ajuste «Si no se puede guardar la copia de la versión anterior»: Continuar y avisarme (por defecto, como antes pero con aviso) · Preguntarme (una sola pregunta por operación;
+  si nadie contesta en 15 minutos se detiene) · Detener la operación (el archivo original no se toca).
+- Privacidad de las copias, sin cifrado propio: en Linux la carpeta es solo tuya (permisos 0700/0600); los restos que deja un cierre brusco se borran al abrir el programa (los de dentro de la carpeta de copias, si tienen más de 1 hora; los de junto al documento, más de 10 minutos).
+  En Windows el programa NO cambia permisos: confía en los de tu carpeta de usuario (sin comprobar aún en un Windows real). El panel «Privacidad»
+  (en Ajustes) dice dónde están las copias, avisa si la carpeta parece de red o de la nube (lo deduce por el nombre), quién las puede leer y cuántas rutas se recuerdan; y «Borrar todos los datos de recuperación…» las elimina.
+  El programa NO cifra: si necesitas protegerlas ante un robo o una pérdida del equipo, usa el cifrado del disco (BitLocker en Windows, LUKS en Linux). No se puede garantizar un borrado seguro en SSD.
+- «Censurar» y «Tapar» siguen sin guardar copia de lo que ocultan; ahora, si ya había copias anteriores de ese archivo (hechas por otras operaciones), te avisan de que pueden tener lo que ocultaste
+  y te ofrecen borrarlas (solo esas, y solo si tú lo confirmas). Esas copias se ven marcadas en la lista.
+- El límite de 300 MB por documento se cambia en Ajustes («Límite por documento») y el panel «Condiciones de recuperación» explica con claridad qué se respalda y qué no según tus ajustes.
+- «7 · Recientes» y la ventana se adaptan a pantallas pequeñas y a la escala de Windows al 125 % y 150 %: el contenido se desplaza si no cabe, los tamaños se escalan y la barra de pestañas se compacta sola.
+- Más rápido con muchos documentos (restaurar, refrescar y cambiar ajustes con miles de documentos).
+- Cambia el código: 5 de 20 módulos (motor_pdf, plataforma, recuperacion_pdf, pestana_recientes, unificador_pdf). Lotes y sus bases SQLite locales no cambian. No hay actualizaciones centralizadas
+  ni sincronización entre computadoras (cada equipo conserva sus propios datos).
+- Nada de esto se ha probado en un Windows real ni en un escritorio Linux real: ver INFORME_v4.2.1.md (permisos de %LOCALAPPDATA%, dibujo real al 125 % y 150 %, ventana con 10 000 documentos…).
+  Tus ajustes, modelos y copias se conservan al actualizar (comprobado en Wine desde la 4.2.0).
+
+
+NOVEDADES 4.2.0  (pestaña «7 · Recientes»: volver atrás y no perder trabajo si se va la luz)
+------------------------------------------------------------------------------------------
+- Documentos recientes: lista lo último que el programa generó (Unir, Organizar, Dividir, Rotar, Herramientas…) y lo que abriste en el editor, con qué se hizo, cuándo
+  y en qué carpeta. Botones: Editar (también con doble clic), Mostrar carpeta, Quitar de la lista y Vaciar lista (no borran ningún archivo ni ninguna copia).
+- Versiones anteriores: cuando el programa va a REEMPLAZAR un archivo que ya existía (guardar el editor sobre el original, comprimir o reparar sobre un resultado anterior…)
+  guarda antes una copia de seguridad. Eliges el documento, ves sus versiones y puedes Restaurar (antes guarda como otra versión lo que hay ahora: se puede deshacer),
+  Guardar copia… (sin tocar nada) o Borrar copia.
+- Trabajo sin guardar: el editor guarda aparte, por documento, lo que vas haciendo. Si se va la luz o se cierra mal, al abrir el programa te ofrece recuperarlo
+  (Sí = abrirlo con tus cambios · No = descartarlo · Cancelar = decidir después; los pendientes quedan arriba en la pestaña «7 · Recientes»).
+- Ajustes (botón «⚙ Ajustes» de la pestaña; empiezan plegados): copias activadas o no, cuántas por archivo (5), cuántos días (30), espacio máximo (2 GB) y un botón para
+  borrar todas las copias. Se puede dejar de recordar los documentos recientes.
+- «Censurar» y «Tapar» NO guardan copia de lo que ocultan, a propósito: lo tapado no debe poder recuperarse. «Lotes» tampoco hace copias (nunca pisa archivos).
+- Todo es local: sin red, sin estadísticas. Las copias son copias exactas de tus PDF (contienen su texto) y viven en %LOCALAPPDATA%\UnificadorPDF\recuperacion
+  (Linux: ~/.local/share/UnificadorPDF/recuperacion). El desinstalador las borra solo si eliges «borrar también mis datos» (en silencio, /S, se conservan).
+- Límites que conviene saber: los archivos de más de 300 MB no se copian (el programa lo avisa en el registro y sigue); si la copia falla (disco lleno, sin permiso) el trabajo nuevo
+  se guarda igual; el tope de espacio es «blando» (se revisa al guardar y en una pasada completa como mucho cada hora).
+- Cambia el código: 3 módulos (motor_pdf, editor_pdf, unificador_pdf) y 2 módulos nuevos (recuperacion_pdf, pestana_recientes); los otros 15 son idénticos byte a byte a los de la 4.1.1.
+- Las pestañas del cuaderno van un poco más juntas para que quepan las 7; por debajo de ~1075 px de ancho algunas etiquetas se cortan (ya pasaba por debajo de ~990 px con 6).
+- Nada de esto se ha probado en un Windows real ni en un escritorio Linux real: ver INFORME_v4.2.1.md. Tus ajustes y modelos se conservan al actualizar (comprobado en Wine desde la 4.1.1).
+- Las actualizaciones en masa para un equipo de TI NO están en esta versión (están pensadas para una 4.3.0 y necesitan decisiones tuyas: ver INFORME_v4.2.1.md).
+
+
+NOVEDADES 4.1.1  (tapar y censurar con el color que elijas, también blanco)
+------------------------------------------------------------------------
+- «Censurar» (pestaña de herramientas): nueva línea «Color de los recuadros» (Negro, Blanco, Rojo, Gris, Azul, Verde, Naranja u «Otro color…»). Con blanco no se nota
+  que había algo, pero el dato se elimina igual del archivo (no solo se cubre). Recuerda el último color que usaste.
+- «Tapar» en «Editar y marcar»: dentro de la herramienta aparece la fila «Tapar con:». En «Automático» (como antes) el color negro o el blanco de la paleta tapan de ese
+  color, y cualquier otro color borra lo de debajo dejando el fondo de la hoja. En «Color elegido» tapa siempre con el color que marcaste en la paleta.
+- No cambia nada más: ninguna otra función se tocó. Cambian 3 módulos del programa (editor_pdf, herramientas_pdf, unificador_pdf); los otros 15 son idénticos byte a byte a los de la 4.1.0.
+- Para tapar en blanco con las versiones 4.0.0 o 4.1.0 no hay forma: ese arreglo solo está en esta versión. Un recuadro ya dibujado no cambia de color: se borra y se dibuja de nuevo.
+- Nada de esto se ha probado en un Windows real: ver INFORME_v4.2.1.md. Tus ajustes y modelos se conservan al actualizar (comprobado en Wine desde la 4.1.0).
+
+
+NOVEDADES 4.1.0  (arreglo de la marca «Debajo» y soporte para Linux)
+-------------------------------------------------------------------
+- Marca de agua «Debajo»: antes, si la hoja tenía un fondo blanco (o era un escaneo, o tenía celdas rellenas de blanco), ese fondo TAPABA la marca y no se
+  veía aunque la transparencia fuera 76 %. Ahora, en esas hojas, la marca se coloca con una mezcla «multiplicar»: se ve con la transparencia que pidas y el texto
+  negro sigue negro. En las hojas sin fondo sigue yendo realmente debajo. «Encima» no cambia. Medido en Linux (2 CPU / 8 GB, PDF sintéticos): 10.000 hojas con
+  fondo blanco tardan unos 41 s; en Windows real NO está medido. Un visor que ignore la mezcla «multiplicar» mostraría la marca por encima del texto, con la
+  transparencia pedida (no se miró en Edge, Chrome, Acrobat ni Foxit).
+- No se cambió ninguna otra función de las pestañas 1 a 6. Cambian 6 módulos del programa (uno es el de la marca) y se añade uno nuevo, «plataforma.py», que en
+  Windows devuelve lo mismo que hacía el código antes; los demás módulos son idénticos byte a byte a los de la 4.0.0.
+- La línea de ayuda de la pestaña 1 («El orden de la lista es el orden del resultado…») baja a una segunda línea si no cabe, en vez de cortarse.
+- Para Linux hay un paquete .deb aparte (Ubuntu 24.04+, Debian 13+, Mint; solo amd64). Qué se probó y qué no, en CHANGELOG.md e INFORME_v4.2.1.md.
+- Nada de esto se ha probado en un Windows real: ver INFORME_v4.2.1.md. Si la 4.0.0 te funcionaba, tus ajustes y tus modelos se conservan al actualizar (comprobado en Wine).
+
+
+NOVEDADES 4.0.0  (Fase 1 del motor de procesamiento masivo)
+-----------------------------------------------------------
+- Pestaña nueva «6 · Lotes»: agrega carpetas completas o archivos sueltos, filtra por tipo, tamaño, fecha y nombre, y aplica UNA operación a todos:
+  comprimir, proteger con contraseña, quitar la contraseña, OCR, dividir, reparar, convertir a PDF, unir en bloques u organizar/renombrar copias.
+- Los trabajos quedan guardados en tu equipo: puedes PAUSAR, REANUDAR, CANCELAR y REINTENTAR los errores. Si el programa se cierra de golpe
+  (o se va la luz), al volver a abrir la pestaña el trabajo aparece EN PAUSA y sigue donde quedó, sin duplicar nada.
+- Procesa varios archivos a la vez con límites de procesos y de memoria, y nunca tiene más de un documento abierto por proceso: no carga todo en memoria.
+- Tus originales no se tocan y no quedan resultados a medias: todo se prepara en una carpeta temporal, se comprueba y solo entonces se mueve a tu carpeta de resultados.
+  Si el nombre ya existe, numera «(2)» u omite; nunca sobrescribe.
+- Cada instalación es independiente: sin servidor, sin sincronización, sin nube. Los trabajos se guardan en una base SQLite LOCAL que solo tiene rutas,
+  nombres y estados (NUNCA el contenido de tus documentos ni tus contraseñas).
+- Las herramientas de las pestañas 1 a 5 no cambiaron: 6 de los 7 módulos del programa son idénticos byte a byte a los de la 3.3.1.
+- Lo medido y lo NO medido está en ARQUITECTURA_LOTES.md (sección 10): se probó con lotes sintéticos de 100, 1.000 y 10.000 documentos en Linux/Wine
+  (2 núcleos, 8 GB). NO se ha medido en Windows real, ni OCR ni conversión de Word/Excel en lote, ni más de 10.000 documentos: no se promete capacidad fuera de eso.
+- Detalle en CHANGELOG.md, ARQUITECTURA_LOTES.md y documentacion_anterior\INFORME_v4.0.0_fase1.md (con lo que AÚN no se ha comprobado en un Windows real).
+
+
+NOVEDADES 3.3.1  (versión de estabilización: solo correcciones, ninguna función nueva)
+---------------------------------------------------------------------------------------
+- Actualizar ya no deja código viejo: cada compilación se prepara en su propia carpeta y el programa comprueba al abrirse
+  que su instalación está completa y es la de su compilación (si algo no coincide, avisa una sola vez y sigue abriendo).
+- Instalador y desinstalador reforzados: ya no pueden borrar carpetas ajenas ni seguir «junctions» o enlaces simbólicos hacia otras
+  carpetas; antes de borrar comprueban que la ruta sea de verdad una carpeta del programa. Siguen sin tocar tus documentos.
+- El .exe es más liviano: se quitaron 885 archivos que el programa no usaba (pip, setuptools, wheel, packaging, plantillas de compilación).
+- Un archivo interno (_tkinter.pyd) volvió a ser el original de conda-forge, sin la ruta del equipo donde se compiló.
+- Tus ajustes y tus modelos de traducción se conservan al actualizar.
+- Detalle en CHANGELOG.md y en la carpeta documentacion_anterior (AUDITORIA_v3.3.1.md e INFORME_v3.3.1.md).
+
+NOVEDADES 3.3
+-------------
+- Herramientas nuevas: PDF a PDF/A, Recortar, Formularios (rellenar, crear campos y aplanar)
+  y HTML a PDF.
+- Marca de agua completa: texto O imagen (logo, sello), 9 posiciones o mosaico, tipografía,
+  color, giro, transparencia, encima o debajo del contenido y solo en las páginas que quieras.
+  (La marca de texto se guarda como imagen con transparencia, para que se vea tenue también
+  en LibreOffice y Word; hay una casilla «Texto vectorial» si la prefieres como texto.)
+- Números de página: ahora con tipografía, negrita/cursiva, color y margen.
+- Organizar páginas: botón «▢ En blanco» para insertar una hoja en blanco del mismo tamaño.
+- Mayor cuidado de tus archivos: ninguna herramienta baja la calidad ni borra información
+  sin que lo pidas (comprimir es «sin pérdida» por defecto; se conservan enlaces, notas,
+  marcadores, formularios, adjuntos y datos del documento). Si algo falla, el programa lo
+  anota en el registro y sigue abierto; el editor guarda una copia de recuperación.
+- Auditoría de seguridad: importar un modelo de traducción ya no puede escribir fuera de su
+  carpeta ni llenar el disco («bombas ZIP»); las páginas web ya no pueden leer archivos de tu PC;
+  si LibreOffice u Office fallan, no se acepta una conversión a medias; el .exe comprueba su
+  integridad; tiene desinstalador (que no toca tus documentos). Detalle en AUDITORIA.md y CHANGELOG.md.
+
+NOVEDADES 3.2
+-------------
+- Herramientas nuevas: Reparar, OCR, Censurar, Firmar, Comparar, PDF a Markdown, Resumir y Traducir.
+- «Tapar» en el editor con el color negro = censurar a mano.
+
+NOVEDADES 3.1
+-------------
+- «Tapar» ya no borra las líneas de tablas ni los recuadros de los formularios, ni las
+  letras de la fila de al lado.
+- Al pasar un PDF a Word (.docx), las líneas y fondos de celdas de algunos formularios
+  quedaban corridos 1 cm y un fondo gris podía tapar el texto: corregido.
+
+
+QUÉ DOCUMENTOS PUEDES SUBIR
+---------------------------
+- PDF e imágenes (JPG, PNG, TIFF…): siempre, con su calidad original.
+- Word, Excel y PowerPoint (.docx .xlsx .pptx y también .doc .xls .ppt), LibreOffice
+  (.odt .ods .odp .odg), .rtf, .csv, .txt, .html, .xps, .epub…
+  Se convierten a PDF una sola vez (queda guardado para las siguientes veces) usando:
+    1) LibreOffice, si lo tienes instalado  -> fidelidad completa, máxima calidad.
+    2) Microsoft Office, si lo tienes       -> fidelidad completa.
+    3) Si no hay ninguno: conversión básica incluida (solo .docx .xlsx .pptx .csv);
+       el diseño y las tablas pueden variar y la vista previa te lo avisa.
+  Los formatos antiguos (.doc .xls .ppt) y los de LibreOffice necesitan 1) o 2).
+  El botón «⚙ Conversión» (arriba a la derecha) muestra qué programa encontró y deja elegir:
+  Automático, siempre LibreOffice, siempre Microsoft Office o solo la conversión incluida.
+  Si LibreOffice está en una carpeta rara, usa «Buscar LibreOffice…» y elige soffice.exe.
+  Con LibreOffice se usan tus propios ajustes de LibreOffice, para que el resultado sea igual
+  a cuando abres el documento tú.
+- Si eliges un archivo que no se puede abrir, queda marcado en rojo y no detiene nada.
+
+
+AL TERMINAR
+-----------
+- «Vista previa» / «Abrir archivo» / «Abrir carpeta».
+- «Borrar…»: envía a la Papelera de reciclaje (siempre recuperable)
+    · lo que se acaba de crear, o
+    · los archivos originales que usaste (el resultado nuevo se conserva).
+- «Empezar de nuevo»: vacía la pestaña para otro trabajo (no borra nada del equipo).
+- En «Dividir / Extraer» el botón «✕ Quitar archivo» descarta el documento cargado por
+  error; en «Alternar» cada archivo tiene su «✕».
+
+
+VISTA PREVIA Y CALIDAD
+----------------------
+- Antes de guardar se abre siempre una vista previa con lo que se va a guardar
+  (puedes desactivarla abajo: «Vista previa antes de guardar»).
+- Usa el zoom (100 %, 200 %, 400 % o Ctrl + rueda del mouse) para revisar la nitidez.
+- Cada página indica su calidad:
+    ✔ vectorial: texto y gráficos nítidos a cualquier tamaño (PDF, Word exportado a PDF).
+    ✔ / ● / ⚠ imagen: muestra sus píxeles y ppp. Con menos de ~120 ppp se verá borrosa.
+- El programa NUNCA recomprime ni reduce las imágenes: salen con los mismos píxeles
+  con los que entraron. Pero tampoco puede inventar detalle: si la imagen de origen es
+  pequeña (por ejemplo una captura de pantalla), el resultado se verá igual de borroso.
+  Para un resultado nítido usa el archivo original (exporta tu documento a PDF desde
+  Word/LibreOffice) o escanea a 300 ppp.
+- «Imágenes: Tamaño original (sin márgenes)» hace que la hoja mida igual que la imagen.
+
+
+QUÉ HACE CADA PESTAÑA
+---------------------
+1 · Unir y convertir
+    - Agrega muchos PDF o imágenes (botones, carpeta completa o arrastrando).
+    - Ordénalos arrastrando filas, con ▲ ▼ o con «Ordenar».
+    - Elige el resultado: PDF unificado, Word o Excel.
+    - Todo junto en un archivo o uno por cada documento.
+    - Word:  Diseño «Fiel al original» (cada cosa en su lugar; usa LibreOffice o Word)
+             o «Texto continuo» (párrafos normales, ideal para reescribir).
+             Guardar como .docx o, si usas LibreOffice, .odt (su formato propio: se ve idéntico).
+    - Excel: «Parecido al documento» (una hoja por documento, con textos y tablas en el
+             mismo orden) o «Tabla de datos» (todas las tablas juntas para filtrar).
+    - Doble clic en un archivo = vista previa · clic derecho = dividir o editar ese documento.
+
+2 · Organizar páginas  (vista previa de lo que vas a guardar)
+    - Muestra todas las páginas en miniatura.
+    - Arrastra para moverlas · Ctrl/Shift + clic para elegir varias.
+    - Rotar, duplicar, eliminar, mover al inicio o al final, invertir el orden.
+    - Deshacer (Ctrl+Z) y rehacer (Ctrl+Y).
+    - Doble clic = ver la página en grande (y girarla desde ahí).
+    - Guarda como PDF, Word o Excel (todas o solo las seleccionadas).
+
+3 · Dividir / Extraer
+    - Una página por archivo, cada N páginas, cortar después de ciertas páginas,
+      por rangos (1-3, 5, 8-), extraer páginas a un solo archivo,
+      por capítulos (marcadores) o por tamaño máximo en MB.
+    - Antes de guardar, ves la lista de archivos que se crearán y, en las
+      miniaturas, a qué archivo va cada página (por colores).
+    - En «Cortar después» y «Extraer» también puedes hacer clic en las miniaturas.
+
+4 · Editar y marcar  (como en I Love PDF)
+    Abre un documento («Abrir documento…», «⇩ Desde la lista» o arrastrándolo) y elige
+    una herramienta a la izquierda:
+      ↖  Seleccionar: mover lo que agregaste; la esquina azul cambia el tamaño;
+         doble clic en un texto para corregirlo; Supr lo quita.
+      T  Escribir texto donde hagas clic (Enter confirma, Shift+Enter = otra línea).
+      ✎  Cambiar un texto que ya está en el PDF: clic sobre él, escribe el nuevo y Enter
+         (el texto viejo se elimina de verdad; si lo dejas vacío, se borra). No pinta nada
+         encima: el fondo y las líneas de alrededor quedan intactos.
+    Lo que ves en la pantalla es exactamente cómo quedará: lo tapado o cambiado se muestra
+    ya borrado, con las líneas del formulario en su sitio.
+      ✓ ✗ Marcar casillas.   ▬ Resaltar.   ✐ Dibujar a mano.
+      □ ○ ╱ → Rectángulo, óvalo, línea y flecha.
+      ▮  Tapar / borrar: lo que quede debajo se elimina del PDF (no solo se cubre). Con la fila «Tapar con:»
+         eliges si tapa de negro, de blanco o del color que marcaste.
+         Las líneas de tablas y los recuadros que pasan por ahí se conservan, y en una
+         celda sombreada se rellena con su mismo color. Solo se borran las letras que
+         están dentro del recuadro (las de la línea de al lado no se tocan).
+      ▣  Imagen o firma: dibuja tu firma con el mouse (queda nítida a cualquier tamaño)
+         o elige una imagen (PNG con fondo transparente, JPG…).
+    Arriba eliges color, grosor, tamaño y tipo de letra; ↶ ↷ deshacer y rehacer.
+    «✔ Guardar cambios» muestra la vista previa y guarda una copia (o encima, si quieres).
+    Funciona también con Word, Excel, imágenes, etc. (se guardan como PDF).
+
+5 · Herramientas  (elige una en la cuadrícula de la izquierda)
+    - Comprimir: Baja (sin perder calidad), Recomendada o Extrema. Antes de guardar ves el
+      primer archivo ya comprimido y cuánto pesará.
+    - Reparar: recupera PDF que no abren o abren con errores (descargas cortadas, índice
+      dañado, lista de páginas rota, basura al inicio) y guarda una copia «_reparado».
+    - OCR (escaneos): reconoce el texto de PDF escaneados y fotos de documentos (español e
+      inglés, con tildes). La imagen no se toca: el texto queda invisible encima, así que el
+      documento se ve igual pero puedes buscar (Ctrl+F), seleccionar y copiar. Endereza solo
+      las páginas escaneadas de costado o al revés. Precisión Alta (unos 3 s por página) o
+      Rápida. Funciona sin internet.
+    - PDF a imágenes: JPG o PNG, de 96 a 600 ppp, una carpeta por documento.
+    - Proteger con contraseña (AES de 256 bits), opcionalmente sin permitir imprimir o copiar.
+    - Desbloquear: quita la contraseña (necesitas saberla) o las restricciones.
+    - Censurar: elimina de verdad las palabras que escribas (por ejemplo nombres) y, si
+      quieres, todos los DNI, RUC, correos, teléfonos y números de tarjeta; los cubre con
+      recuadros del color que elijas (negro por defecto; también blanco) y borra los datos ocultos del archivo (autor, programa). Las líneas de
+      las tablas se conservan. Lo censurado no se puede recuperar copiando ni seleccionando.
+    - Firmar: abre el documento en «Editar y marcar» listo para poner tu firma.
+      (Pedir firmas electrónicas a otras personas por internet no es posible sin un servidor.)
+    - Comparar: dos versiones de un documento lado a lado; en rojo lo que se quitó y en verde
+      lo nuevo, con la lista de cambios al inicio. Con escaneos compara las imágenes.
+    - Alternar dos PDF: intercala A1, B1, A2, B2… (caras delanteras y traseras escaneadas).
+    - Numerar páginas: formato («Página 1 de 10», «1», «- 1 -»…), posición, margen, desde qué
+      número, tamaño, tipografía (negrita, cursiva), color y sin numerar la portada.
+    - Marca de agua: un texto o una imagen (PNG con fondo transparente queda mejor). Eliges
+      tipografía, color, tamaño, giro, transparencia, posición (9 lugares o mosaico por toda la
+      hoja), si va encima o debajo del contenido y en qué páginas.
+      El texto de la marca se guarda como una imagen con transparencia: así se ve tenue también
+      al abrir el PDF en LibreOffice o al pasarlo a Word, que ignoran la transparencia del texto
+      (el texto de la marca, eso sí, no se puede buscar ni copiar). Si prefieres texto de verdad,
+      activa «Texto vectorial (se puede seleccionar y buscar)»; en ese caso LibreOffice y Word
+      pueden mostrarlo sin transparencia. Los PDF marcados con una versión anterior no se
+      corrigen solos: vuelve a poner la marca sobre el original.
+    - Rotar varios PDF: todas las páginas, solo impares o solo pares.
+    - PDF a Markdown (.md): títulos, negritas, listas, tablas y enlaces. Útil para notas o
+      para dárselo a una IA.
+    - Resumir: las ideas principales del documento (las frases más importantes, tal como están
+      escritas y con su página) y sus temas clave. Guarda en PDF, Word o texto. Sin internet.
+      No es una IA que redacte: es un resumen automático por selección de frases.
+    - Traducir (español ↔ inglés) conservando el diseño: cada texto queda en su lugar, las
+      tablas se traducen celda por celda y los números no se tocan. Funciona sin internet; la
+      PRIMERA vez descarga el modelo de traducción (unos 90 MB, se guarda en
+      %LOCALAPPDATA%\UnificadorPDF\modelos y sirve para siempre). Si esa PC no tiene internet,
+      «Instalar modelo desde archivo…» acepta el archivo .argosmodel copiado de otra PC.
+      Es traducción automática de calidad media: revísala antes de usarla en algo importante.
+    - PDF a PDF/A (archivo de largo plazo, lo que piden bancos, juzgados y archivos digitales):
+      PDF/A-1b, 2b, 3b o «Automático» (usa 3b si el PDF trae archivos adjuntos). Incluye las
+      fuentes y deja los colores en estándar sRGB. Al terminar COMPARA cada página, el texto,
+      los enlaces, los marcadores y los adjuntos con el original y te avisa de cualquier
+      diferencia. Lo que PDF/A no permite (formularios rellenables, y en PDF/A-1 los
+      comentarios y enlaces) se avisa antes de guardar. Las fotos conservan sus píxeles (se
+      guardan sin pérdida, por eso el archivo puede pesar más); puede haber diferencias
+      mínimas de tono por la conversión de color estándar. Usa Ghostscript, que va incluido.
+    - Recortar: quita los márgenes en blanco (automático, con el margen que quieras) o los
+      milímetros que indiques por cada lado, en todas las páginas o en un rango. No se borra
+      nada: solo se oculta lo que queda fuera de la hoja.
+    - Formularios:
+        · Rellenar: se abre una ventana con los campos del formulario; escribes y se guarda una
+          copia (opcional: aplanarla para que ya no se edite).
+        · Crear campos rellenables: en un formulario «de papel» detecta las rayas «______»,
+          los puntos «......», las líneas dibujadas, las casillas ☐ y las celdas vacías de
+          tablas, y crea los campos para escribir en pantalla.
+        · Aplanar: deja el formulario ya rellenado como página fija.
+    - HTML a PDF: escribe la dirección de una página web o agrega archivos .html. De una página
+      web se descarga SOLO esa página (con sus imágenes y estilos) y se convierte aquí, con
+      enlaces. Las páginas que se arman con JavaScript (como Gmail o Facebook) pueden salir
+      incompletas; las de texto, noticias o documentación salen muy bien.
+    Todas trabajan con muchos archivos a la vez y guardan copias: los originales no se tocan.
+
+6 · Lotes  (muchos archivos de una vez)
+    1) «1 · Documentos a procesar»: «Agregar carpeta…» o «Agregar archivos…». Elige tipos (PDF, Word, Excel, PowerPoint, imágenes o «Cualquier tipo»),
+       tamaño en MB, fecha de modificación, texto que el nombre debe contener o NO debe contener, y si incluyes las subcarpetas.
+       «Analizar» te dice cuántos archivos entran antes de crear nada (sin abrirlos).
+    2) «2 · Qué hacer»: elige la operación y sus opciones, la carpeta «Guardar resultados en:», qué hacer si el nombre ya existe (numerarlo u omitirlo),
+       cuántos procesos a la vez y la memoria máxima (vienen valores prudentes según tu equipo). Para proteger o quitar contraseña, la escribes aquí:
+       NO se guarda en ningún archivo.
+    3) Botón de abajo «▶  Crear y empezar trabajo». El trabajo aparece en «3 · Trabajos» con su progreso real (hechos, errores, omitidos, total).
+       Con el trabajo seleccionado: Pausar · Reanudar · Cancelar · Reintentar los errores · Ver errores (doble clic) · Abrir resultados ·
+       Quitar de la lista (limpia ese trabajo del historial) · Quitar terminados.
+    - La carpeta de resultados no puede estar dentro de la de origen si incluyes subcarpetas. Hace falta espacio libre en el disco de resultados
+      (por ejemplo, «Dividir» ocupa MÁS que el original).
+    - Si cierras el programa con un trabajo en marcha, te pregunta; se detiene y queda EN PAUSA. Al abrirlo de nuevo y entrar en esta pestaña, lo ves y
+      lo reanudas. Si era de proteger o de quitar contraseña, hay que escribir la contraseña otra vez.
+    - Convertir Word, Excel o PowerPoint necesita LibreOffice instalado (de uno en uno); esa conversión en lote NO se ha probado aquí con el LibreOffice real.
+
+7 · Recientes  (lo último que hiciste y volver atrás)
+    - Arriba aparece «Trabajo sin guardar» SOLO si el editor se cerró sin guardar: «Recuperar» abre el documento con esos cambios; «Descartar» los olvida (el documento no se toca).
+    - «Documentos recientes»: elige uno y verás a la derecha sus «Versiones anteriores». Restaurar pide confirmación y no se permite si ese archivo está abierto en el editor
+      o hay un proceso en marcha. «Guardar copia…» saca esa versión como un archivo aparte sin tocar el documento.
+    - El botón de abajo «✎  Abrir en el editor» abre el documento elegido en «Editar y marcar».
+    - «⚙ Ajustes» despliega las opciones: copias sí/no, cuántas, cuántos días, espacio, «Límite por documento (MB)» y qué hacer si no se puede guardar la copia (continuar, preguntar o detener); los paneles
+      «Condiciones de recuperación» y «Privacidad»; y «Borrar todas las copias…» y «Borrar todos los datos de recuperación…» (piden confirmación; no se pueden deshacer).
+    - Arriba aparece «⚠ En esta sesión» si alguna copia no se pudo guardar; se cierra con su botón.
+    - El espacio que ocupan las copias aparece siempre a la vista.
+
+PRIVACIDAD: TODO SE HACE EN TU COMPUTADORA
+------------------------------------------
+- Ningún archivo se sube a internet ni a ninguna nube. Unir, convertir, OCR, comprimir,
+  censurar, comparar, resumir, traducir, PDF/A… todo se procesa en tu equipo.
+- El programa solo se conecta a internet en estos casos, siempre porque tú lo pides:
+    1) La PRIMERA vez que traduces, para bajar el modelo de traducción (una sola vez). Antes de
+       bajar nada te pregunta, y la descarga es solo por HTTPS (conexión cifrada).
+    2) Cuando escribes la dirección de una página web en «HTML a PDF»: se baja esa página (solo
+       direcciones http:// o https://; una página de internet no puede hacer que el programa lea
+       archivos de tu PC ni consulte tu red interna).
+    3) El botón «Descargar LibreOffice» solo abre la página en tu navegador.
+    4) Solo en la versión de código: el lanzador «.bat» instala con pip las librerías de
+       requirements.txt (versiones fijas) la primera vez. El .exe no hace esto.
+  Nada de esto envía tus documentos: solo se BAJAN archivos. No hay estadísticas, anuncios ni
+  telemetría.
+- Tus contraseñas y el contenido de tus documentos no se escriben en el registro de errores.
+- «Lotes» guarda en %LOCALAPPDATA%\UnificadorPDF\lotes\ una base local (lotes.db) con rutas, nombres de archivo, estados y recuentos, y registros con nombres de archivo y
+  códigos de error (nunca contenido). Las contraseñas de «Lotes» solo existen en la memoria del programa. Las rutas que borras de la lista se sobrescriben en el archivo.
+  Se limpia con «Quitar de la lista» / «Quitar terminados», y el desinstalador la borra si eliges borrar tus datos. Sin telemetría ni anuncios.
+- «7 · Recientes» guarda en %LOCALAPPDATA%\UnificadorPDF\recuperacion la lista de recientes, copias exactas de tus PDF (con su texto) y los cambios del editor sin guardar. No se sube nada.
+  «Censurar» y «Tapar» nunca guardan copia de lo que ocultan (y avisan de las copias anteriores que ya existían). No se cifra: usa BitLocker o LUKS si lo necesitas. Se vacía con «Borrar todas las copias…» o
+  «Borrar todos los datos de recuperación…», y el desinstalador la borra si eliges borrar tus datos.
+- Las copias temporales (vistas previas de Word/Excel/PowerPoint) se borran solas a las 12 horas.
+
+
+PENSADO PARA MUCHA INFORMACIÓN
+------------------------------
+- Al unir, trabaja por lotes y va guardando en disco: no se llena la memoria
+  aunque juntes miles de archivos o varios GB.
+- Las miniaturas se dibujan solo para lo que está en pantalla (aguanta miles de páginas).
+- Puedes cancelar en cualquier momento; nunca deja un archivo a medio escribir.
+- Si un PDF está dañado o tiene contraseña, lo salta, sigue con el resto y al final
+  deja un «archivos_con_problemas_….txt» con el detalle.
+- Para miles de archivos usa la pestaña «6 · Lotes»: importa por tandas, guarda el avance en disco, usa pocos procesos y un documento por proceso, y se recupera de cierres bruscos.
+- Tus archivos originales nunca se modifican (salvo que tú elijas guardar encima en el editor
+  o uses «Borrar…», que los manda a la Papelera de reciclaje).
+
+
+LÍMITES A TENER EN CUENTA
+-------------------------
+- Word y Excel necesitan PDF con texto. Si el PDF es un escaneo (una foto del
+  documento), en Word saldrá como imagen y en Excel no habrá datos.
+- Los PDF que piden contraseña para abrirse se omiten (quítasela antes con
+  «Herramientas → Quitar contraseña»).
+- PDF/A es un formato de archivo, no de trabajo: los formularios quedan fijos y, si lo
+  eliges en versión 1b, se quitan comentarios y enlaces (el programa lo avisa antes).
+- «Escanea a PDF» (usar la cámara del celular) no existe aquí: toma fotos con el celular, pásalas
+  a la PC, únelas en la pestaña 1 (quedan como PDF con la foto original) y pasa «OCR» si
+  quieres poder buscar su texto.
+- «Resumir» y «Traducir» son automáticos y sin internet: la traducción hay que revisarla.
+- En «Cambiar texto», el texto nuevo se escribe con una letra estándar (Helvetica,
+  Times o Courier) parecida a la original: si el PDF usa una letra especial, puede
+  notarse una pequeña diferencia en ese texto.
+- «Lotes»: los tiempos y la memoria dependen de tu equipo y de tus documentos. Lo medido (sección 10 de ARQUITECTURA_LOTES.md) es de un entorno Linux/Wine de 2 núcleos y 8 GB con PDF
+  sintéticos; en Windows real NO está medido. OCR y conversión de Office en lote son lo más lento; no se midieron. Rutas de más de 260 caracteres, carpetas de red, discos USB y
+  OneDrive «solo en la nube» no se probaron en Windows real (los archivos «solo en la nube» se omiten y se te avisa). Un antivirus o un programa con el archivo abierto puede bloquear una
+  tarea: falla con un mensaje y se puede reintentar.
+- Un Word de cientos de páginas tarda bastante; para mucha información conviene
+  «Un archivo por cada documento».
+- La opción de Excel «Detectar tablas con IA» solo aparece en la versión de código
+  (con PyMuPDF 2); el .exe usa la detección clásica, que es rápida y no ocupa espacio extra.
+
+
+SI ALGO FALLA
+-------------
+- Registro técnico:  %APPDATA%\UnificadorPDF\registro.log  (se rota solo; no crece sin límite).
+- Si el programa no abre, borra la carpeta  %LOCALAPPDATA%\UnificadorPDF\programa-4.2.1-e8cd5088c273
+  (solo es el programa; si ves otras carpetas «programa-…», también son solo programa) y vuelve a abrir
+  UnificadorPDF_4.2.1.exe (se prepara de nuevo).
+- Si al abrir el programa sale un aviso de que la instalación no coincide con su compilación: significa que falta, sobra
+  o cambió algún archivo. Haz lo mismo (borrar esa carpeta y abrir el .exe otra vez). Para ver el detalle, abre «Símbolo del sistema» y escribe
+    "%LOCALAPPDATA%\UnificadorPDF\programa-4.2.1-e8cd5088c273\runtime\python.exe" -I -X utf8 "%LOCALAPPDATA%\UnificadorPDF\programa-4.2.1-e8cd5088c273\app\compilacion_pdf.py" --completa
+  Revisa los 5 118 archivos (tarda un rato) y dice «la instalación coincide con su compilación» o lista las diferencias.
+- Si al abrir el .exe Windows dice que el archivo está dañado: se descargó incompleto o cambió.
+  Descárgalo otra vez (el .exe comprueba su propia integridad antes de preparar nada).
+- Si un trabajo de «Lotes» queda en pausa tras un cierre inesperado, es normal: reanúdalo con el botón. Las tareas con error se ven con «Ver errores» y se reintentan con «Reintentar los errores».
+  Si el motor de «Lotes» no arranca, solo esa pestaña avisa; el resto del programa sigue funcionando. Los registros están en %LOCALAPPDATA%\UnificadorPDF\lotes\registros\.
+- Los errores de disco lleno, falta de permiso, archivo abierto en otro programa o ruta
+  demasiado larga se explican en español dentro del programa.
+
+
+CÓMO QUITARLO
+-------------
+- Recomendado: «Configuración de Windows → Aplicaciones → Aplicaciones instaladas → Unificador
+  PDF → Desinstalar» (o abre «desinstalar.exe» dentro de %LOCALAPPDATA%\UnificadorPDF\programa-4.2.1-e8cd5088c273).
+  Pregunta si además quieres borrar tus ajustes, los modelos de traducción descargados y la carpeta «recuperacion» (recientes, copias de seguridad y trabajo sin guardar).
+  El desinstalador NUNCA toca tus documentos (PDF, Word, Excel, imágenes…) y no sigue enlaces hacia otras carpetas.
+- Después puedes borrar el archivo UnificadorPDF_4.2.1.exe (la copia que guardaste).
+- Los trabajos de «Lotes» (lotes.db y sus registros) están en %LOCALAPPDATA%\UnificadorPDF\lotes; el desinstalador los borra si eliges borrar tus datos. Tus documentos y tus carpetas de resultados no se tocan.
+- Quitarlo a mano también sirve: borra la carpeta %LOCALAPPDATA%\UnificadorPDF, la carpeta
+  %APPDATA%\UnificadorPDF (tus preferencias) y el acceso «Unificador PDF» del menú Inicio.
+
+
+COMPROBAR QUE EL ARCHIVO ES EL ORIGINAL
+---------------------------------------
+Junto al .exe va «SHA256SUMS.txt» con su huella SHA-256. Para comprobarla, en PowerShell:
+    Get-FileHash .\UnificadorPDF_4.2.1.exe -Algorithm SHA256
+y compara el resultado con el de SHA256SUMS.txt (o con «certutil -hashfile UnificadorPDF_4.2.1.exe SHA256»).
+Si no coincide, no lo abras: descárgalo de nuevo de la fuente de donde lo obtuviste.
+(La huella solo sirve si SHA256SUMS.txt te llegó por un camino distinto al del .exe.)
+La huella del .exe de la v4.2.1 es  aef9955f8f0ce92464060e8ef2e7ae09efbdc099d3305d7dde2de5e233b63d21
+(115 464 818 bytes; compilación e8cd5088c273). No lo confundas con el de la v4.2.0 («58b5cc7a…»), el de la v4.1.1 («6531b3a7…»), el de la v4.1.0 («afdf8a67…»), el de la v4.0.0 («daad0558…»), el de la v3.3.1 («87f3aff3…») ni los de la v3.3 («70727c7c…» y «d85cddb7…»), que son otros archivos.
+Más detalle, el inventario de los 5 122 archivos que instala (con su SHA-256) y cómo verificar tu instalación: carpeta «verificacion_exe».
+Lo que AÚN no se ha comprobado en un Windows real está en INFORME_v4.2.1.md (sección «Lo que NO está comprobado») y en la sección 5 de documentacion_anterior\INFORME_v4.0.0_fase1.md.

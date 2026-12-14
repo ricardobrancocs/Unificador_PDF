@@ -1,0 +1,21 @@
+Módulos del programa: 4.2.1 frente a la 4.2.0 entregada (entrega/UnificadorPDF_v4.2.0/codigo)
+idéntico  compilacion_pdf.py
+idéntico  editor_pdf.py
+idéntico  grilla_paginas.py
+idéntico  herramientas2_pdf.py
+idéntico  herramientas_pdf.py
+idéntico  lotes_catalogo.py
+idéntico  lotes_cola.py
+idéntico  lotes_db.py
+idéntico  lotes_importar.py
+idéntico  lotes_operaciones.py
+idéntico  lotes_pestana.py
+idéntico  lotes_recursos.py
+idéntico  lotes_salida.py
+idéntico  lotes_servicio.py
+idéntico  lotes_trabajador.py
+CAMBIA    motor_pdf.py  (+109 / -19 líneas)
+CAMBIA    pestana_recientes.py  (+351 / -47 líneas)
+CAMBIA    plataforma.py  (+53 / -0 líneas)
+CAMBIA    recuperacion_pdf.py  (+463 / -30 líneas)
+CAMBIA    unificador_pdf.py  (+171 / -13 líneas)

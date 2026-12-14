@@ -1,0 +1,8 @@
+test_en_linux_no_es_wine (__main__.PruebasEsWine.test_en_linux_no_es_wine) ... skipped 'solo tiene sentido en Linux; bajo Windows/Wine se comprueba en la prueba del Job Object'
+test_distingue_un_proceso_vivo_de_uno_muerto (__main__.PruebasProcesoVivo.test_distingue_un_proceso_vivo_de_uno_muerto) ... ok
+test_un_proceso_que_termino_solo_figura_como_muerto (__main__.PruebasProcesoVivo.test_un_proceso_que_termino_solo_figura_como_muerto) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.721s
+
+OK (skipped=1)
